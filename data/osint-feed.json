@@ -1,58 +1,11 @@
 {
-  "last_updated": "2026-11-29T22:02:53.939Z",
+  "last_updated": "2026-11-30T03:54:51.602Z",
   "tension": {
     "level": "ESCALATING",
-    "global_knn_danger": "0.55",
+    "global_knn_danger": "0.57",
     "global_norm_sentiment": "-0.21"
   },
   "timeline": [
-    {
-      "time": "2026-11-14T15:30:07.684Z",
-      "danger": 0.527,
-      "sentiment": -0.225,
-      "channels": {
-        "idfonline": {
-          "danger": 0.45,
-          "sentiment": -0.333
-        },
-        "israeldefenseforces": {
-          "danger": 0.5,
-          "sentiment": 0.167
-        },
-        "abualiexpress": {
-          "danger": 0.517,
-          "sentiment": -0.433
-        },
-        "OSINTdefender": {
-          "danger": 0.504,
-          "sentiment": -0.233
-        },
-        "irna_1313": {
-          "danger": 0.434,
-          "sentiment": -0.133
-        },
-        "sepah_pasdaran": {
-          "danger": 0.502,
-          "sentiment": -0.133
-        },
-        "almanarnews": {
-          "danger": 0.494,
-          "sentiment": 0.2
-        },
-        "C_Military1": {
-          "danger": 0.666,
-          "sentiment": -0.533
-        },
-        "almayadeen": {
-          "danger": 0.575,
-          "sentiment": -0.5
-        },
-        "QudsN": {
-          "danger": 0.627,
-          "sentiment": -0.321
-        }
-      }
-    },
     {
       "time": "2026-11-14T20:20:47.361Z",
       "danger": 0.58,
@@ -2261,13 +2214,60 @@
           "sentiment": -0.133
         }
       }
+    },
+    {
+      "time": "2026-11-30T03:54:51.602Z",
+      "danger": 0.573,
+      "sentiment": -0.214,
+      "channels": {
+        "idfonline": {
+          "danger": 0.45,
+          "sentiment": -0.3
+        },
+        "israeldefenseforces": {
+          "danger": 0.5,
+          "sentiment": 0.167
+        },
+        "abualiexpress": {
+          "danger": 0.62,
+          "sentiment": -0.133
+        },
+        "OSINTdefender": {
+          "danger": 0.532,
+          "sentiment": -0.5
+        },
+        "irna_1313": {
+          "danger": 0.499,
+          "sentiment": -0.538
+        },
+        "sepah_pasdaran": {
+          "danger": 0.393,
+          "sentiment": -0.433
+        },
+        "almanarnews": {
+          "danger": 0.42,
+          "sentiment": 0.133
+        },
+        "C_Military1": {
+          "danger": 0.868,
+          "sentiment": 0.167
+        },
+        "almayadeen": {
+          "danger": 0.587,
+          "sentiment": -0.433
+        },
+        "QudsN": {
+          "danger": 0.861,
+          "sentiment": -0.267
+        }
+      }
     }
   ],
   "channel_data": {
     "idfonline": {
       "name": "IDF",
       "num_messages": 15,
-      "raw_sentiment": -0.3333333333333333,
+      "raw_sentiment": -0.3,
       "knn_danger_metric": 0.4495848927539366
     },
     "israeldefenseforces": {
@@ -2280,7 +2280,7 @@
       "name": "Israel_OSINT",
       "num_messages": 15,
       "raw_sentiment": -0.13333333333333333,
-      "knn_danger_metric": 0.6576201330246934
+      "knn_danger_metric": 0.6196047643631548
     },
     "OSINTdefender": {
       "name": "Global_OSINT",
@@ -2290,39 +2290,39 @@
     },
     "irna_1313": {
       "name": "IRGC",
-      "num_messages": 15,
-      "raw_sentiment": -0.13333333333333333,
-      "knn_danger_metric": 0.4251274229912145
+      "num_messages": 13,
+      "raw_sentiment": -0.5384615384615384,
+      "knn_danger_metric": 0.49871459552401076
     },
     "sepah_pasdaran": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.5,
-      "knn_danger_metric": 0.4674376038342219
+      "raw_sentiment": -0.43333333333333335,
+      "knn_danger_metric": 0.3929615294350883
     },
     "almanarnews": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": -0.16666666666666666,
-      "knn_danger_metric": 0.45177702956912236
+      "raw_sentiment": 0.13333333333333333,
+      "knn_danger_metric": 0.4197626406095125
     },
     "C_Military1": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": 0.06666666666666667,
-      "knn_danger_metric": 0.8560295925201391
+      "raw_sentiment": 0.16666666666666666,
+      "knn_danger_metric": 0.8677122347995405
     },
     "almayadeen": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.4666666666666667,
-      "knn_danger_metric": 0.5541629094630516
+      "raw_sentiment": -0.43333333333333335,
+      "knn_danger_metric": 0.5874962427963849
     },
     "QudsN": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.13333333333333333,
-      "knn_danger_metric": 0.6109639638197015
+      "raw_sentiment": -0.26666666666666666,
+      "knn_danger_metric": 0.8612806030345694
     }
   },
   "semantic_logs": [
@@ -2355,13 +2355,6 @@
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "irna_1313",
-      "channel": "IRGC",
-      "text": "انفجار سومین نفتکش متخلف در فاصله دو کیلومتری از ساحل جزیره غنم  روابط عمومی نیروی دریایی سپاه پاسداران انقلاب اسلامی:  🔹عصر امروز، سومین نفتکش متخلف در آب‌های ساحلی جزیره غنم، در فاصله دو کیلومتری از ساحل این جزیره، بر اثر برخورد با مین دریایی دچار انفجار…",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
       "channelId": "sepah_pasdaran",
       "channel": "IRGC",
       "text": "&rlm; ️حملات یمن به تاسیسات گاز و بندر جده  سخنگوی نیروهای مسلح یمن: ۵ عملیات منحصر به فرد علیه اهداف سعودی از جمله تاسیسات گاز و بندر جده انجام دادیم. &lrm;✅ @sepah_pasdaran",
@@ -2376,17 +2369,10 @@
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "almanarnews",
-      "channel": "Hezbollah",
-      "text": "📹 صنعاء تحيي اليوم العالمي للمرأة المؤمنة بفعالية في ذكرى مولد السيدة فاطمة الزهراء عليها السلام https://almanar.com.lb/article/1403452/?s=tg",
-      "absolute_sentiment": 1,
-      "semantic_danger_knn": 1
-    },
-    {
       "channelId": "C_Military1",
       "channel": "Hezbollah",
       "text": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 100 غارةٍ جويةٍ وصاروخٍ استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز وعمران ولحج والبيضاء وصعدة وذلك من خلال طائرات &quot;F-15&quot; و &quot;تايفون&quot; أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وجيزان وخلفت شهداء وجرحى من المدنيين. ليبلغ إجمالي غارات العدوان السعودي منذ بدء التصعيد على بلدِنا 6224 غارةً جويةً وصاروخاً.  http://t.me/army21ye",
-      "absolute_sentiment": 1,
+      "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
@@ -2406,28 +2392,42 @@
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "إيران: بحرية حرس الثورة في إيران: انفجار ثالث ناقلة نفط مخالفة على بُعد كيلومترين من ساحل جزيرة غنم",
+      "text": "لبنان: مراسل الميادين في جنوب لبنان: مدفعية الاحتلال الإسرائيلي تستهدف أطراف بلدة برعشيت",
+      "absolute_sentiment": 0.5,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "اليمن: مراسل الميادين في صنعاء: غارة جوية سعودية على مديرية حرف سفيان بمحافظة عمران شمال اليمن",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "إيران: بحرية حرس الثورة: مضيق هرمز بأكمله يقع تحت الإشراف الاستخباراتي والعملياتي الكامل لمقاتلي قواتنا",
+      "text": "اليمن: مراسل الميادين: غارة جوية سعودية على مديرية حرف سفيان بمحافظة عمران شمال اليمن",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "اليمن: وكالة سبأ في صنعاء: هجوم سعودي يستهدف مدينة المخا الساحلية على البحر الأحمر غرب محافظة تعز جنوب غرب اليمن",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "اليمن: سريع: تعد هذه الطائرة هي التاسعة التي تتمكن قواتنا المسلحة من إسقاطها من هذا النوع منذ بدء التصعيد",
       "absolute_sentiment": 1,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "almayadeen",
+      "channelId": "QudsN",
       "channel": "Arab_Axis",
-      "text": "إيران: حرس الثورة: سيطرة مقاتلي قوات البحرية على الامتدادين الشرقي والغربي لهذا الممر المائي الاستراتيجي مطلقة ولا تقبل الجدل",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "إيران: حرس الثورة: بعد ظهر اليوم تعرضت ناقلة النفط المخالفة الثالثة لانفجار شديد إثر اصطدامها بلغم بحري بالمياه الساحلية لجزيرة غنم",
+      "text": "قوات الاحتلال تحطم محتويات عدد من المنازل خلال اقتحام منطقة سنجر بمدينة دورا جنوب الخليل.",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     }
