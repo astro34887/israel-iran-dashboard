@@ -1,58 +1,11 @@
 {
-  "last_updated": "2026-12-04T21:20:01.155Z",
+  "last_updated": "2026-12-05T03:17:46.040Z",
   "tension": {
     "level": "ESCALATING",
-    "global_knn_danger": "0.54",
-    "global_norm_sentiment": "-0.30"
+    "global_knn_danger": "0.56",
+    "global_norm_sentiment": "-0.41"
   },
   "timeline": [
-    {
-      "time": "2026-11-16T17:51:14.174Z",
-      "danger": 0.518,
-      "sentiment": -0.18,
-      "channels": {
-        "idfonline": {
-          "danger": 0.45,
-          "sentiment": -0.3
-        },
-        "israeldefenseforces": {
-          "danger": 0.5,
-          "sentiment": 0.167
-        },
-        "abualiexpress": {
-          "danger": 0.506,
-          "sentiment": -0.333
-        },
-        "OSINTdefender": {
-          "danger": 0.507,
-          "sentiment": -0.367
-        },
-        "irna_1313": {
-          "danger": 0.505,
-          "sentiment": -0.5
-        },
-        "sepah_pasdaran": {
-          "danger": 0.293,
-          "sentiment": -0.267
-        },
-        "almanarnews": {
-          "danger": 0.539,
-          "sentiment": 0.267
-        },
-        "C_Military1": {
-          "danger": 0.617,
-          "sentiment": 0
-        },
-        "almayadeen": {
-          "danger": 0.572,
-          "sentiment": 0
-        },
-        "QudsN": {
-          "danger": 0.694,
-          "sentiment": -0.464
-        }
-      }
-    },
     {
       "time": "2026-11-17T01:29:33.052Z",
       "danger": 0.574,
@@ -2261,6 +2214,53 @@
           "sentiment": -0.4
         }
       }
+    },
+    {
+      "time": "2026-12-05T03:17:46.040Z",
+      "danger": 0.564,
+      "sentiment": -0.41,
+      "channels": {
+        "idfonline": {
+          "danger": 0.45,
+          "sentiment": -0.333
+        },
+        "israeldefenseforces": {
+          "danger": 0.5,
+          "sentiment": 0.167
+        },
+        "abualiexpress": {
+          "danger": 0.574,
+          "sentiment": -0.6
+        },
+        "OSINTdefender": {
+          "danger": 0.588,
+          "sentiment": -0.2
+        },
+        "irna_1313": {
+          "danger": 0.589,
+          "sentiment": -0.833
+        },
+        "sepah_pasdaran": {
+          "danger": 0.476,
+          "sentiment": -0.767
+        },
+        "almanarnews": {
+          "danger": 0.456,
+          "sentiment": -0.167
+        },
+        "C_Military1": {
+          "danger": 0.769,
+          "sentiment": -0.5
+        },
+        "almayadeen": {
+          "danger": 0.56,
+          "sentiment": -0.6
+        },
+        "QudsN": {
+          "danger": 0.675,
+          "sentiment": -0.267
+        }
+      }
     }
   ],
   "channel_data": {
@@ -2279,8 +2279,8 @@
     "abualiexpress": {
       "name": "Israel_OSINT",
       "num_messages": 15,
-      "raw_sentiment": -0.5666666666666667,
-      "knn_danger_metric": 0.512021982183131
+      "raw_sentiment": -0.6,
+      "knn_danger_metric": 0.5740018822835189
     },
     "OSINTdefender": {
       "name": "Global_OSINT",
@@ -2290,39 +2290,39 @@
     },
     "irna_1313": {
       "name": "IRGC",
-      "num_messages": 15,
-      "raw_sentiment": -0.7666666666666667,
-      "knn_danger_metric": 0.4470381951492594
+      "num_messages": 12,
+      "raw_sentiment": -0.8333333333333334,
+      "knn_danger_metric": 0.5893314730127207
     },
     "sepah_pasdaran": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.4666666666666667,
-      "knn_danger_metric": 0.30838888196194664
+      "raw_sentiment": -0.7666666666666667,
+      "knn_danger_metric": 0.4763791422432362
     },
     "almanarnews": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": 0.13333333333333333,
-      "knn_danger_metric": 0.2766347656245046
+      "raw_sentiment": -0.16666666666666666,
+      "knn_danger_metric": 0.4564107550354803
     },
     "C_Military1": {
       "name": "Hezbollah",
       "num_messages": 15,
       "raw_sentiment": -0.5,
-      "knn_danger_metric": 0.7255920090302264
+      "knn_danger_metric": 0.769086482243992
     },
     "almayadeen": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.1,
-      "knn_danger_metric": 0.8363172834093988
+      "raw_sentiment": -0.6,
+      "knn_danger_metric": 0.5599519216871965
     },
     "QudsN": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.4,
-      "knn_danger_metric": 0.7246902075567304
+      "raw_sentiment": -0.26666666666666666,
+      "knn_danger_metric": 0.6748094832900101
     }
   },
   "semantic_logs": [
@@ -2334,9 +2334,44 @@
       "semantic_danger_knn": 1
     },
     {
+      "channelId": "abualiexpress",
+      "channel": "Israel_OSINT",
+      "text": "הר הגעש שיבלוץ&#39;, בקמצ&#39;טקה, במזרח רוסיה, התפרץ היום ופלט עמוד אפר שהגיע לגובה של כעשרה קילומטרים מעל פני הים.  תגובה אחת",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "abualiexpress",
+      "channel": "Israel_OSINT",
+      "text": "טורקיה: ותפער האדמה את פיה.... בני עדת קורח - בגרסה הטורקית  3 עוברי אורח טורקים נבלעו בבור שנפער בפתאומיות במדרכה בעיר קוצ&#39;אלי בדרום מערב טורקיה. הם חולצו על ידי כבאים במצב קל.  תגובה אחת",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
       "channelId": "sepah_pasdaran",
       "channel": "IRGC",
       "text": "☑️اختلال جهانی در تلگرام  براساس گزارش سایت داون‌دیتکتور، کاربران سراسر دنیا از مشاهدهٔ کندی و اختلال در تلگرام خبر داده‌اند. &lrm;✅ @sepah_pasdaran",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "sepah_pasdaran",
+      "channel": "IRGC",
+      "text": "☑️حملهٔ هوایی ارتش سعودی به یک مدرسه در یمن  خبرگزاری رسمی یمن از حملهٔ جنگنده سعودی به ساختمان یک مدرسه در جنوب غرب استان تعز خبر داد. &lrm;✅ @sepah_pasdaran",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "sepah_pasdaran",
+      "channel": "IRGC",
+      "text": "☑️ادامه اعتراضات و تنش در جاده منتهی به فرودگاه بیروت  کاربران لبنانی همچنین تصویری از زخمی شدن یک جوان حامی مقاومت در پی شلیک گلوله‌های پلاستیکی منتشر کردند. &lrm;✅ @sepah_pasdaran",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "sepah_pasdaran",
+      "channel": "IRGC",
+      "text": "منابع عربی از فعال شدن آژیر هشدار در ریاض، پایتخت سعودی خبر می‌دهند &lrm;☑️ @sepah_pasdaran",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
@@ -2350,84 +2385,49 @@
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "لبنان: الجيش اللبناني: قائد الجيش العماد رودولف هيكل استقبل عضو كتلة الوفاء للمقاومة في البرلمان النائب حسن فضل الله",
+      "text": "وسائل إعلام إسرائيليّة: &quot;معاريف&quot;: استدعاء غادي آيزنكوت للمشاركة في إحاطة أمنية حساسة في مقر وزارة الحرب الإسرائيلية",
       "absolute_sentiment": 0.5,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "لبنان: الجيش اللبناني: جرى التشديد في اللقاء على ضرورة سلمية التحركات وعدم التعرض للقوى الأمنية",
+      "text": "اليمن: مراسل الميادين: غارتان سعوديتان على مديريتي الطفة ومكيراس بمحافظة البيضاء وسط اليمن",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "لبنان: الجيش اللبناني: جرى التشديد في اللقاء على أهمية دور الجيش في صون حرية التعبير السلمي عن الرأي وحفظ الأمن والسلم الأهلي",
-      "absolute_sentiment": 0,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "إيران: حرس الثورة: تعرض ناقلة نفط مخالفة لانفجار أثناء عملية نقل النفط الخام شرقي مضيق هرمز",
+      "text": "فلسطين المحتلة: مراسل الميادين في غزة: الأمطار تغرق عدداً من مخيمات النازحين في دير البلح وسط مناشدات بضرورة التدخل لمساعدة الناس",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "إيران: حرس الثورة: نحذر شركات النقل وأصحاب السفن للمرة الألف من الانخداع بالمخططات الأميركية الفاشلة وتعريض رؤوس أموالهم للهلاك",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "إيران: حرس الثورة: يكفي الخبراء الأميركيين حساب التكاليف الباهظة التي تكبدها جيشهم في محاولاته الفاشلة تمرير النفط لإدراك عمق الهزيمة",
+      "text": "لبنان: مراسل الميادين في الجنوب: مدفعية الاحتلال الاسرائيلي تستهدف أطراف بلدة ميفدون",
       "absolute_sentiment": 0.5,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "إيران: حرس الثورة: ما هذه إلا البداية.. ترقبوا الإجراءات المقبلة",
-      "absolute_sentiment": 1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "اليمن: وكالة &quot;سبأ&quot; بصنعاء: الطيران السعودي يستهدف مدرسة في مديرية المَواسِط جنوبي محافظة تعز جنوب غرب اليمن",
-      "absolute_sentiment": 0,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "اليمن: وزارة الصحة بصنعاء: إصابة 5 مدنيين بينهم طفلان إثر قصف سعودي على منطقة الأقروض بمديرية المسراخ جنوبي محافظة تعز",
+      "text": "اليمن: وكالة &quot;سبأ&quot; في صنعاء: هجوم سعودي على العاصمة صنعاء",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "QudsN",
+      "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "مشهد من اقتحام قوات الاحتلال لبلدة بيتونيا، غرب رام الله.",
+      "text": "لبنان: مراسل الميادين في الجنوب: مدفعية الاحتلال الإسرائيلي تستهدف أطراف برعشيت",
       "absolute_sentiment": 0.5,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "QudsN",
       "channel": "Arab_Axis",
-      "text": "قوات الاحتلال تخرب النصب التذكاري لشهداء قرية الجانية، شمال غرب رام الله.",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "QudsN",
-      "channel": "Arab_Axis",
-      "text": "قوات الاحتلال تخرب النصب التذكاري لشهداء قرية الجانية، شمال غرب رام الله.",
+      "text": "مصادر محلية: قوات الاحتلال تقتحم مخيم الأمعري في مدينة رام الله",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     }
