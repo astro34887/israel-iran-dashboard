@@ -1,58 +1,11 @@
 {
-  "last_updated": "2026-12-08T00:16:30.141Z",
+  "last_updated": "2026-12-08T11:35:24.946Z",
   "tension": {
     "level": "ESCALATING",
-    "global_knn_danger": "0.55",
-    "global_norm_sentiment": "-0.36"
+    "global_knn_danger": "0.54",
+    "global_norm_sentiment": "-0.20"
   },
   "timeline": [
-    {
-      "time": "2026-11-19T18:48:26.453Z",
-      "danger": 0.572,
-      "sentiment": -0.222,
-      "channels": {
-        "idfonline": {
-          "danger": 0.45,
-          "sentiment": -0.333
-        },
-        "israeldefenseforces": {
-          "danger": 0.5,
-          "sentiment": 0.167
-        },
-        "abualiexpress": {
-          "danger": 0.442,
-          "sentiment": -0.367
-        },
-        "OSINTdefender": {
-          "danger": 0.682,
-          "sentiment": -0.1
-        },
-        "irna_1313": {
-          "danger": 0.601,
-          "sentiment": 0
-        },
-        "sepah_pasdaran": {
-          "danger": 0.386,
-          "sentiment": -0.333
-        },
-        "almanarnews": {
-          "danger": 0.626,
-          "sentiment": 0.2
-        },
-        "C_Military1": {
-          "danger": 0.716,
-          "sentiment": -0.292
-        },
-        "almayadeen": {
-          "danger": 0.61,
-          "sentiment": -0.6
-        },
-        "QudsN": {
-          "danger": 0.707,
-          "sentiment": -0.567
-        }
-      }
-    },
     {
       "time": "2026-11-20T00:59:46.040Z",
       "danger": 0.545,
@@ -2261,13 +2214,60 @@
           "sentiment": -0.233
         }
       }
+    },
+    {
+      "time": "2026-12-08T11:35:24.946Z",
+      "danger": 0.544,
+      "sentiment": -0.202,
+      "channels": {
+        "idfonline": {
+          "danger": 0.45,
+          "sentiment": -0.3
+        },
+        "israeldefenseforces": {
+          "danger": 0.5,
+          "sentiment": 0.167
+        },
+        "abualiexpress": {
+          "danger": 0.519,
+          "sentiment": -0.15
+        },
+        "OSINTdefender": {
+          "danger": 0.541,
+          "sentiment": -0.4
+        },
+        "irna_1313": {
+          "danger": 0.547,
+          "sentiment": -0.133
+        },
+        "sepah_pasdaran": {
+          "danger": 0.457,
+          "sentiment": -0.5
+        },
+        "almanarnews": {
+          "danger": 0.288,
+          "sentiment": 0
+        },
+        "C_Military1": {
+          "danger": 0.794,
+          "sentiment": -0.767
+        },
+        "almayadeen": {
+          "danger": 0.768,
+          "sentiment": 0.067
+        },
+        "QudsN": {
+          "danger": 0.573,
+          "sentiment": 0
+        }
+      }
     }
   ],
   "channel_data": {
     "idfonline": {
       "name": "IDF",
       "num_messages": 15,
-      "raw_sentiment": -0.3333333333333333,
+      "raw_sentiment": -0.3,
       "knn_danger_metric": 0.4495848927539366
     },
     "israeldefenseforces": {
@@ -2278,51 +2278,51 @@
     },
     "abualiexpress": {
       "name": "Israel_OSINT",
-      "num_messages": 15,
-      "raw_sentiment": -0.4666666666666667,
-      "knn_danger_metric": 0.6923638448889647
+      "num_messages": 10,
+      "raw_sentiment": -0.15,
+      "knn_danger_metric": 0.5187992253187794
     },
     "OSINTdefender": {
       "name": "Global_OSINT",
       "num_messages": 15,
-      "raw_sentiment": -0.5,
-      "knn_danger_metric": 0.5499753488028561
+      "raw_sentiment": -0.4,
+      "knn_danger_metric": 0.5414043604299139
     },
     "irna_1313": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.4,
-      "knn_danger_metric": 0.47928010880803895
+      "raw_sentiment": -0.13333333333333333,
+      "knn_danger_metric": 0.5470659935544665
     },
     "sepah_pasdaran": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.8333333333333334,
-      "knn_danger_metric": 0.37708344359525126
+      "raw_sentiment": -0.5,
+      "knn_danger_metric": 0.4569586142914368
     },
     "almanarnews": {
       "name": "Hezbollah",
       "num_messages": 15,
       "raw_sentiment": 0,
-      "knn_danger_metric": 0.29383152200018375
+      "knn_danger_metric": 0.28817212870885484
     },
     "C_Military1": {
       "name": "Hezbollah",
       "num_messages": 15,
       "raw_sentiment": -0.7666666666666667,
-      "knn_danger_metric": 0.7932162881029904
+      "knn_danger_metric": 0.7939383745876863
     },
     "almayadeen": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.23333333333333334,
-      "knn_danger_metric": 0.5577189843061289
+      "raw_sentiment": 0.06666666666666667,
+      "knn_danger_metric": 0.7677733217214677
     },
     "QudsN": {
       "name": "Arab_Axis",
-      "num_messages": 15,
-      "raw_sentiment": -0.23333333333333334,
-      "knn_danger_metric": 0.8024242459906453
+      "num_messages": 11,
+      "raw_sentiment": 0,
+      "knn_danger_metric": 0.5725996687247089
     }
   },
   "semantic_logs": [
@@ -2336,43 +2336,29 @@
     {
       "channelId": "abualiexpress",
       "channel": "Israel_OSINT",
-      "text": "לבנון: פעילי חזבאללה הביאו מחסומים &quot;מהבית&quot; והם חוסמים את רחבת &quot;השהידים&quot; במרכז ביירות.  באזור כביש שדה&quot;ת הזיקוקים של תומכי חזבאללה נראים כמו מטעני חבלה של ממש.",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "abualiexpress",
-      "channel": "Israel_OSINT",
-      "text": "ערוץ אלג&#39;רמק: מפלגת בל&quot;ד דורשת להדיח את ראש השב&quot;כ, דוד זיני, בעקבות דיווחים שחשפו את הקמתה של חטיבה ביטחונית חדשה למעקב אחר ערבים ואת ההסתה מצדו נגדם בהקשר של הבחירות.",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "abualiexpress",
-      "channel": "Israel_OSINT",
-      "text": "ערוץ אלג&#39;רמק: מפלגת בל&quot;ד דורשת להדיח את ראש השב&quot;כ, דוד זיני, בעקבות דיווחים שחשפו את הקמתה של חטיבה ביטחונית חדשה למעקב אחר ערבים ואת ההסתה מצדו נגדם בהקשר של הבחירות.",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "abualiexpress",
-      "channel": "Israel_OSINT",
-      "text": "ההודעה הרשמית והמלאה של מפלגת בל&quot;ד נגד  ראש השב&quot;כ זיני☝️:  הודעה מטעם בל״ד:  בל״ד דורשת להדיח את זיני בעקבות חשיפת הקמתה של יחידה חדשה למעקב אחר ערבים וההסתה שלו נגדם בהקשר של הבחירות.  בל״ד (הברית הלאומית הדמוקרטית) קוראת להדיח את ראש השב״כ, דוד זיני, ולהתייחס בחומרה רבה לתוכניתו להקים יחידה ביטחונית חדשה שתעקוב אחר האזרחים הערבים באזור המרכז, כפי שנחשף היום בעיתון ״הארץ״.  בל״ד מוסרת כי זיני מתייחס לאזרחים הערבים בעוינות גלויה ובאובססיה ביטחונית, ורואה בהם אויב מעצם היותם ערבים. עוד הוסיפה כי התנהלותו של זיני משקפת את הלך המחשבה של נתניהו, שותפיו ומרבית הפוליטיקאים הישראלים, המתייחסים לאזרחים הערבים מתוך תפיסה של עוינות וחשדנות קולקטיבית, ומבקשים להפוך עוינות זו למדיניות רשמית, שליישומה מוקצים תקציבים ומוקמות יחידות ביטחוניות.  בל״ד מוסיפה כי הקמפיין שניהל זיני בעקבות הבחירות והטענות שהפיץ בדבר זיופי בחירות, אשר התבררו ככוזבות, היו חלק ממאמץ מתמשך לשלול את הלגיטימיות של האזרחים הערבים - החל מהטלת ספק בכשרות הצבעתם ופגיעה במפלגותיהם ובנציגיהם הנבחרים, וכלה בהתייחסות אל כלל האזרחים הערבים כאל איום ביטחוני.  בל״ד מזהירה כי הרחבת המעקב הביטחוני על בסיס השתייכות לאומית משחזרת את מדיניות הממשל הצבאי, שבאה לידי ביטוי בשנים האחרונות בהגבלות ובמעצרים שרירותיים על רקע הבעת דעה ואף פרסום ברשתות החברתיות.  בל״ד מדגישה כי הדחתו של זיני וסיכול תוכניתו הם אחריות פוליטית ישירה המוטלת על הממשלה הבאה, וכי בל״ד ושותפיה ברשימה המשותפת ימשיכו להעלות דרישה זו בתקופה הקרובה.",
-      "absolute_sentiment": -0.5,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "abualiexpress",
-      "channel": "Israel_OSINT",
-      "text": "לבנון: תומכי חזבאללה תוקפים את מטה הממשלה הלבנונית בביירות באמצעות זיקוקים.",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "abualiexpress",
-      "channel": "Israel_OSINT",
-      "text": "חיפה: הפגנה של ערבים ישראלים ויהודים לא ציוניים (כך ע&quot;פ הדובר בסרטון המצורף) למען האסירים הפלסטינים בבתי הכלא בישראל  הערב נערכת ברחבת האסיר בחיפה הפגנה בקריאה לשחרור האסירים הפלסטינים וביטול עונש המוות. הפעילים בהפגנה קוראים להרחבת פעילות ההפגנות בנושא האסירים הפלסטינים לערים נוספות.",
+      "text": "סוריה חוגגת שנתיים לנפילת משטר אסד.  האירוע המרכזי נערך אתמול בחומס. אבו מחמד אלג&#39;ולאני חתן השמחה.  תגובה אחת",
       "absolute_sentiment": 0,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "abualiexpress",
+      "channel": "Israel_OSINT",
+      "text": "חנוכה הוא הזדמנות מצוינת להתחדש וליהנות מהטבה מיוחדת&#33; 💙  גלו את קולקציית מיטות הנוער של אירופלקס, המשלבת עיצובים עדכניים, נוחות מפנקת ופתרונות פרקטיים לחדרי הנוער.  ועכשיו, רוכשים מיטת נוער ומקבלים מתנות בשווי 700 ₪&#33; 🎁 כרית Latex DeepRest ומגן מזרן 120/190 במתנה.  למימוש ההטבה הזינו קוד קופון HA12  לכל הדגמים ולרכישה &gt;&gt; https://katzr.net/ac195e",
+      "absolute_sentiment": 1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "irna_1313",
+      "channel": "IRGC",
+      "text": "پزشکیان:  دانشگاه‌ها پیشران تحول در حکمرانی انرژی و ارتقای بهره‌وری کشور باشند/ دستگاه‌های اجرایی مکلف به همکاری و اجرای طرح «انرژی‌یار محله» هستند  🔹رئیس‌جمهور در دیدار با رئیس و جمعی از استادان و پژوهشگران دانشگاه صنعتی شریف، با تأکید بر ضرورت بهره‌گیری…",
+      "absolute_sentiment": 0.5,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "sepah_pasdaran",
+      "channel": "IRGC",
+      "text": "📸 وزیر جدید پیشنهادی نفت چه سوابقی دارد؟ &lrm;✅ @sepah_pasdaran",
+      "absolute_sentiment": 1,
       "semantic_danger_knn": 1
     },
     {
@@ -2385,50 +2371,64 @@
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "إيران: عراقتشي: ما يهمنا هو لبنان وهذه الحرب لن تنتهي إلا عندما تنتهي الحرب في لبنان أيضاً هذا أمر أساسي بالنسبة إلينا",
-      "absolute_sentiment": 1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "لبنان: مراسل الميادين: مدفعية الاحتلال الإسرائيلي تستهدف بلدة حداثا في قضاء بنت جبيل جنوبي لبنان",
-      "absolute_sentiment": 0,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "اليمن: وكالة سبأ في صنعاء: 215 شهيدا وجريحا مدنيا بينهم أطفال ونساء في أسبوع دامٍ بـ 640 غارة جوية وصاروخاً سعودياً على اليمن",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "اليمن: وكالة سبأ في صنعاء: عدوان سعودي يستهدف مستودعا للطلاء والدهانات في شارع الخمسين في مديرية السبعين جنوبي العاصمة صنعاء",
+      "text": "إيران: ولايتي: مخططات براك التخريبية واستراتيجيات الاستخبارات الغربية مع تحركات إقليمية تكشف عن برامج استخبارية غربية جديدة للمنطقة",
       "absolute_sentiment": 0.5,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "اليمن: وكالة سبأ في صنعاء: أضرار في مستشفى الخمسين من جراء الهجوم السعودي على منطقة بيت بوس بمديرية السبعين جنوبي العاصمة",
+      "text": "إيران: قاليباف: الأعداء لا يريدون لإيران أن تبقى مستقلة وقوية ويسعون لإضعاف جذور قوتها من خلال استهداف القادة والعلماء",
+      "absolute_sentiment": 1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "إيران: بحرية حرس الثورة: احتراق ناقلة نفط بعد اصطدامها بلغم بحري خلال عبورها بشكل غير قانوني منطقة محظورة شمال ميناء خصب",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "QudsN",
+      "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "مصادر محلية: قوات الاحتلال تقتحم قرية العرقة غرب جنين",
+      "text": "إيران: بحرية حرس الثورة: الإبحار في الممرات غير القانونية في مضيق هرمز وتجاهل اللوائح سيعود بعواقب وخيمة على السفن المخالفة",
+      "absolute_sentiment": 0.5,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "لبنان: مراسل الميادين في الجنوب: مدفعية الاحتلال الاسرائيلي تستهدف اطراف بلدة ميفدون",
+      "absolute_sentiment": 0.5,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "لبنان: مراسل الميادين في الجنوب: مدفعية الاحتلال الاسرائيلي تستهدف بلدة حداثا",
+      "absolute_sentiment": 0.5,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "اليمن: وكالة سبأ بصنعاء: شهيدان و4 جرحى بغارة سعودية استهدفت ورشة صيانة سيارات في منطقة الضباب بمديرية صَبِر الموادِم جنوب تعز",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "لبنان: مراسل الميادين في الجنوب: الاحتلال الإسرائيلي يستهدف بلدة زوطر الشرقية بعدد من قذائف الهاون",
       "absolute_sentiment": 0,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "QudsN",
+      "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "مصادر محلية: قوات الاحتلال تقتحم بلدة السيلة الحارثية غرب جنين.",
-      "absolute_sentiment": 0,
+      "text": "لبنان: مراسل الميادين في الجنوب: الاحتلال الإسرائيلي نفذ تفجيراً في بلدة بني حيان",
+      "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     }
   ]
