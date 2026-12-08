@@ -1,58 +1,11 @@
 {
-  "last_updated": "2026-12-08T11:35:24.946Z",
+  "last_updated": "2026-12-08T23:00:05.787Z",
   "tension": {
     "level": "ESCALATING",
     "global_knn_danger": "0.54",
-    "global_norm_sentiment": "-0.20"
+    "global_norm_sentiment": "-0.27"
   },
   "timeline": [
-    {
-      "time": "2026-11-20T00:59:46.040Z",
-      "danger": 0.545,
-      "sentiment": -0.349,
-      "channels": {
-        "idfonline": {
-          "danger": 0.45,
-          "sentiment": -0.333
-        },
-        "israeldefenseforces": {
-          "danger": 0.5,
-          "sentiment": 0.167
-        },
-        "abualiexpress": {
-          "danger": 0.579,
-          "sentiment": -0.6
-        },
-        "OSINTdefender": {
-          "danger": 0.72,
-          "sentiment": 0.033
-        },
-        "irna_1313": {
-          "danger": 0.352,
-          "sentiment": -0.767
-        },
-        "sepah_pasdaran": {
-          "danger": 0.228,
-          "sentiment": -0.133
-        },
-        "almanarnews": {
-          "danger": 0.343,
-          "sentiment": -0.1
-        },
-        "C_Military1": {
-          "danger": 0.723,
-          "sentiment": -0.321
-        },
-        "almayadeen": {
-          "danger": 0.609,
-          "sentiment": -0.733
-        },
-        "QudsN": {
-          "danger": 0.942,
-          "sentiment": -0.7
-        }
-      }
-    },
     {
       "time": "2026-11-20T08:19:46.062Z",
       "danger": 0.546,
@@ -2261,13 +2214,60 @@
           "sentiment": 0
         }
       }
+    },
+    {
+      "time": "2026-12-08T23:00:05.787Z",
+      "danger": 0.538,
+      "sentiment": -0.27,
+      "channels": {
+        "idfonline": {
+          "danger": 0.45,
+          "sentiment": -0.333
+        },
+        "israeldefenseforces": {
+          "danger": 0.5,
+          "sentiment": 0.167
+        },
+        "abualiexpress": {
+          "danger": 0.485,
+          "sentiment": -0.333
+        },
+        "OSINTdefender": {
+          "danger": 0.541,
+          "sentiment": -0.4
+        },
+        "irna_1313": {
+          "danger": 0.461,
+          "sentiment": -0.269
+        },
+        "sepah_pasdaran": {
+          "danger": 0.411,
+          "sentiment": -0.533
+        },
+        "almanarnews": {
+          "danger": 0.509,
+          "sentiment": 0.233
+        },
+        "C_Military1": {
+          "danger": 0.823,
+          "sentiment": -0.6
+        },
+        "almayadeen": {
+          "danger": 0.551,
+          "sentiment": -0.133
+        },
+        "QudsN": {
+          "danger": 0.652,
+          "sentiment": -0.5
+        }
+      }
     }
   ],
   "channel_data": {
     "idfonline": {
       "name": "IDF",
       "num_messages": 15,
-      "raw_sentiment": -0.3,
+      "raw_sentiment": -0.3333333333333333,
       "knn_danger_metric": 0.4495848927539366
     },
     "israeldefenseforces": {
@@ -2278,9 +2278,9 @@
     },
     "abualiexpress": {
       "name": "Israel_OSINT",
-      "num_messages": 10,
-      "raw_sentiment": -0.15,
-      "knn_danger_metric": 0.5187992253187794
+      "num_messages": 12,
+      "raw_sentiment": -0.3333333333333333,
+      "knn_danger_metric": 0.4851956697275523
     },
     "OSINTdefender": {
       "name": "Global_OSINT",
@@ -2290,39 +2290,39 @@
     },
     "irna_1313": {
       "name": "IRGC",
-      "num_messages": 15,
-      "raw_sentiment": -0.13333333333333333,
-      "knn_danger_metric": 0.5470659935544665
+      "num_messages": 13,
+      "raw_sentiment": -0.2692307692307692,
+      "knn_danger_metric": 0.461001668111372
     },
     "sepah_pasdaran": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.5,
-      "knn_danger_metric": 0.4569586142914368
+      "raw_sentiment": -0.5333333333333333,
+      "knn_danger_metric": 0.4112929490213358
     },
     "almanarnews": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": 0,
-      "knn_danger_metric": 0.28817212870885484
+      "raw_sentiment": 0.23333333333333334,
+      "knn_danger_metric": 0.5088976223634567
     },
     "C_Military1": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": -0.7666666666666667,
-      "knn_danger_metric": 0.7939383745876863
+      "raw_sentiment": -0.6,
+      "knn_danger_metric": 0.8226496796241878
     },
     "almayadeen": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": 0.06666666666666667,
-      "knn_danger_metric": 0.7677733217214677
+      "raw_sentiment": -0.13333333333333333,
+      "knn_danger_metric": 0.5512023206775454
     },
     "QudsN": {
       "name": "Arab_Axis",
-      "num_messages": 11,
-      "raw_sentiment": 0,
-      "knn_danger_metric": 0.5725996687247089
+      "num_messages": 15,
+      "raw_sentiment": -0.5,
+      "knn_danger_metric": 0.6518834618273801
     }
   },
   "semantic_logs": [
@@ -2336,100 +2336,100 @@
     {
       "channelId": "abualiexpress",
       "channel": "Israel_OSINT",
-      "text": "סוריה חוגגת שנתיים לנפילת משטר אסד.  האירוע המרכזי נערך אתמול בחומס. אבו מחמד אלג&#39;ולאני חתן השמחה.  תגובה אחת",
-      "absolute_sentiment": 0,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "abualiexpress",
-      "channel": "Israel_OSINT",
-      "text": "חנוכה הוא הזדמנות מצוינת להתחדש וליהנות מהטבה מיוחדת&#33; 💙  גלו את קולקציית מיטות הנוער של אירופלקס, המשלבת עיצובים עדכניים, נוחות מפנקת ופתרונות פרקטיים לחדרי הנוער.  ועכשיו, רוכשים מיטת נוער ומקבלים מתנות בשווי 700 ₪&#33; 🎁 כרית Latex DeepRest ומגן מזרן 120/190 במתנה.  למימוש ההטבה הזינו קוד קופון HA12  לכל הדגמים ולרכישה &gt;&gt; https://katzr.net/ac195e",
-      "absolute_sentiment": 1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "irna_1313",
-      "channel": "IRGC",
-      "text": "پزشکیان:  دانشگاه‌ها پیشران تحول در حکمرانی انرژی و ارتقای بهره‌وری کشور باشند/ دستگاه‌های اجرایی مکلف به همکاری و اجرای طرح «انرژی‌یار محله» هستند  🔹رئیس‌جمهور در دیدار با رئیس و جمعی از استادان و پژوهشگران دانشگاه صنعتی شریف، با تأکید بر ضرورت بهره‌گیری…",
-      "absolute_sentiment": 0.5,
+      "text": "אוקראינה ממשיכה לתקוף מטרות אנרגיה ברוסיה:  שריפה פרצה במתקן לאחסון נפט בדינסקאיה שבמחוז קרסנודאר ברוסיה, בעקבות תקיפת כטב&quot;מים אוקראינים.  תגובה אחת",
+      "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "sepah_pasdaran",
       "channel": "IRGC",
-      "text": "📸 وزیر جدید پیشنهادی نفت چه سوابقی دارد؟ &lrm;✅ @sepah_pasdaran",
-      "absolute_sentiment": 1,
+      "text": "☑️ المسیره: نیروهای سعودی به یک ایستگاه توزیع فرآورده‌های نفتی در منطقه الجند، در منطقه التعزیه، حمله کردند. &lrm;✅ @sepah_pasdaran",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almanarnews",
+      "channel": "Hezbollah",
+      "text": "توضيح من العلاقات الإعلامية في حزب الله: لم نصدر أي دعوة للإقفال العام بمختلف المناطق اللبنانية https://almanar.com.lb/article/1435387/?s=tg",
+      "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "C_Military1",
       "channel": "Hezbollah",
-      "text": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 93 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز وصعدة ومأرب ولحج والبيضاء وإب والمحويت والضالع وحجة وذلك من خلال طائرات &quot;F-15&quot; و &quot;تايفون&quot; أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وجيزان وخلفت شهداء وجرحى من المدنيين.  ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 6954 غارة جوية وصاروخا.  http://t.me/army21ye",
+      "text": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 133 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات&nbsp; تعز ولحج والحديدة وصعدة والجوف والضالع والبيضاء وحجة وذلك من خلال طائرات &quot;F-15&quot; و &quot;تايفون&quot; و &quot;F-16&quot; أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من جيزان وخلفت شهداء وجرحى من المدنيين.  ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 7087 غارة جوية وصاروخا.  http://t.me/army21ye",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "C_Military1",
+      "channel": "Hezbollah",
+      "text": "#الجمهورية_الإسلامية   العلاقات العامة للقوة البحرية في حرس الثورة الإسلامية:  خلال الساعات الماضية، تعرّضت ناقلتا نفط مخالفتان في المنطقة الشرقية من مضيق هرمز لانفجار شديد واندلاع حريق، إثر اصطدامهما بألغام بحرية، ما أدى إلى توقفهما عن مواصلة مسارهما.  هاتان…",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "C_Military1",
+      "channel": "Hezbollah",
+      "text": "قواتنا المسلحة: ندعو إلى الإخلاء الفوري لبرج المملكة وندعو كل الساكنين في محيطه إلى الابتعاد عنه حرصا على سلامتهم.  http://t.me/army21ye",
       "absolute_sentiment": 1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "إيران: ولايتي: مخططات براك التخريبية واستراتيجيات الاستخبارات الغربية مع تحركات إقليمية تكشف عن برامج استخبارية غربية جديدة للمنطقة",
+      "text": "لبنان: مراسل الميادين: مدفعية الاحتلال الإسرائيلي تستهدف وادي زبقين في قضاء صور جنوبي لبنان",
       "absolute_sentiment": 0.5,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "إيران: قاليباف: الأعداء لا يريدون لإيران أن تبقى مستقلة وقوية ويسعون لإضعاف جذور قوتها من خلال استهداف القادة والعلماء",
-      "absolute_sentiment": 1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "إيران: بحرية حرس الثورة: احتراق ناقلة نفط بعد اصطدامها بلغم بحري خلال عبورها بشكل غير قانوني منطقة محظورة شمال ميناء خصب",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "إيران: بحرية حرس الثورة: الإبحار في الممرات غير القانونية في مضيق هرمز وتجاهل اللوائح سيعود بعواقب وخيمة على السفن المخالفة",
-      "absolute_sentiment": 0.5,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "لبنان: مراسل الميادين في الجنوب: مدفعية الاحتلال الاسرائيلي تستهدف اطراف بلدة ميفدون",
-      "absolute_sentiment": 0.5,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "لبنان: مراسل الميادين في الجنوب: مدفعية الاحتلال الاسرائيلي تستهدف بلدة حداثا",
-      "absolute_sentiment": 0.5,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "اليمن: وكالة سبأ بصنعاء: شهيدان و4 جرحى بغارة سعودية استهدفت ورشة صيانة سيارات في منطقة الضباب بمديرية صَبِر الموادِم جنوب تعز",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "لبنان: مراسل الميادين في الجنوب: الاحتلال الإسرائيلي يستهدف بلدة زوطر الشرقية بعدد من قذائف الهاون",
+      "text": "إيران: عراقتشي للميادين: لا نتدخل في الشؤون الداخلية للعراق لكننا بوصفنا دولة صديقة لن نتوانى عن تقديم المساعدة إذا كنا قادرين عليها",
       "absolute_sentiment": 0,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "almayadeen",
+      "channelId": "QudsN",
       "channel": "Arab_Axis",
-      "text": "لبنان: مراسل الميادين في الجنوب: الاحتلال الإسرائيلي نفذ تفجيراً في بلدة بني حيان",
+      "text": "قوات الاحتلال تقتحم قرية دير أبو ضعيف، شرق جنين.",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "QudsN",
+      "channel": "Arab_Axis",
+      "text": "ناشط مؤيد لفلسطين من مجموعة &quot;شعب ضد الإبادة الجماعية&quot; يحطم نوافذ مقر شركة في لندن، لتوريدها قطعاً للطائرات العسكرية التابعة لشركة &quot;إلبيت&quot; الإسرائيلية.",
+      "absolute_sentiment": 1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "QudsN",
+      "channel": "Arab_Axis",
+      "text": "مصادر محلية: قوات الاحتلال تقتحم قرية أم التوت، شرق جنين.",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "C_Military1",
+      "channel": "Hezbollah",
+      "text": "#الجمهورية_الإسلامية   العلاقات العامة للقوة البحرية للجيش الإيراني:  فجر اليوم، اصطدمت ناقلة نفط مخالفة، لم تلتزم بمتطلبات السلامة والملاحة البحرية، وكانت قد أوقفت تشغيل أنظمة الاتصالات وتحديد المواقع الخاصة بها، بلغم بحري في المنطقة المحظورة شرق مضيق هرمز، ما أدى إلى اندلاع حريق فيها.  نؤكد أن مضيق هرمز لن يُفتح أبداً حتى تتحقق أهداف إيران ومطالبها، وأن أي سفينة لا تلتزم بالمتطلبات التي حددتها إيران ستصطدم بلغم بحري وتندلع فيها النيران.  #الإعلام_الحربي",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 0.9985947302171756
+    },
+    {
+      "channelId": "C_Military1",
+      "channel": "Hezbollah",
+      "text": "#لبنان   عضو كتلة الوفاء للمقاومة النائب رامي ابو حمدان عبر منصة x:  - من يستمع لكلمة جوزيف عون اليوم يظن للوهلة الأولى أنه يقف على تلة مارون الراس بعد أن حرر البلاد من المحتل والناس تزغرد من حوله.  - &rlm;لكن الواقع أنه يخطب في قصره الفارغ أمام شخصيات فتنوية ويترد صوته بعد أن يضرب بحائط القصر .  - أيقظوه ولينظر من نافذة خرابته إلى الناس وأهل الشرف والمقاومة.  #الإعلام_الحربي",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 0.9971738898694222
+    },
+    {
+      "channelId": "C_Military1",
+      "channel": "Hezbollah",
+      "text": "#الجمهورية_الإسلامية   القوة البحرية للجيش الإيراني:  قبل ساعات، اندلع حريق في ناقلة نفط مخالفة، كانت قد دخلت المنطقة المحظورة شرق مضيق هرمز من دون تصريح، بعد إيقاف أنظمة الاتصالات الخاصة بها، وذلك إثر اصطدامها بلغم بحري، ما أدى إلى توقفها عن الحركة.  على ناقلات النفط المخالفة أن تعلم أن مضيق هرمز ليس ممراً للعبور من دون قيود؛ فجميع السفن ملزمة بالالتزام بقوانين وأنظمة الملاحة البحرية لضمان العبور الآمن.  #الإعلام_الحربي",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 0.9971738898694222
     }
   ]
 }
