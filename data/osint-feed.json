@@ -1,58 +1,11 @@
 {
-  "last_updated": "2026-12-19T01:51:44.533Z",
+  "last_updated": "2026-12-19T07:23:14.345Z",
   "tension": {
     "level": "ESCALATING",
-    "global_knn_danger": "0.57",
-    "global_norm_sentiment": "-0.37"
+    "global_knn_danger": "0.52",
+    "global_norm_sentiment": "-0.32"
   },
   "timeline": [
-    {
-      "time": "2026-11-28T08:48:55.667Z",
-      "danger": 0.54,
-      "sentiment": -0.262,
-      "channels": {
-        "idfonline": {
-          "danger": 0.45,
-          "sentiment": -0.333
-        },
-        "israeldefenseforces": {
-          "danger": 0.5,
-          "sentiment": 0.167
-        },
-        "abualiexpress": {
-          "danger": 0.761,
-          "sentiment": -0.733
-        },
-        "OSINTdefender": {
-          "danger": 0.51,
-          "sentiment": -0.667
-        },
-        "irna_1313": {
-          "danger": 0.334,
-          "sentiment": 0.1
-        },
-        "sepah_pasdaran": {
-          "danger": 0.466,
-          "sentiment": -0.633
-        },
-        "almanarnews": {
-          "danger": 0.443,
-          "sentiment": -0.367
-        },
-        "C_Military1": {
-          "danger": 0.647,
-          "sentiment": -0.067
-        },
-        "almayadeen": {
-          "danger": 0.603,
-          "sentiment": -0.267
-        },
-        "QudsN": {
-          "danger": 0.69,
-          "sentiment": 0.179
-        }
-      }
-    },
     {
       "time": "2026-11-28T17:20:00.865Z",
       "danger": 0.54,
@@ -2261,6 +2214,53 @@
           "sentiment": -0.233
         }
       }
+    },
+    {
+      "time": "2026-12-19T07:23:14.345Z",
+      "danger": 0.52,
+      "sentiment": -0.322,
+      "channels": {
+        "idfonline": {
+          "danger": 0.45,
+          "sentiment": -0.333
+        },
+        "israeldefenseforces": {
+          "danger": 0.5,
+          "sentiment": 0.167
+        },
+        "abualiexpress": {
+          "danger": 0.576,
+          "sentiment": -0.692
+        },
+        "OSINTdefender": {
+          "danger": 0.573,
+          "sentiment": -0.333
+        },
+        "irna_1313": {
+          "danger": 0.409,
+          "sentiment": 0.077
+        },
+        "sepah_pasdaran": {
+          "danger": 0.285,
+          "sentiment": -0.067
+        },
+        "almanarnews": {
+          "danger": 0.367,
+          "sentiment": -0.633
+        },
+        "C_Military1": {
+          "danger": 0.749,
+          "sentiment": -0.7
+        },
+        "almayadeen": {
+          "danger": 0.679,
+          "sentiment": -0.4
+        },
+        "QudsN": {
+          "danger": 0.613,
+          "sentiment": -0.3
+        }
+      }
     }
   ],
   "channel_data": {
@@ -2280,7 +2280,7 @@
       "name": "Israel_OSINT",
       "num_messages": 13,
       "raw_sentiment": -0.6923076923076923,
-      "knn_danger_metric": 0.6285816184676829
+      "knn_danger_metric": 0.5763469737537006
     },
     "OSINTdefender": {
       "name": "Global_OSINT",
@@ -2290,39 +2290,39 @@
     },
     "irna_1313": {
       "name": "IRGC",
-      "num_messages": 11,
-      "raw_sentiment": -0.4090909090909091,
-      "knn_danger_metric": 0.6279403616696663
+      "num_messages": 13,
+      "raw_sentiment": 0.07692307692307693,
+      "knn_danger_metric": 0.4091035548261086
     },
     "sepah_pasdaran": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.2,
-      "knn_danger_metric": 0.15463719055087385
+      "raw_sentiment": -0.06666666666666667,
+      "knn_danger_metric": 0.2849256671485676
     },
     "almanarnews": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": -0.4666666666666667,
-      "knn_danger_metric": 0.44845661827334904
+      "raw_sentiment": -0.6333333333333333,
+      "knn_danger_metric": 0.36740739025229724
     },
     "C_Military1": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": -0.7666666666666667,
-      "knn_danger_metric": 0.7414540533635207
+      "raw_sentiment": -0.7,
+      "knn_danger_metric": 0.7487210373359194
     },
     "almayadeen": {
       "name": "Arab_Axis",
       "num_messages": 15,
       "raw_sentiment": -0.4,
-      "knn_danger_metric": 0.6440835553372856
+      "knn_danger_metric": 0.6785772095802076
     },
     "QudsN": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.23333333333333334,
-      "knn_danger_metric": 0.9481683134590586
+      "raw_sentiment": -0.3,
+      "knn_danger_metric": 0.6131119873759222
     }
   },
   "semantic_logs": [
@@ -2355,24 +2355,17 @@
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "almanarnews",
-      "channel": "Hezbollah",
-      "text": "بحرية الجيش الايراني تعلن احتراق ناقلة نفط إثر اصطدامها بلغم بحري شرق مضيق هرمز https://almanar.com.lb/article/1467102/?s=tg",
-      "absolute_sentiment": 0.5,
+      "channelId": "sepah_pasdaran",
+      "channel": "IRGC",
+      "text": "☑️ استانداری اصفهان: امروز از ساعت ۱۰ تا ۱۲ انفجار کنترل‌شده در محدودهٔ شاهین‌شهر و نجف‌آباد انجام می‌شود. &lrm;✅ @sepah_pasdaran",
+      "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "almanarnews",
-      "channel": "Hezbollah",
-      "text": "أمن تعز يعلن إحباط محاولات لتهريب أسلحة وذخائر إلى المدينة https://almanar.com.lb/article/1467162/?s=tg",
-      "absolute_sentiment": 0.5,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "C_Military1",
-      "channel": "Hezbollah",
-      "text": "بيانٌ صادرٌ عن القواتِ المسلحةِ اليمنيةِ  بسمِ اللهِ الرحمنِ الرحيمِ قالَ تعالى: {فَمَنِ اعْتَدَى عَلَيْكُمْ فَاعْتَدُوا عَلَيْهِ بِمِثْلِ مَا اعْتَدَى عَلَيْكُمْ} صدقَ اللهُ العظيم  في إطارِ الردِّ على العدوانِ السعوديِّ الغاشمِ على بلدِنا وردًّا على جرائمِهِ الوح��يةِ بحقِّ شعبِنا واستهدافِهِ للأعيانِ المدنيةِ في العاصمةِ صنعاءَ والمحافظاتِ الحرةِ والتي خلفت عشراتِ الشهداءِ والجرحى من المدنيينَ بينَهم نساءٌ وأطفالٌ: نفذتِ القواتُ المسلحةُ اليمنيةُ بعونِ اللهِ تعالى خمسَ عملياتٍ عسكريةٍ نوعيةٍ:  العمليةُ الأولى استهدفت مصفاةَ الرياضِ وأبراجَ التقطيرِ في عاصمةِ العدوِّ السعوديِّ الرياضِ وحققتِ العمليةُ هدفَها بنجاحٍ بفضلِ اللهِ. والعمليةُ الثانيةُ استهدفت محطةَ الكهرباءِ التاسعةَ في عاصمةِ العدوِّ السعوديِّ الرياضِ. أما العمليةُ الثالثةُ فقد استهدفت محطةَ الكهرباءِ في جيزانَ ومصفاةَ النفطِ وكانتِ الإصاباتُ دقيقةً ومباشرةً وأدت إلى نشوبِ حرائقَ وأضرارٍ كبيرةٍ في المواقعِ المستهدفةِ. والعمليةُ الرابعةُ استهدفت معملَ غازِ الحويةِ في المنطقةِ الشرقيةِ. والعمليةُ الخامسةُ استهدفت تحشيداتِ العدوِّ السعوديِّ في محافظةِ تعزَّ وشرقيَّ محافظةِ الجوفِ وكانتِ الإصاباتُ دقيقةً ومباشرةً وخلفت عشراتِ القتلى والجرحى بينَهم قادةٌ من تحشيداتِ العدوِّ السعوديِّ. وفي سياقٍ متصلٍ نفذت قواتُنا المسلحةُ بعونِ اللهِ خلالَ الـ48 ساعةً الماضيةَ 14 عمليةَ تصدٍّ واعتراضٍ لتشكيلاتٍ حربيةٍ سعوديةٍ وطائراتِ استطلاعٍ مقاتلةٍ وأجبرتها على المغادرةِ والعودةِ. إنَّ معركتَنا اليومَ هي معركةُ الحقِّ ضدَّ الباطلِ، معركةُ الاستقلالِ ضدَّ الهيمنةِ الأجنبيةِ والوصايةِ الخارجيةِ، معركةُ الحريةِ ضدَّ التبعيةِ، معركةُ الإيمانِ ضدَّ الطاغوتِ والاستكبارِ، معركةُ يمنِ الإيمانِ والحكمةِ ضدَّ قارونِ العصرِ قرنِ الشيطانِ، فلا تراجعَ فيها ولا استسلامَ مهما حشدَ المعتدي ومهما تكبرَ وتجبرَ فإنَّ العاقبةَ للمؤمنينَ... واللهُ حسبُنا ونعمَ الوكيلُ، نعمَ المولى ونعمَ النصيرُ  عاشَ اليمنُ حراً عزيزاً مستقلاً، والنصرُ لليمنِ ولكلِّ أحرارِ الأمةِ  صنعاءُ 9 رجب 1448هـ الموافقُ 18 ديسمبر 2026م.  صادرٌ عنِ القواتِ المسلحةِ اليمنيةِ  http://t.me/army21ye",
-      "absolute_sentiment": 1,
+      "channelId": "sepah_pasdaran",
+      "channel": "IRGC",
+      "text": "☑️ شنیده شدن صدای انفجار در جازان و نجران عربستان سعودی   &rlm;🔹 برخی منابع خبری از شنیده شدن صدای انفجارها در جازان و نجران عربستان سعودی گزارش می‌دهند. &lrm;✅ @sepah_pasdaran",
+      "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
@@ -2380,27 +2373,6 @@
       "channel": "Hezbollah",
       "text": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 132 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج وصعدة وحجة والحديدة والجوف وذلك من خلال طائرات &quot;F-15&quot; و &quot;تايفون&quot; أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من جيزان وخلفت شهداء وجرحى من المدنيين بينهم أطفال ونساء. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 8300 غارة جوية وصاروخا.  http://t.me/army21ye",
       "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "إيران: بقائي: من المؤسف تجاهل البيان المشترك لوزراء الدول الـ8 واقع الاحتلال والإبادة الجماعية التي يرتكبها الكيان الإسرائيلي",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "إيران: بقائي: الكيان الإسرائيلي هدم غزة ولم يتورع عن ارتكاب أي جريمة أو انتهاك للقانون لتنفيذ سياسة الاستئصال الاستعماري لفلسطين",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "اليمن: وزارة الصحة في صنعاء: إصابة امرأتين وطفل في حصيلة أولية للقصف السعودي على حارة الحضن في مديرية بني الحارث شمالي العاصمة",
-      "absolute_sentiment": 0.5,
       "semantic_danger_knn": 1
     },
     {
@@ -2418,17 +2390,45 @@
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "QudsN",
+      "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "مصادر محلية: قوات الاحتلال تطلق النار بكثافة داخل مخيم طولكرم",
+      "text": "فلسطين المحتلة: مراسل الميادين في غزة: طائرات الاحتلال تستهدف منزلاً في مخيم المغازي وسط قطاع غزة",
+      "absolute_sentiment": 0.5,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "اليمن: وكالة سبأ: إصابة 5 من أسرة واحدة بينهم نساء وأطفال إثر غارة سعودية استهدفت منزلهم في قرية المخعف بمديرية المسراخ جنوبي تعز",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "اليمن: مراسل الميادين: غارات جوية سعودية تستهدف العاصمة صنعاء",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "اليمن: وكالة سبأ في صنعاء: غارات سعودية استهدفت حديقة 21 سبتمبر في منطقة الحوبان شمالي مدنية تعز",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "QudsN",
       "channel": "Arab_Axis",
-      "text": "مصادر محلية: قوات الاحتلال تغلق سدة قراوة بني حسن غرب مدينة سلفيت.",
+      "text": "مصادر محلية: جيش الاحتلال يعتقل الشابين محمد زماري وأمير دحبور خلال اقتحام بلدة عزون شرق قلقيلية فجر اليوم",
       "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "QudsN",
+      "channel": "Arab_Axis",
+      "text": "مصادر محلية: جيش الاحتلال يغلق جميع المداخل الرئيسية في مدينة سلفيت شمالي الضفة الغربية المحتلة",
+      "absolute_sentiment": 0,
       "semantic_danger_knn": 1
     }
   ]
