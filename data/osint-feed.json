@@ -1,58 +1,11 @@
 {
-  "last_updated": "2026-12-19T21:51:09.160Z",
+  "last_updated": "2026-12-20T00:24:22.522Z",
   "tension": {
     "level": "ESCALATING",
-    "global_knn_danger": "0.54",
-    "global_norm_sentiment": "-0.33"
+    "global_knn_danger": "0.59",
+    "global_norm_sentiment": "-0.38"
   },
   "timeline": [
-    {
-      "time": "2026-11-29T14:57:32.470Z",
-      "danger": 0.538,
-      "sentiment": -0.207,
-      "channels": {
-        "idfonline": {
-          "danger": 0.45,
-          "sentiment": -0.333
-        },
-        "israeldefenseforces": {
-          "danger": 0.5,
-          "sentiment": 0.167
-        },
-        "abualiexpress": {
-          "danger": 0.491,
-          "sentiment": -0.6
-        },
-        "OSINTdefender": {
-          "danger": 0.518,
-          "sentiment": -0.5
-        },
-        "irna_1313": {
-          "danger": 0.381,
-          "sentiment": -0.367
-        },
-        "sepah_pasdaran": {
-          "danger": 0.366,
-          "sentiment": -0.367
-        },
-        "almanarnews": {
-          "danger": 0.479,
-          "sentiment": 0.4
-        },
-        "C_Military1": {
-          "danger": 0.819,
-          "sentiment": -0.033
-        },
-        "almayadeen": {
-          "danger": 0.75,
-          "sentiment": -0.367
-        },
-        "QudsN": {
-          "danger": 0.626,
-          "sentiment": -0.071
-        }
-      }
-    },
     {
       "time": "2026-11-29T22:02:53.939Z",
       "danger": 0.55,
@@ -2261,13 +2214,60 @@
           "sentiment": -0.467
         }
       }
+    },
+    {
+      "time": "2026-12-20T00:24:22.522Z",
+      "danger": 0.592,
+      "sentiment": -0.377,
+      "channels": {
+        "idfonline": {
+          "danger": 0.45,
+          "sentiment": -0.333
+        },
+        "israeldefenseforces": {
+          "danger": 0.5,
+          "sentiment": 0.167
+        },
+        "abualiexpress": {
+          "danger": 0.543,
+          "sentiment": -0.767
+        },
+        "OSINTdefender": {
+          "danger": 0.546,
+          "sentiment": -0.433
+        },
+        "irna_1313": {
+          "danger": 0.668,
+          "sentiment": -0.4
+        },
+        "sepah_pasdaran": {
+          "danger": 0.335,
+          "sentiment": -0.567
+        },
+        "almanarnews": {
+          "danger": 0.516,
+          "sentiment": 0.167
+        },
+        "C_Military1": {
+          "danger": 0.699,
+          "sentiment": -0.133
+        },
+        "almayadeen": {
+          "danger": 0.675,
+          "sentiment": -0.833
+        },
+        "QudsN": {
+          "danger": 0.992,
+          "sentiment": -0.633
+        }
+      }
     }
   ],
   "channel_data": {
     "idfonline": {
       "name": "IDF",
       "num_messages": 15,
-      "raw_sentiment": -0.3,
+      "raw_sentiment": -0.3333333333333333,
       "knn_danger_metric": 0.4495848927539366
     },
     "israeldefenseforces": {
@@ -2279,32 +2279,32 @@
     "abualiexpress": {
       "name": "Israel_OSINT",
       "num_messages": 15,
-      "raw_sentiment": -0.7,
-      "knn_danger_metric": 0.5204533385621621
+      "raw_sentiment": -0.7666666666666667,
+      "knn_danger_metric": 0.5431141607264085
     },
     "OSINTdefender": {
       "name": "Global_OSINT",
       "num_messages": 15,
-      "raw_sentiment": -0.3333333333333333,
+      "raw_sentiment": -0.43333333333333335,
       "knn_danger_metric": 0.5458157177944475
     },
     "irna_1313": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.6666666666666666,
-      "knn_danger_metric": 0.5406005293399734
+      "raw_sentiment": -0.4,
+      "knn_danger_metric": 0.6679289951681662
     },
     "sepah_pasdaran": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.5,
-      "knn_danger_metric": 0.2905245644159493
+      "raw_sentiment": -0.5666666666666667,
+      "knn_danger_metric": 0.33490286384137585
     },
     "almanarnews": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": 0.2,
-      "knn_danger_metric": 0.4476700763111393
+      "raw_sentiment": 0.16666666666666666,
+      "knn_danger_metric": 0.51572784884992
     },
     "C_Military1": {
       "name": "Hezbollah",
@@ -2315,14 +2315,14 @@
     "almayadeen": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.5333333333333333,
-      "knn_danger_metric": 0.6614743490032675
+      "raw_sentiment": -0.8333333333333334,
+      "knn_danger_metric": 0.6752379776253793
     },
     "QudsN": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.4666666666666667,
-      "knn_danger_metric": 0.7084363116342878
+      "raw_sentiment": -0.6333333333333333,
+      "knn_danger_metric": 0.9919209045518541
     }
   },
   "semantic_logs": [
@@ -2348,9 +2348,23 @@
       "semantic_danger_knn": 1
     },
     {
+      "channelId": "abualiexpress",
+      "channel": "Israel_OSINT",
+      "text": "אבראהים אבו אלקיעאן, איש העסקים הבדואי שעמד לרוץ לכנסת ברשימת תל&quot;מ של משה בוגי יעלון והורשע במגע עם סוכן חוץ ומסירת ידיעה לאויב, מת היום משבץ.  מצורף סרטון עבר שלו בו הוא מציין שאמו היא פלסטינית ממחנה הפליטים אלערוב מצפון לחברון.  תגובה אחת",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
       "channelId": "irna_1313",
       "channel": "IRGC",
-      "text": "امدادرسانی به ۴۶۴ نفر در برف و کولاک مازندران    مدیرعامل جمعیت هلال‌احمر مازندران از امدادرسانی به ۱۸۶ خانوار گرفتار در برف و کولاک در محورهای مختلف استان خبر داد و گفت: در جریان عملیات نیروهای امدادی ۱۲۵ نفر به مناطق امن منتقل شدند.    ادامه خبر  irna_sari",
+      "text": "جمعیت عظیم حامیان مقاومت در شهرهای مختلف عراق #ایرنا_جهان",
+      "absolute_sentiment": 1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "sepah_pasdaran",
+      "channel": "IRGC",
+      "text": "☑️ زلزلهٔ ۵.۷ ریشتری در استان وان ترکیه  وزیر محیط زیست ترکیه از وقوع زمین‌لرزه‌ای به بزرگی ۵.۷ ریشتر در منطقهٔ مرادیه، واقع در استان وان خبر داد. &lrm;✅ @sepah_pasdaran",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
@@ -2366,20 +2380,6 @@
       "channel": "Hezbollah",
       "text": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 130 غارة جوية&nbsp;استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز وصعدة ولحج وحجة والحديدة وذلك من خلال طائرات &quot;F-15&quot; و &quot;تايفون&quot; أقلعت من قاعدتي خميس مشيط والطائف وخلفت عشرات الشهداء والجرحى جلُّهم من النساء والأطفال. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 8430 غارة جوية وصاروخا.  http://t.me/army21ye",
       "absolute_sentiment": 1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "اليمن: العميد سريع: نحذر الموظفين والعاملين والمتواجدين بالقرب من الموانئ بإخلائها فوراً وندعو الشركات الملاحية لإخلاء سفنها منها",
-      "absolute_sentiment": 1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "لبنان: مراسل الميادين في الجنوب: جيش الاحتلال الإسرائيلي ينفذ تفجيراً في وادي زبقين",
-      "absolute_sentiment": 0,
       "semantic_danger_knn": 1
     },
     {
@@ -2425,9 +2425,9 @@
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "QudsN",
+      "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "شرطة الاحتلال تقمع تظاهرة حاشدة للمستوطنين ضد حكومة &quot;أيزنكوت&quot; في &quot;تل أبيب&quot;.",
+      "text": "اليمن: وكالة سبأ بصنعاء : إصابة مواطن وتضرر عدد من المنازل جراء عدوان سعودي على حي الفوارس بمديرية آزال شرقي العاصمة صنعاء",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     }
