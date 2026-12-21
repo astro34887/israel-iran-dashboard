@@ -1,58 +1,11 @@
 {
-  "last_updated": "2026-12-21T00:07:58.852Z",
+  "last_updated": "2026-12-21T06:48:10.178Z",
   "tension": {
     "level": "ESCALATING",
-    "global_knn_danger": "0.57",
-    "global_norm_sentiment": "-0.28"
+    "global_knn_danger": "0.55",
+    "global_norm_sentiment": "-0.31"
   },
   "timeline": [
-    {
-      "time": "2026-12-02T23:46:19.502Z",
-      "danger": 0.534,
-      "sentiment": -0.251,
-      "channels": {
-        "idfonline": {
-          "danger": 0.45,
-          "sentiment": -0.3
-        },
-        "israeldefenseforces": {
-          "danger": 0.5,
-          "sentiment": 0.167
-        },
-        "abualiexpress": {
-          "danger": 0.382,
-          "sentiment": -0.433
-        },
-        "OSINTdefender": {
-          "danger": 0.574,
-          "sentiment": -0.533
-        },
-        "irna_1313": {
-          "danger": 0.543,
-          "sentiment": -0.846
-        },
-        "sepah_pasdaran": {
-          "danger": 0.402,
-          "sentiment": -0.2
-        },
-        "almanarnews": {
-          "danger": 0.404,
-          "sentiment": 0.167
-        },
-        "C_Military1": {
-          "danger": 0.699,
-          "sentiment": -0.2
-        },
-        "almayadeen": {
-          "danger": 0.607,
-          "sentiment": -0.2
-        },
-        "QudsN": {
-          "danger": 0.781,
-          "sentiment": -0.133
-        }
-      }
-    },
     {
       "time": "2026-12-03T23:28:57.120Z",
       "danger": 0.531,
@@ -2261,6 +2214,53 @@
           "sentiment": -0.667
         }
       }
+    },
+    {
+      "time": "2026-12-21T06:48:10.178Z",
+      "danger": 0.555,
+      "sentiment": -0.314,
+      "channels": {
+        "idfonline": {
+          "danger": 0.45,
+          "sentiment": -0.333
+        },
+        "israeldefenseforces": {
+          "danger": 0.5,
+          "sentiment": 0.167
+        },
+        "abualiexpress": {
+          "danger": 0.567,
+          "sentiment": -0.267
+        },
+        "OSINTdefender": {
+          "danger": 0.547,
+          "sentiment": -0.333
+        },
+        "irna_1313": {
+          "danger": 0.468,
+          "sentiment": -0.267
+        },
+        "sepah_pasdaran": {
+          "danger": 0.297,
+          "sentiment": -0.467
+        },
+        "almanarnews": {
+          "danger": 0.534,
+          "sentiment": -0.5
+        },
+        "C_Military1": {
+          "danger": 0.739,
+          "sentiment": -0.333
+        },
+        "almayadeen": {
+          "danger": 0.744,
+          "sentiment": -0.4
+        },
+        "QudsN": {
+          "danger": 0.702,
+          "sentiment": -0.409
+        }
+      }
     }
   ],
   "channel_data": {
@@ -2279,8 +2279,8 @@
     "abualiexpress": {
       "name": "Israel_OSINT",
       "num_messages": 15,
-      "raw_sentiment": -0.3333333333333333,
-      "knn_danger_metric": 0.4968317795783203
+      "raw_sentiment": -0.26666666666666666,
+      "knn_danger_metric": 0.5673327388230225
     },
     "OSINTdefender": {
       "name": "Global_OSINT",
@@ -2291,38 +2291,38 @@
     "irna_1313": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.16666666666666666,
-      "knn_danger_metric": 0.44101462989616935
+      "raw_sentiment": -0.26666666666666666,
+      "knn_danger_metric": 0.4682632546018556
     },
     "sepah_pasdaran": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.7,
-      "knn_danger_metric": 0.3341537308965522
+      "raw_sentiment": -0.4666666666666667,
+      "knn_danger_metric": 0.2971392068471864
     },
     "almanarnews": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": 0.1,
-      "knn_danger_metric": 0.4402104058784778
+      "raw_sentiment": -0.5,
+      "knn_danger_metric": 0.5341108221164416
     },
     "C_Military1": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": -0.2,
-      "knn_danger_metric": 0.7277532715878048
+      "raw_sentiment": -0.3333333333333333,
+      "knn_danger_metric": 0.739252211031837
     },
     "almayadeen": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.3,
-      "knn_danger_metric": 0.7771233485960771
+      "raw_sentiment": -0.4,
+      "knn_danger_metric": 0.7437900152627439
     },
     "QudsN": {
       "name": "Arab_Axis",
-      "num_messages": 15,
-      "raw_sentiment": -0.6666666666666666,
-      "knn_danger_metric": 0.9641483064517153
+      "num_messages": 11,
+      "raw_sentiment": -0.4090909090909091,
+      "knn_danger_metric": 0.7018714409080509
     }
   },
   "semantic_logs": [
@@ -2336,15 +2336,22 @@
     {
       "channelId": "abualiexpress",
       "channel": "Israel_OSINT",
-      "text": "מפלגת בל&quot;ד נגד השב&quot;כ בעקבות חשיפת עיתון &quot;הארץ&quot; לפיה ראש השב&quot;כ וסגנו הנחו לעקוב אחר פעילותן של המפלגות הערביות בדגש על בל&quot;ד, חד&quot;ש והמפלגה הקומוניסטית, בתואנה של &quot;ליבוי הרגש הלאומי הפלסטיני&quot; בקרב האזרחים הערבים.   מתוך הודעת בל&quot;ד:  הנחיות אלה של השב&quot;כ נועדו…",
+      "text": "דובר צה&quot;ל:  לפני זמן קצר, התקבלו דיווחים על הצתה במרחב הסמוך לגבעת רונן ולאחר מכן על הצתות בכפר בורין וכניסה של עשרות ישראלים למרחב הכפר.   בעקבות הדיווחים כוחות צה״ל, מג״ב ושב״כ קפצו למרחב.   כתוצאה מההצתות והאלימות בכפר נפצעו מספר פלסטינים אשר פונו לקבלת…",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "abualiexpress",
       "channel": "Israel_OSINT",
-      "text": "דובר צה&quot;ל:  לפני זמן קצר, התקבלו דיווחים על הצתה במרחב הסמוך לגבעת רונן ולאחר מכן על הצתות בכפר בורין וכניסה של עשרות ישראלים למרחב הכפר.   בעקבות הדיווחים כוחות צה״ל, מג״ב ושב״כ קפצו למרחב.   כתוצאה מההצתות והאלימות בכפר נפצעו מספר פלסטינים אשר פונו לקבלת…",
+      "text": "אלה ההצתות בכפר בורין - שהגיעו בתגובה להצתה ליד גבעת רונן.  תגובה אחת",
       "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "abualiexpress",
+      "channel": "Israel_OSINT",
+      "text": "הוול סטריט ג&#39;ורנל: משבר גז חמור באיראן - הסיבה: התקיפות הישראליות על שדה פארס דרום במהלך מבצע שאגת הארי   הוול סטריט ג&#39;ורנל מדווח על משבר חמור של גז וחשמל הנובע ישירות מהתקיפה הישראלית באחד מימיו של מבצע שאגת הארי על שדה הגז פארס דרום - פגיעה שהאיראנים לא…",
+      "absolute_sentiment": -0.5,
       "semantic_danger_knn": 1
     },
     {
@@ -2355,24 +2362,17 @@
       "semantic_danger_knn": 1
     },
     {
+      "channelId": "almanarnews",
+      "channel": "Hezbollah",
+      "text": "🔵 مستوطنون يستهدفون الفلسطينيين وممتلكاتهم جنوب نابلس https://almanar.com.lb/article/1474137/?s=tg",
+      "absolute_sentiment": 0.5,
+      "semantic_danger_knn": 1
+    },
+    {
       "channelId": "C_Military1",
       "channel": "Hezbollah",
       "text": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 146 غارة جوية استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج ومأرب وحجة والحديدة والجوف وإب والضالع وذلك من خلال طائرات &quot;F-15&quot; و &quot;تايفون&quot; أقلعت من قاعدتي خميس مشيط والطائف وخلفت شهداء وجرحى من المدنيين بينهم أطفال ونساء.  ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 8576 غارة جوية وصاروخا.  http://t.me/army21ye",
       "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "لبنان: حزب الله: نطالب الجيش اللبناني والقوى الأمنية بالإسراع في كشف ملابسات الجريمة وإلقاء القبض على جميع القتلة",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "لبنان: حزب الله: السلطة اللبنانية تتحمل المسؤولية عما آلت إليه الأوضاع نتيجة سياساتها ومواقفها وإذعانها لسفراء الفتنة والتحريض",
-      "absolute_sentiment": 0.5,
       "semantic_danger_knn": 1
     },
     {
@@ -2425,9 +2425,9 @@
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "QudsN",
+      "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "جانب من اقتحام قوات الاحتلال حي الهدف بمحيط مخيم جنين",
+      "text": "اليمن: وكالة &quot;سبأ&quot; بصنعاء: 4 شهداء بينهم أم وطفلاها وإصابة 3 آخرين بغارة جوية سعودية استهدفت منزلهم شمالي محافظة الضالع جنوب اليمن",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     }
