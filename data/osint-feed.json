@@ -1,58 +1,11 @@
 {
-  "last_updated": "2026-12-22T13:24:27.332Z",
+  "last_updated": "2026-12-22T20:09:29.055Z",
   "tension": {
     "level": "ESCALATING",
     "global_knn_danger": "0.56",
-    "global_norm_sentiment": "-0.23"
+    "global_norm_sentiment": "-0.27"
   },
   "timeline": [
-    {
-      "time": "2026-12-05T12:52:59.182Z",
-      "danger": 0.577,
-      "sentiment": -0.1,
-      "channels": {
-        "idfonline": {
-          "danger": 0.45,
-          "sentiment": -0.333
-        },
-        "israeldefenseforces": {
-          "danger": 0.5,
-          "sentiment": 0.167
-        },
-        "abualiexpress": {
-          "danger": 0.603,
-          "sentiment": -0.533
-        },
-        "OSINTdefender": {
-          "danger": 0.588,
-          "sentiment": -0.2
-        },
-        "irna_1313": {
-          "danger": 0.446,
-          "sentiment": 0.167
-        },
-        "sepah_pasdaran": {
-          "danger": 0.56,
-          "sentiment": -0.067
-        },
-        "almanarnews": {
-          "danger": 0.419,
-          "sentiment": 0.167
-        },
-        "C_Military1": {
-          "danger": 0.806,
-          "sentiment": -0.433
-        },
-        "almayadeen": {
-          "danger": 0.605,
-          "sentiment": 0.467
-        },
-        "QudsN": {
-          "danger": 0.793,
-          "sentiment": -0.4
-        }
-      }
-    },
     {
       "time": "2026-12-05T21:05:13.243Z",
       "danger": 0.525,
@@ -2261,13 +2214,60 @@
           "sentiment": -0.433
         }
       }
+    },
+    {
+      "time": "2026-12-22T20:09:29.055Z",
+      "danger": 0.564,
+      "sentiment": -0.27,
+      "channels": {
+        "idfonline": {
+          "danger": 0.45,
+          "sentiment": -0.333
+        },
+        "israeldefenseforces": {
+          "danger": 0.5,
+          "sentiment": 0.167
+        },
+        "abualiexpress": {
+          "danger": 0.52,
+          "sentiment": -0.2
+        },
+        "OSINTdefender": {
+          "danger": 0.522,
+          "sentiment": 0.033
+        },
+        "irna_1313": {
+          "danger": 0.411,
+          "sentiment": -0.3
+        },
+        "sepah_pasdaran": {
+          "danger": 0.451,
+          "sentiment": -0.533
+        },
+        "almanarnews": {
+          "danger": 0.538,
+          "sentiment": -0.067
+        },
+        "C_Military1": {
+          "danger": 0.796,
+          "sentiment": -0.333
+        },
+        "almayadeen": {
+          "danger": 0.696,
+          "sentiment": -0.633
+        },
+        "QudsN": {
+          "danger": 0.757,
+          "sentiment": -0.5
+        }
+      }
     }
   ],
   "channel_data": {
     "idfonline": {
       "name": "IDF",
       "num_messages": 15,
-      "raw_sentiment": -0.3,
+      "raw_sentiment": -0.3333333333333333,
       "knn_danger_metric": 0.4495848927539366
     },
     "israeldefenseforces": {
@@ -2278,9 +2278,9 @@
     },
     "abualiexpress": {
       "name": "Israel_OSINT",
-      "num_messages": 13,
-      "raw_sentiment": -0.6153846153846154,
-      "knn_danger_metric": 0.5279596565430292
+      "num_messages": 15,
+      "raw_sentiment": -0.2,
+      "knn_danger_metric": 0.5195642421058625
     },
     "OSINTdefender": {
       "name": "Global_OSINT",
@@ -2291,38 +2291,38 @@
     "irna_1313": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.36666666666666664,
-      "knn_danger_metric": 0.7264914830055376
+      "raw_sentiment": -0.3,
+      "knn_danger_metric": 0.411425850017432
     },
     "sepah_pasdaran": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.26666666666666666,
-      "knn_danger_metric": 0.3633189727263944
+      "raw_sentiment": -0.5333333333333333,
+      "knn_danger_metric": 0.45123545932432035
     },
     "almanarnews": {
       "name": "Hezbollah",
       "num_messages": 15,
       "raw_sentiment": -0.06666666666666667,
-      "knn_danger_metric": 0.38667214184267007
+      "knn_danger_metric": 0.5377244715495649
     },
     "C_Military1": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": -0.2,
-      "knn_danger_metric": 0.6652358598797011
+      "raw_sentiment": -0.3333333333333333,
+      "knn_danger_metric": 0.7957458999722334
     },
     "almayadeen": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.3,
-      "knn_danger_metric": 0.5475773482461188
+      "raw_sentiment": -0.6333333333333333,
+      "knn_danger_metric": 0.695919822236649
     },
     "QudsN": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.43333333333333335,
-      "knn_danger_metric": 0.9288026989413461
+      "raw_sentiment": -0.5,
+      "knn_danger_metric": 0.75713279523908
     }
   },
   "semantic_logs": [
@@ -2334,100 +2334,100 @@
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "irna_1313",
+      "channelId": "abualiexpress",
+      "channel": "Israel_OSINT",
+      "text": "חסאם אלאסטל, מפקד המיליציות המתנגדות לחמאס באזור ח&#39;אן יונס:  תפסנו את נשקו של יחיא סנואר. בקרוב ניקח את הנשק של כל החמאסניקים.  תגובה אחת",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "abualiexpress",
+      "channel": "Israel_OSINT",
+      "text": "דובר צה&quot;ל: במהלך פעילות מבצעית של כוחות צה&quot;ל לפני זמן קצר במרחב טובאס שבחטיבת מנשה, מחבל זרק מטען לעבר כוח. הכוח ירה לעברו וחיסל אותו.  אין נפגעים לכוחותינו. ## ע&quot;פ מקורות פלסטינים המחבל שחוסל הוא מחמד עבד א-ראזק - בן 16. מצורפת תמונתו.  תגובה אחת",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "abualiexpress",
+      "channel": "Israel_OSINT",
+      "text": "דובר צה&quot;ל: במהלך פעילות מבצעית של כוחות צה&quot;ל לפני זמן קצר במרחב טובאס שבחטיבת מנשה, מחבל זרק מטען לעבר כוח. הכוח ירה לעברו וחיסל אותו.  אין נפגעים לכוחותינו. ## ע&quot;פ מקורות פלסטינים המחבל שחוסל הוא מחמד עבד א-ראזק - בן 16. מצורפת תמונתו.  תגובה אחת",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "sepah_pasdaran",
       "channel": "IRGC",
-      "text": "دفتر رسانه امنیتی نیروهای مسلح عراق حمله پهپادی به شهروندان ایرانی در ذی‌قار را محکوم کرد  🔹دفتر رسانه‌ای دستگاه امنیتی نیروهای مسلح عراق با محکوم کردن حمله پهپادی در استان ذی‌قار که به ترور شهروندان ایرانی در خاک این کشور منجر شد، این اقدام را نقض آشکار حاکمیت…",
+      "text": "&rlm;اکانت صابرین نیوز در توئیتر: تا ساعاتی دیگر عملیات انتقام ترور  «شهید مجید یوسف پرسه» انجام می‌شود. &rlm;این شهید در حمله تروریستی شامگاه دوشنبه(۳۰ آذر) در کشور عراق به شهادت رسید. &lrm; #مجید_یوسف_پرسه ✅ &rlm;@sepah_pasdaran",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almanarnews",
       "channel": "Hezbollah",
-      "text": "📹 الرئيس بري يستقبل الفرزلي ووفداً اغترابياً من نيجيريا ويبحث أوضاع الجالية اللبنانية https://almanar.com.lb/article/1478832/?s=tg",
-      "absolute_sentiment": 0.5,
+      "text": "📹 إدانات رسمية وشعبية في العراق عقب اعتداء أميركي استهدف سيارة جنوب البلاد وأوقع شهداء وجرحى https://almanar.com.lb/article/1480072/?s=tg",
+      "absolute_sentiment": 1,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "اليمن: العميد يحيى سريع: العملية الثالثة استهدفت ميناء جيزان وكانت الإصابة دقيقة ومباشرة وخلّفت أضراراً كبيرة في الميناء",
+      "channelId": "C_Military1",
+      "channel": "Hezbollah",
+      "text": "في تمام الساعة 10:54ص اتجه تشكيل قتالي سعودي من طراز ( F-15 ) أقلع من قاعدة خميس مشيط متجها نحو العاصمة صنعاء وعند الساعة 11:31ص شن هذا التشكيل غارة جوية على مخيم أحفاد بلال مخلفا عشرات الشهداء والجرحى جلُّهم من النساء والأطفال. ثم غادر العاصمة صنعاء عند الساعة 11:39ص وعاد إلى نفس القاعدة. هذه الجريمة الوحشية وغيرها من الجرائم لن تمر دون رد وعقاب بإذن الله وقوته.  http://t.me/army21ye",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "C_Military1",
+      "channel": "Hezbollah",
+      "text": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 160 غارة جوية استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز ولحج وصعدة وحجة وإب وذلك من خلال طائرات &quot;F-15&quot; و &quot;تايفون&quot; أقلعت من قاعدتي خميس مشيط والطائف وخلفت عشرات الشهداء والجرحى جلُّهم من النساء والأطفال. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 8860 غارة جوية وصاروخا.  http://t.me/army21ye",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "إيران: مخبر للسفير العراقي في طهران: الحفاظ على العلاقات الإيرانية العراقية يتطلب اهتماماً جاداً بمراعاة الحساسيات المتبادلة",
-      "absolute_sentiment": 0.5,
+      "text": "فلسطين المحتلة: مراسل الميادين في غزة: شهيد متأثرًا بحراحه جراء قصف إسرائيلي قبل أسبوع بالقرب من ملعب فلسطين غربي المدينة",
+      "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "لبنان: النائب قاسم هاشم: بيان الرئيس بري بشأن القرار الاتهامي في قضية انفجار مرفأ بيروت هو موقفنا",
+      "text": "إيران: غريب آبادي: سمعنا أن الحكومة العراقية أدانت هذا العمل لكن بالتأكيد فمجرد الإدانة لا يكفي",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "QudsN",
+      "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "عاجل| مصادر في مستشفيات غزة: شهيدان و13 مصابا بنيران الاحتلال في مناطق عدة بقطاع غزة منذ فجر اليوم.",
+      "text": "إيران: غريب آبادي: نتوقع من الحكومة العراقية أن تعترض بجدية على هذه الجريمة وعليها أيضا أن تطرحه أمام مجلس الأمن الدولي",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "QudsN",
+      "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "عاجل| مصادر صحفية: جيش الاحتلال يدهم عددا من المنازل خلال توغل قواته في قرية الصمدانية جنوب غربي سوريا.",
+      "text": "إيران: غريب آبادي: المواطنون الإيرانيون الذين استشهدوا تقع مسؤولية حماية أرواحهم على عاتق الحكومة العراقية",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "QudsN",
+      "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "وقفة في مدينة الخليل، للمطالبة بالإفراج عن الأطباء الأسرى في سجون الاحتلال.",
+      "text": "إيران: غريب آبادي: الرسالة التي يحملها هذا العمل الإرهابي هي أن مختلف الدول لن تكون بمنأى عن الأعمال الإجرامية والإرهابية الأميركية",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "QudsN",
+      "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "عاجل| مصادر عبرية: أنباء أولية عن عملية إطلاق نار عند حاجز قلقيلية.",
+      "text": "اليمن: الرئيس مهدي المشاط: الدماء الغالية لن تذهب هدرًا ولقد بات واضحًا تعمد النظام السعودي استهداف كافة مقومات حياة الانسان اليمني",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "QudsN",
+      "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "الاحتلال يطرد الصحفيين من محيط نادي بلاطة خلال اقتحامه نابلس.",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "QudsN",
-      "channel": "Arab_Axis",
-      "text": "إخطارات تطال أكثر من 30 منشأة شرقي القدس.. الاحتلال يصعّد مخططات التهجير  https://qudsn.co/share/219575",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "QudsN",
-      "channel": "Arab_Axis",
-      "text": "الاحتلال ينكل بالفلسطينيين خلال اقتحامه بلدة قباطية في جنين.",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "QudsN",
-      "channel": "Arab_Axis",
-      "text": "عاجل| غارة من طائرات الاحتلال في شارع الجلاء بمدينة غزة.",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "QudsN",
-      "channel": "Arab_Axis",
-      "text": "عاجل| الاحتلال يقصف سيارة في شارع الجلاء بمدينة غزة.",
+      "text": "اليمن: الرئيس المشاط: الجرائم السعودية استخدمت فيها الأسلحة والذخائر الأميركية والبريطانية نفسها التي استخدمها كيان الاحتلال",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     }
