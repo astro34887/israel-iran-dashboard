@@ -1,58 +1,11 @@
 {
-  "last_updated": "2026-12-21T23:25:15.779Z",
+  "last_updated": "2026-12-22T05:21:20.530Z",
   "tension": {
     "level": "ESCALATING",
-    "global_knn_danger": "0.54",
-    "global_norm_sentiment": "-0.24"
+    "global_knn_danger": "0.57",
+    "global_norm_sentiment": "-0.14"
   },
   "timeline": [
-    {
-      "time": "2026-12-04T21:20:01.155Z",
-      "danger": 0.537,
-      "sentiment": -0.303,
-      "channels": {
-        "idfonline": {
-          "danger": 0.45,
-          "sentiment": -0.333
-        },
-        "israeldefenseforces": {
-          "danger": 0.5,
-          "sentiment": 0.167
-        },
-        "abualiexpress": {
-          "danger": 0.512,
-          "sentiment": -0.567
-        },
-        "OSINTdefender": {
-          "danger": 0.588,
-          "sentiment": -0.2
-        },
-        "irna_1313": {
-          "danger": 0.447,
-          "sentiment": -0.767
-        },
-        "sepah_pasdaran": {
-          "danger": 0.308,
-          "sentiment": -0.467
-        },
-        "almanarnews": {
-          "danger": 0.277,
-          "sentiment": 0.133
-        },
-        "C_Military1": {
-          "danger": 0.726,
-          "sentiment": -0.5
-        },
-        "almayadeen": {
-          "danger": 0.836,
-          "sentiment": -0.1
-        },
-        "QudsN": {
-          "danger": 0.725,
-          "sentiment": -0.4
-        }
-      }
-    },
     {
       "time": "2026-12-05T03:17:46.040Z",
       "danger": 0.564,
@@ -2261,13 +2214,60 @@
           "sentiment": -0.267
         }
       }
+    },
+    {
+      "time": "2026-12-22T05:21:20.530Z",
+      "danger": 0.572,
+      "sentiment": -0.14,
+      "channels": {
+        "idfonline": {
+          "danger": 0.45,
+          "sentiment": -0.3
+        },
+        "israeldefenseforces": {
+          "danger": 0.5,
+          "sentiment": 0.167
+        },
+        "abualiexpress": {
+          "danger": 0.461,
+          "sentiment": -0.667
+        },
+        "OSINTdefender": {
+          "danger": 0.547,
+          "sentiment": -0.233
+        },
+        "irna_1313": {
+          "danger": 0.561,
+          "sentiment": 0
+        },
+        "sepah_pasdaran": {
+          "danger": 0.619,
+          "sentiment": -0.2
+        },
+        "almanarnews": {
+          "danger": 0.545,
+          "sentiment": -0.433
+        },
+        "C_Military1": {
+          "danger": 0.731,
+          "sentiment": 0.233
+        },
+        "almayadeen": {
+          "danger": 0.427,
+          "sentiment": 0.167
+        },
+        "QudsN": {
+          "danger": 0.877,
+          "sentiment": -0.133
+        }
+      }
     }
   ],
   "channel_data": {
     "idfonline": {
       "name": "IDF",
       "num_messages": 15,
-      "raw_sentiment": -0.3333333333333333,
+      "raw_sentiment": -0.3,
       "knn_danger_metric": 0.4495848927539366
     },
     "israeldefenseforces": {
@@ -2280,49 +2280,49 @@
       "name": "Israel_OSINT",
       "num_messages": 15,
       "raw_sentiment": -0.6666666666666666,
-      "knn_danger_metric": 0.4694832297389089
+      "knn_danger_metric": 0.46106075042716294
     },
     "OSINTdefender": {
       "name": "Global_OSINT",
       "num_messages": 15,
-      "raw_sentiment": -0.3333333333333333,
+      "raw_sentiment": -0.23333333333333334,
       "knn_danger_metric": 0.5473064824662631
     },
     "irna_1313": {
       "name": "IRGC",
-      "num_messages": 15,
-      "raw_sentiment": -0.3333333333333333,
-      "knn_danger_metric": 0.4711207723859202
+      "num_messages": 13,
+      "raw_sentiment": 0,
+      "knn_danger_metric": 0.5607687244762609
     },
     "sepah_pasdaran": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.4,
-      "knn_danger_metric": 0.535685412790347
+      "raw_sentiment": -0.2,
+      "knn_danger_metric": 0.6190701528541187
     },
     "almanarnews": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": -0.13333333333333333,
-      "knn_danger_metric": 0.4175621636300659
+      "raw_sentiment": -0.43333333333333335,
+      "knn_danger_metric": 0.5451834053880783
     },
     "C_Military1": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": -0.23333333333333334,
-      "knn_danger_metric": 0.7529712534330487
+      "raw_sentiment": 0.23333333333333334,
+      "knn_danger_metric": 0.7314397591967849
     },
     "almayadeen": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": 0.13333333333333333,
+      "raw_sentiment": 0.16666666666666666,
       "knn_danger_metric": 0.4273351980583964
     },
     "QudsN": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.26666666666666666,
-      "knn_danger_metric": 0.8501452380404797
+      "raw_sentiment": -0.13333333333333333,
+      "knn_danger_metric": 0.877142528174689
     }
   },
   "semantic_logs": [
@@ -2357,29 +2357,43 @@
     {
       "channelId": "sepah_pasdaran",
       "channel": "IRGC",
-      "text": "☑️ #الله_اکبر|  منابع عربی از اصابت مستقیم موشک به پایگاه آمریکا در کویت خبر می‌دهند. &lrm;✅ @sepah_pasdaran",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "sepah_pasdaran",
-      "channel": "IRGC",
-      "text": "☑️ تصاویر منتسب به پرواز موشک بالستیک در آسمان کویت &lrm;✅ @sepah_pasdaran",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "sepah_pasdaran",
-      "channel": "IRGC",
       "text": "☑️ تصاویری از شهدای ترور در عراق &lrm;✅ @sepah_pasdaran",
       "absolute_sentiment": 1,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "C_Military1",
+      "channelId": "sepah_pasdaran",
+      "channel": "IRGC",
+      "text": "☑️ تصاویری از پاسخ موشکی نیروی هوافضای سپاه به تجاوز ارتش آمریکا در جاسک &lrm;✅ @sepah_pasdaran",
+      "absolute_sentiment": 0.5,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "sepah_pasdaran",
+      "channel": "IRGC",
+      "text": "☑️ اقامه نماز بر پیکرهای شهدای حمله نظامی آمریکا، مقابل اداره پزشکی قانونی در استان الناصریه. &lrm;✅ @sepah_pasdaran",
+      "absolute_sentiment": 1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almanarnews",
       "channel": "Hezbollah",
-      "text": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 124 غارة جوية استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج وصعدة ومأرب والجوف والحديدة و الضالع وذلك من خلال طائرات &quot;F-15&quot; و &quot;تايفون&quot; أقلعت من قاعدتي خميس مشيط والطائف وخلفت شهداء وجرحى من المدنيين بينهم نساء وأطفال. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 8700 غارةٍ جويةٍ وصاروخٍ.  http://t.me/army21ye",
+      "text": "🔵 ايران | الحرس الثوري يعلن اندلاع حرائق في ناقلتي نفط إثر اصطدامهما بلغمين بحريين في مضيق هرمز https://almanar.com.lb/article/1477237/?s=tg",
       "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almanarnews",
+      "channel": "Hezbollah",
+      "text": "🔵 كيم يعلن اتخاذ تدابير جديدة لتعزيز وضع كوريا الشمالية النووي https://almanar.com.lb/article/1477337/?s=tg",
+      "absolute_sentiment": 0.5,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almanarnews",
+      "channel": "Hezbollah",
+      "text": "🔵 تعرض &quot;البريد الأمريكية&quot; لهجوم إلكتروني واسع النطاق وسرقة بيانات عملائها https://almanar.com.lb/article/1477457/?s=tg",
+      "absolute_sentiment": 0.5,
       "semantic_danger_knn": 1
     },
     {
@@ -2406,29 +2420,15 @@
     {
       "channelId": "QudsN",
       "channel": "Arab_Axis",
-      "text": "مصادر محلية: قوات الاحتلال تقتحم بلدة كفيرت جنوب مدينة جنين",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "QudsN",
-      "channel": "Arab_Axis",
-      "text": "جانب من اقتحام قوات الاحتلال بلدة السيلة الحارثية، غرب جنين.",
+      "text": "جانب من اقتحام قوات الاحتلال مخيم بلاطة شرق نابلس، وسط حملة مداهمات للمنازل",
       "absolute_sentiment": 0.5,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "QudsN",
       "channel": "Arab_Axis",
-      "text": "مصادر محلية: قوات الاحتلال تقتحم قرية فحمة جنوب غرب جنين.",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "QudsN",
-      "channel": "Arab_Axis",
-      "text": "مصادر محلية: قوات الاحتلال تداهم منزلاً خلال اقتحام بلدة اليامون، غرب جنين.",
-      "absolute_sentiment": -1,
+      "text": "مصادر محلية: قوات الاحتلال تعتقل 8 فلسطينيين خلال اقتحام بلدة فرخة قضاء سلفيت، وهم:  - أحمد مصطفى الشريف  - مروان صابر مهرة  - أحمد عبد المجيد حجاج  - أحمد محمد عبد الغني  - راسم عبد الكريم رزق الله - أحمد باسم رزق الله - جهاد عبد الله قنبز - عبد الرحمن عماد شباك",
+      "absolute_sentiment": 0,
       "semantic_danger_knn": 1
     }
   ]
