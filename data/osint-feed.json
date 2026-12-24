@@ -1,58 +1,11 @@
 {
-  "last_updated": "2026-12-24T08:13:53.536Z",
+  "last_updated": "2026-12-24T16:06:01.353Z",
   "tension": {
     "level": "ESCALATING",
-    "global_knn_danger": "0.55",
+    "global_knn_danger": "0.51",
     "global_norm_sentiment": "-0.26"
   },
   "timeline": [
-    {
-      "time": "2026-12-08T00:16:30.141Z",
-      "danger": 0.55,
-      "sentiment": -0.36,
-      "channels": {
-        "idfonline": {
-          "danger": 0.45,
-          "sentiment": -0.333
-        },
-        "israeldefenseforces": {
-          "danger": 0.5,
-          "sentiment": 0.167
-        },
-        "abualiexpress": {
-          "danger": 0.692,
-          "sentiment": -0.467
-        },
-        "OSINTdefender": {
-          "danger": 0.55,
-          "sentiment": -0.5
-        },
-        "irna_1313": {
-          "danger": 0.479,
-          "sentiment": -0.4
-        },
-        "sepah_pasdaran": {
-          "danger": 0.377,
-          "sentiment": -0.833
-        },
-        "almanarnews": {
-          "danger": 0.294,
-          "sentiment": 0
-        },
-        "C_Military1": {
-          "danger": 0.793,
-          "sentiment": -0.767
-        },
-        "almayadeen": {
-          "danger": 0.558,
-          "sentiment": -0.233
-        },
-        "QudsN": {
-          "danger": 0.802,
-          "sentiment": -0.233
-        }
-      }
-    },
     {
       "time": "2026-12-08T11:35:24.946Z",
       "danger": 0.544,
@@ -2261,6 +2214,53 @@
           "sentiment": -0.115
         }
       }
+    },
+    {
+      "time": "2026-12-24T16:06:01.353Z",
+      "danger": 0.513,
+      "sentiment": -0.263,
+      "channels": {
+        "idfonline": {
+          "danger": 0.45,
+          "sentiment": -0.333
+        },
+        "israeldefenseforces": {
+          "danger": 0.5,
+          "sentiment": 0.167
+        },
+        "abualiexpress": {
+          "danger": 0.639,
+          "sentiment": -0.6
+        },
+        "OSINTdefender": {
+          "danger": 0.493,
+          "sentiment": -0.333
+        },
+        "irna_1313": {
+          "danger": 0.38,
+          "sentiment": -0.167
+        },
+        "sepah_pasdaran": {
+          "danger": 0.363,
+          "sentiment": -0.2
+        },
+        "almanarnews": {
+          "danger": 0.301,
+          "sentiment": -0.067
+        },
+        "C_Military1": {
+          "danger": 0.714,
+          "sentiment": -0.167
+        },
+        "almayadeen": {
+          "danger": 0.626,
+          "sentiment": -0.5
+        },
+        "QudsN": {
+          "danger": 0.664,
+          "sentiment": -0.433
+        }
+      }
     }
   ],
   "channel_data": {
@@ -2279,8 +2279,8 @@
     "abualiexpress": {
       "name": "Israel_OSINT",
       "num_messages": 15,
-      "raw_sentiment": -0.3,
-      "knn_danger_metric": 0.431834528000986
+      "raw_sentiment": -0.6,
+      "knn_danger_metric": 0.6390842775192372
     },
     "OSINTdefender": {
       "name": "Global_OSINT",
@@ -2290,39 +2290,39 @@
     },
     "irna_1313": {
       "name": "IRGC",
-      "num_messages": 15,
-      "raw_sentiment": 0,
-      "knn_danger_metric": 0.4184181418897703
+      "num_messages": 12,
+      "raw_sentiment": -0.16666666666666666,
+      "knn_danger_metric": 0.3803778265679006
     },
     "sepah_pasdaran": {
       "name": "IRGC",
-      "num_messages": 13,
-      "raw_sentiment": -0.3076923076923077,
-      "knn_danger_metric": 0.37351808153174826
+      "num_messages": 15,
+      "raw_sentiment": -0.2,
+      "knn_danger_metric": 0.36278680965354315
     },
     "almanarnews": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": -0.4,
-      "knn_danger_metric": 0.49336820376545243
+      "raw_sentiment": -0.06666666666666667,
+      "knn_danger_metric": 0.30077490802170753
     },
     "C_Military1": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": -0.43333333333333335,
-      "knn_danger_metric": 0.7937298895066613
+      "raw_sentiment": -0.16666666666666666,
+      "knn_danger_metric": 0.7144903710702862
     },
     "almayadeen": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.5333333333333333,
-      "knn_danger_metric": 0.8129405990912425
+      "raw_sentiment": -0.5,
+      "knn_danger_metric": 0.6257061008346397
     },
     "QudsN": {
       "name": "Arab_Axis",
-      "num_messages": 13,
-      "raw_sentiment": -0.11538461538461539,
-      "knn_danger_metric": 0.6876394704950878
+      "num_messages": 15,
+      "raw_sentiment": -0.43333333333333335,
+      "knn_danger_metric": 0.6635839863119221
     }
   },
   "semantic_logs": [
@@ -2334,9 +2334,30 @@
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "C_Military1",
-      "channel": "Hezbollah",
-      "text": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 156 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز وصعدة وإب والضالع ولحج وذلك من خلال طائرات &quot;F-15&quot; و &quot;تايفون&quot; أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وخلفت عشرات الشهداء والجرحى بينهم نساء وأطفال. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 9016 غارة جوية وصاروخا.  http://t.me/army21ye",
+      "channelId": "abualiexpress",
+      "channel": "Israel_OSINT",
+      "text": "נשיא ארגנטינה חבייר מיליי מגבה את ישראל לחלוטין בעמדתה נגד הפלסטינים:   שאלה: האם אתה סבור שמה שישראל עושה בעזה הוא הגנה עצמית לגיטימית?  מיליי: כל מה שישראל עושה הוא הגנה עצמית לגיטימית.  שאלה: האם אתה מכחיש שנהרגו פלסטינים, בהם גם ילדים פלסטינים?  מיליי:…",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "abualiexpress",
+      "channel": "Israel_OSINT",
+      "text": "יו&quot;ר הרשימה המשותפת דורש במכתב לשר לביטחון הפנים למנוע את קיום הפגנת הימין מול ביתו של ח&quot;כ אחמד טיבי בעיר טייבה.  תגובה אחת",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "abualiexpress",
+      "channel": "Israel_OSINT",
+      "text": "יו&quot;ר הרשימה המשותפת דורש במכתב לשר לביטחון הפנים למנוע את קיום הפגנת הימין מול ביתו של ח&quot;כ אחמד טיבי בעיר טייבה.  תגובה אחת",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "sepah_pasdaran",
+      "channel": "IRGC",
+      "text": "☑️ ۳ کشته و ۷ زخمی درپی انفجار در دمشق  &rlm;🔹 درپی انفجار عصر امروز در خودرویی بمب‌گذاری‌شده در میدان الهدی در دشمق، خبرگزاری رسمی سوریه از کشته‌شدن دست‌کم ۳ نفر و زخمی‌شدن ۷ نفر خبر داد. &lrm;✅ @sepah_pasdaran",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
@@ -2350,86 +2371,65 @@
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "اليمن: العميد سريع: العمليات ردا على المجازر السعودية واستهدافها للأعيان المدنية من مصانع ومدارس ومساكن في صنعاء والمحافظات الحرة",
+      "text": "فلسطين المحتلة: مراسل الميادين: مصاب برصاص قوات الاحتلال في بيت لاهيا شمالي قطاع غزة",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "اليمن: وكالة &quot;سبأ&quot; بصنعاء: عدوان سعودي استهدف بعدد من الغارات مصنع أسمنت عَمْران شمال صنعاء",
+      "text": "فلسطين المحتلة: مراسل الميادين: مصابون جراء قصف طائرة مسيّرة إسرائيلية مجموعة من المواطنين غرب دوار حيدر غربي مدينة غزة",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "إيران: حرس الثورة: إسقاط الطائرة المسيّرة الأميركية MQ-9 جنوبي جاسك",
+      "text": "لبنان: هيئة شؤون الإعلام في تيار المستقبل: يتم التداول عبر وسائل التواصل بدعوات مشبوهة للتظاهر والاعتصام يُزعم أنها صادرة عن التيار",
       "absolute_sentiment": 1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "إيران: حرس الثورة: تدمير الزورق الأميركي الرابع غير المأهول من طراز GARC في مضيق هرمز",
+      "text": "لبنان: تيار المستقبل: ننفي نفياً قاطعاً صحة هذه الدعوات المفبركة التي لا وظيفة لها سوى التضليل وإثارة البلبلة عشية الأعياد",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "لبنان: حزب الله: نعلن عن تعليق جميع التحركات الشعبية اليوم وغداً بمناسبة الميلاد على أن يتم استئناف التحركات بعد انتهاء المناسبة",
+      "text": "فلسطين المحتلة: مجمع العودة الصحي: 4 إصابات جراء استهداف طائرات الاحتلال الإسرائيلي تجمعاً للمواطنين شمال مخيم النصيرات وسط قطاع غزة",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "QudsN",
+      "channel": "Arab_Axis",
+      "text": "اللحظات الأولى لإصابة شاب برصاص الاحتلال في مشروع بيت لاهيا، شمال قطاع غزة.",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "C_Military1",
+      "channel": "Hezbollah",
+      "text": "#إعلام_العدو   المتحدث باسم الشاباك:  إيران تعمل سرّاً على التحريض على العنف وتعميق الاستقطاب الاجتماعي على خلفية الاحتجاجات.  نتيجة التحقيقات التي أجراها الشاباك، والبلاغات التي قدمها مواطنون إلى الأجهزة الأمنية خلال الفترة الأخيرة، يرصد الشاباك، كما رصد في الماضي أيضاً، جهوداً متزايدة من جهات إيرانية للتحريض واستغلال مواطنين إسرائيليين على خلفية الاحتجاجات في &quot;إسرائيل&quot;.  وتتمثل أساليب العمل الإيرانية، من بين أمور أخرى، في نشر محتويات تحريضية عبر الإنترنت، وتأجيج الانقسامات والاستقطاب داخل المجتمع الإسرائيلي، وقد تشمل أيضاً التواصل المباشر مع مواطنين إسرائيليين بهدف دفعهم إلى تنفيذ أعمال عنف تحت غطاء احتجاج مشروع.  #الإعلام_الحربي",
       "absolute_sentiment": 0.5,
-      "semantic_danger_knn": 1
+      "semantic_danger_knn": 0.9994008531631051
     },
     {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "لبنان: حزب الله: تمر مناسبة ميلاد نبي الله عيسى هذا العام ومهده في فلسطين لا يزال محتلاً من لصوص الهيكل والدم الفلسطيني لا يجف",
+      "channelId": "C_Military1",
+      "channel": "Hezbollah",
+      "text": "هيئة عمليات التجارة البحرية البريطانية:   تلقّينا بلاغاً عن حادث في محيط شناص بسلطنة عُمان.  أفاد مسؤول أمن الشركة بتعرّض ناقلة نفط لمقذوف مجهول أثناء رسوّها.  جميع أفراد الطاقم بخير، ولم ترد تقارير عن وقوع أي تأثير بيئي.  دعت الهيئة السفن إلى الإبحار بحذر والإبلاغ عن أي نشاط مشبوه، فيما تواصل السلطات التحقيق في الحادث.  #الإعلام_الحربي",
       "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
+      "semantic_danger_knn": 0.9958018373673665
     },
     {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "لبنان: حزب الله: بلدنا لبنان يتعرض لعدوان صهيوني يومي واحتلال لأرضه التي تباركت على يد السيد المسيح",
+      "channelId": "C_Military1",
+      "channel": "Hezbollah",
+      "text": "#إعلام_العدو   القناة 12 العبرية: دعا إيزنكوت نتنياهو غدًا لحضور اجتماع إحاطة أمنية.  #الإعلام_الحربي",
       "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "لبنان: حزب الله: بلدنا يتجرع مرارة الآلام والمآسي بفعل ممارسات سلطة حاكمة تنكرت لحقوق شعبه وتخلت عن سيادته وشرعت الاحتلال الصهيوني",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "لبنان: مراسل الميادين في الجنوب: الطائرات الحربية الإسرائيلية استهدفت بلدة كفرتبنيت",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "QudsN",
-      "channel": "Arab_Axis",
-      "text": "لحظة سقوط جندي إسرائيلي خلال اقتحام قوات الاحتلال بلدة حزما شمال شرقي القدس المحتلة.",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "QudsN",
-      "channel": "Arab_Axis",
-      "text": "مستوطنون يقتحمون المسجد الأقصى المبارك، بحماية شرطة الاحتلال ويؤدون طقوساً وصلوات تلمودية.",
-      "absolute_sentiment": 1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "QudsN",
-      "channel": "Arab_Axis",
-      "text": "استشهاد زوجين وإصابة أطفالهما في خانيونس.. غارات وقصف ونسف متواصل  https://qudsn.co/share/219610",
-      "absolute_sentiment": 0.5,
-      "semantic_danger_knn": 1
+      "semantic_danger_knn": 0.9957890513813449
     }
   ]
 }
