@@ -1,58 +1,11 @@
 {
-  "last_updated": "2026-12-24T16:06:01.353Z",
+  "last_updated": "2026-12-24T21:48:12.856Z",
   "tension": {
     "level": "ESCALATING",
-    "global_knn_danger": "0.51",
-    "global_norm_sentiment": "-0.26"
+    "global_knn_danger": "0.55",
+    "global_norm_sentiment": "-0.28"
   },
   "timeline": [
-    {
-      "time": "2026-12-08T11:35:24.946Z",
-      "danger": 0.544,
-      "sentiment": -0.202,
-      "channels": {
-        "idfonline": {
-          "danger": 0.45,
-          "sentiment": -0.3
-        },
-        "israeldefenseforces": {
-          "danger": 0.5,
-          "sentiment": 0.167
-        },
-        "abualiexpress": {
-          "danger": 0.519,
-          "sentiment": -0.15
-        },
-        "OSINTdefender": {
-          "danger": 0.541,
-          "sentiment": -0.4
-        },
-        "irna_1313": {
-          "danger": 0.547,
-          "sentiment": -0.133
-        },
-        "sepah_pasdaran": {
-          "danger": 0.457,
-          "sentiment": -0.5
-        },
-        "almanarnews": {
-          "danger": 0.288,
-          "sentiment": 0
-        },
-        "C_Military1": {
-          "danger": 0.794,
-          "sentiment": -0.767
-        },
-        "almayadeen": {
-          "danger": 0.768,
-          "sentiment": 0.067
-        },
-        "QudsN": {
-          "danger": 0.573,
-          "sentiment": 0
-        }
-      }
-    },
     {
       "time": "2026-12-08T23:00:05.787Z",
       "danger": 0.538,
@@ -2261,13 +2214,60 @@
           "sentiment": -0.433
         }
       }
+    },
+    {
+      "time": "2026-12-24T21:48:12.856Z",
+      "danger": 0.552,
+      "sentiment": -0.277,
+      "channels": {
+        "idfonline": {
+          "danger": 0.45,
+          "sentiment": -0.3
+        },
+        "israeldefenseforces": {
+          "danger": 0.5,
+          "sentiment": 0.167
+        },
+        "abualiexpress": {
+          "danger": 0.594,
+          "sentiment": -0.333
+        },
+        "OSINTdefender": {
+          "danger": 0.493,
+          "sentiment": -0.333
+        },
+        "irna_1313": {
+          "danger": 0.587,
+          "sentiment": -0.3
+        },
+        "sepah_pasdaran": {
+          "danger": 0.424,
+          "sentiment": -0.4
+        },
+        "almanarnews": {
+          "danger": 0.349,
+          "sentiment": 0.067
+        },
+        "C_Military1": {
+          "danger": 0.715,
+          "sentiment": -0.167
+        },
+        "almayadeen": {
+          "danger": 0.656,
+          "sentiment": -0.633
+        },
+        "QudsN": {
+          "danger": 0.754,
+          "sentiment": -0.533
+        }
+      }
     }
   ],
   "channel_data": {
     "idfonline": {
       "name": "IDF",
       "num_messages": 15,
-      "raw_sentiment": -0.3333333333333333,
+      "raw_sentiment": -0.3,
       "knn_danger_metric": 0.4495848927539366
     },
     "israeldefenseforces": {
@@ -2279,8 +2279,8 @@
     "abualiexpress": {
       "name": "Israel_OSINT",
       "num_messages": 15,
-      "raw_sentiment": -0.6,
-      "knn_danger_metric": 0.6390842775192372
+      "raw_sentiment": -0.3333333333333333,
+      "knn_danger_metric": 0.5937592012226511
     },
     "OSINTdefender": {
       "name": "Global_OSINT",
@@ -2290,39 +2290,39 @@
     },
     "irna_1313": {
       "name": "IRGC",
-      "num_messages": 12,
-      "raw_sentiment": -0.16666666666666666,
-      "knn_danger_metric": 0.3803778265679006
+      "num_messages": 15,
+      "raw_sentiment": -0.3,
+      "knn_danger_metric": 0.587199281494118
     },
     "sepah_pasdaran": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.2,
-      "knn_danger_metric": 0.36278680965354315
+      "raw_sentiment": -0.4,
+      "knn_danger_metric": 0.4240923834993518
     },
     "almanarnews": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": -0.06666666666666667,
-      "knn_danger_metric": 0.30077490802170753
+      "raw_sentiment": 0.06666666666666667,
+      "knn_danger_metric": 0.34878224806926333
     },
     "C_Military1": {
       "name": "Hezbollah",
       "num_messages": 15,
       "raw_sentiment": -0.16666666666666666,
-      "knn_danger_metric": 0.7144903710702862
+      "knn_danger_metric": 0.7152643248129901
     },
     "almayadeen": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.5,
-      "knn_danger_metric": 0.6257061008346397
+      "raw_sentiment": -0.6333333333333333,
+      "knn_danger_metric": 0.6557155210541273
     },
     "QudsN": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.43333333333333335,
-      "knn_danger_metric": 0.6635839863119221
+      "raw_sentiment": -0.5333333333333333,
+      "knn_danger_metric": 0.7541794923738474
     }
   },
   "semantic_logs": [
@@ -2334,102 +2334,102 @@
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "abualiexpress",
-      "channel": "Israel_OSINT",
-      "text": "נשיא ארגנטינה חבייר מיליי מגבה את ישראל לחלוטין בעמדתה נגד הפלסטינים:   שאלה: האם אתה סבור שמה שישראל עושה בעזה הוא הגנה עצמית לגיטימית?  מיליי: כל מה שישראל עושה הוא הגנה עצמית לגיטימית.  שאלה: האם אתה מכחיש שנהרגו פלסטינים, בהם גם ילדים פלסטינים?  מיליי:…",
-      "absolute_sentiment": -1,
+      "channelId": "irna_1313",
+      "channel": "IRGC",
+      "text": "سفر هیات تجاری بانوان افغانستان به بجنورد  🔹هیات اقتصادی بانوان افغانستان با هدف معرفی ظرفیت‌های تولیدی و اقتصادی خراسان شمالی و توسعه مبادلات تجاری، از دوم تا چهارم دی‌ ۱۴۰۵ به این استان سفر کرد و در جریان این سفر، همایش اقتصادی، بازدید از نمایشگاه توانمندی‌های بانوان و نشست‌های تجاری دوجانبه میان فعالان اقتصادی دو طرف برگزار شد.  📸 عکس: وحید خادمی  https://irna.ir/xjZ3Dp @irna_bojnourd",
+      "absolute_sentiment": 0.5,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "abualiexpress",
-      "channel": "Israel_OSINT",
-      "text": "יו&quot;ר הרשימה המשותפת דורש במכתב לשר לביטחון הפנים למנוע את קיום הפגנת הימין מול ביתו של ח&quot;כ אחמד טיבי בעיר טייבה.  תגובה אחת",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "abualiexpress",
-      "channel": "Israel_OSINT",
-      "text": "יו&quot;ר הרשימה המשותפת דורש במכתב לשר לביטחון הפנים למנוע את קיום הפגנת הימין מול ביתו של ח&quot;כ אחמד טיבי בעיר טייבה.  תגובה אחת",
-      "absolute_sentiment": -1,
+      "channelId": "irna_1313",
+      "channel": "IRGC",
+      "text": "مسابقات پاراگلایدر قهرمانی کشور در بافق یزد آغاز شد    مسابقات پاراگلایدر قهرمانی کشور در ماده فرود دقت، روز پنجشنبه در سایت پروازی ارم بافق یزد آغاز شد.    ادامه خبر  irna_yazd",
+      "absolute_sentiment": 1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "sepah_pasdaran",
       "channel": "IRGC",
-      "text": "☑️ ۳ کشته و ۷ زخمی درپی انفجار در دمشق  &rlm;🔹 درپی انفجار عصر امروز در خودرویی بمب‌گذاری‌شده در میدان الهدی در دشمق، خبرگزاری رسمی سوریه از کشته‌شدن دست‌کم ۳ نفر و زخمی‌شدن ۷ نفر خبر داد. &lrm;✅ @sepah_pasdaran",
+      "text": "☑️ منابع عراقی از حمله به ۲ خودرو در منطقۀ جرف‌النصر عراق خبر می‌دهند &lrm;✅ @sepah_pasdaran",
       "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almanarnews",
+      "channel": "Hezbollah",
+      "text": "الجيش الإيراني: أسقطنا مسيّرة من طراز MQM-170 بالمنطقة الواقعة جنوب جزيرة قشم وغرب مضيق هرمز https://almanar.com.lb/article/1487537/?s=tg",
+      "absolute_sentiment": 0.5,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "C_Military1",
       "channel": "Hezbollah",
-      "text": "#الجمهورية_الإسلامية   العلاقات العامة للقوة البحرية في حرس الثورة الإسلامية:  بالاستعانة بقدرة الله التي لا تنفد، تمكّن مقاتلو القوة البحرية في حرس الثورة الإسلامية، من المجاهدين والمرابطين في البحر، صباح اليوم، من تدمير سفينة سطحية أميركية ذكية وذاتية التشغيل،…",
-      "absolute_sentiment": 1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "فلسطين المحتلة: مراسل الميادين: مصاب برصاص قوات الاحتلال في بيت لاهيا شمالي قطاع غزة",
+      "text": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 146 غارة جوية استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج والجوف وذمار والحديدة وعمران وذلك من خلال طائرات &quot;F-15&quot; و &quot;تايفون&quot; أقلعت من قاعدتي خميس مشيط والطائف وخلفت شهداء وجرحى من المدنيين بينهم أطفال ونساء. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 9162 غارة جوية وصاروخا.  http://t.me/army21ye",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "فلسطين المحتلة: مراسل الميادين: مصابون جراء قصف طائرة مسيّرة إسرائيلية مجموعة من المواطنين غرب دوار حيدر غربي مدينة غزة",
+      "text": "غزة: مراسل الميادين: غارة جوية إسرائيلية تعتدي على منطقة الصفطاوي شمالي مدينة غزة",
+      "absolute_sentiment": 0,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "كوبا: ميغيل دياز كانيل: كوبا حققت منذ بداية العام مستويات عالية من الجاهزية القتالية في إطار عقيدة &quot;حرب الشعب بأسره&quot;",
+      "absolute_sentiment": 0,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "غزة: مراسل الميادين: &quot;جيش&quot; الاحتلال ينفذ عملية نسف شرقي مدينة غزة",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "لبنان: هيئة شؤون الإعلام في تيار المستقبل: يتم التداول عبر وسائل التواصل بدعوات مشبوهة للتظاهر والاعتصام يُزعم أنها صادرة عن التيار",
-      "absolute_sentiment": 1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "لبنان: تيار المستقبل: ننفي نفياً قاطعاً صحة هذه الدعوات المفبركة التي لا وظيفة لها سوى التضليل وإثارة البلبلة عشية الأعياد",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "فلسطين المحتلة: مجمع العودة الصحي: 4 إصابات جراء استهداف طائرات الاحتلال الإسرائيلي تجمعاً للمواطنين شمال مخيم النصيرات وسط قطاع غزة",
+      "text": "لبنان: مراسل الميادين في الجنوب: &quot;جيش&quot; الاحتلال الإسرائيلي ينفذ تفجيراً عنيفاً في وادي زبقين",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "QudsN",
       "channel": "Arab_Axis",
-      "text": "اللحظات الأولى لإصابة شاب برصاص الاحتلال في مشروع بيت لاهيا، شمال قطاع غزة.",
+      "text": "قوات الاحتلال تنكل بعدد من الشبان خلال اقتحام بلدة كفر الديك، غرب سلفيت.",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "C_Military1",
-      "channel": "Hezbollah",
-      "text": "#إعلام_العدو   المتحدث باسم الشاباك:  إيران تعمل سرّاً على التحريض على العنف وتعميق الاستقطاب الاجتماعي على خلفية الاحتجاجات.  نتيجة التحقيقات التي أجراها الشاباك، والبلاغات التي قدمها مواطنون إلى الأجهزة الأمنية خلال الفترة الأخيرة، يرصد الشاباك، كما رصد في الماضي أيضاً، جهوداً متزايدة من جهات إيرانية للتحريض واستغلال مواطنين إسرائيليين على خلفية الاحتجاجات في &quot;إسرائيل&quot;.  وتتمثل أساليب العمل الإيرانية، من بين أمور أخرى، في نشر محتويات تحريضية عبر الإنترنت، وتأجيج الانقسامات والاستقطاب داخل المجتمع الإسرائيلي، وقد تشمل أيضاً التواصل المباشر مع مواطنين إسرائيليين بهدف دفعهم إلى تنفيذ أعمال عنف تحت غطاء احتجاج مشروع.  #الإعلام_الحربي",
+      "channelId": "QudsN",
+      "channel": "Arab_Axis",
+      "text": "لحظة قصف طيران الاحتلال بناية سكنية بمنطقة &quot;عسقولة&quot; في حي الزيتون بمدينة غزة.",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "QudsN",
+      "channel": "Arab_Axis",
+      "text": "مصادر محلية: قوات الاحتلال تقتحم بلدة اليامون، غرب جنين.",
+      "absolute_sentiment": 0,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "QudsN",
+      "channel": "Arab_Axis",
+      "text": "مصادر محلية: قوات الاحتلال تقتحم بلدة فقوعة شرق مدينة جنين.",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "QudsN",
+      "channel": "Arab_Axis",
+      "text": "جانب من اقتحام قوات الاحتلال بلدة السيلة الحارثية غرب جنين، ومداهمة منازل أسرى محررين.",
       "absolute_sentiment": 0.5,
-      "semantic_danger_knn": 0.9994008531631051
-    },
-    {
-      "channelId": "C_Military1",
-      "channel": "Hezbollah",
-      "text": "هيئة عمليات التجارة البحرية البريطانية:   تلقّينا بلاغاً عن حادث في محيط شناص بسلطنة عُمان.  أفاد مسؤول أمن الشركة بتعرّض ناقلة نفط لمقذوف مجهول أثناء رسوّها.  جميع أفراد الطاقم بخير، ولم ترد تقارير عن وقوع أي تأثير بيئي.  دعت الهيئة السفن إلى الإبحار بحذر والإبلاغ عن أي نشاط مشبوه، فيما تواصل السلطات التحقيق في الحادث.  #الإعلام_الحربي",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 0.9958018373673665
-    },
-    {
-      "channelId": "C_Military1",
-      "channel": "Hezbollah",
-      "text": "#إعلام_العدو   القناة 12 العبرية: دعا إيزنكوت نتنياهو غدًا لحضور اجتماع إحاطة أمنية.  #الإعلام_الحربي",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 0.9957890513813449
+      "semantic_danger_knn": 1
     }
   ]
 }
