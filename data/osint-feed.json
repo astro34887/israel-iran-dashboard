@@ -1,58 +1,11 @@
 {
-  "last_updated": "2026-12-24T21:48:12.856Z",
+  "last_updated": "2026-12-25T02:06:43.964Z",
   "tension": {
     "level": "ESCALATING",
-    "global_knn_danger": "0.55",
-    "global_norm_sentiment": "-0.28"
+    "global_knn_danger": "0.61",
+    "global_norm_sentiment": "-0.24"
   },
   "timeline": [
-    {
-      "time": "2026-12-08T23:00:05.787Z",
-      "danger": 0.538,
-      "sentiment": -0.27,
-      "channels": {
-        "idfonline": {
-          "danger": 0.45,
-          "sentiment": -0.333
-        },
-        "israeldefenseforces": {
-          "danger": 0.5,
-          "sentiment": 0.167
-        },
-        "abualiexpress": {
-          "danger": 0.485,
-          "sentiment": -0.333
-        },
-        "OSINTdefender": {
-          "danger": 0.541,
-          "sentiment": -0.4
-        },
-        "irna_1313": {
-          "danger": 0.461,
-          "sentiment": -0.269
-        },
-        "sepah_pasdaran": {
-          "danger": 0.411,
-          "sentiment": -0.533
-        },
-        "almanarnews": {
-          "danger": 0.509,
-          "sentiment": 0.233
-        },
-        "C_Military1": {
-          "danger": 0.823,
-          "sentiment": -0.6
-        },
-        "almayadeen": {
-          "danger": 0.551,
-          "sentiment": -0.133
-        },
-        "QudsN": {
-          "danger": 0.652,
-          "sentiment": -0.5
-        }
-      }
-    },
     {
       "time": "2026-12-09T07:36:01.193Z",
       "danger": 0.508,
@@ -2261,13 +2214,60 @@
           "sentiment": -0.533
         }
       }
+    },
+    {
+      "time": "2026-12-25T02:06:43.964Z",
+      "danger": 0.608,
+      "sentiment": -0.24,
+      "channels": {
+        "idfonline": {
+          "danger": 0.45,
+          "sentiment": -0.333
+        },
+        "israeldefenseforces": {
+          "danger": 0.5,
+          "sentiment": 0.167
+        },
+        "abualiexpress": {
+          "danger": 0.625,
+          "sentiment": -0.467
+        },
+        "OSINTdefender": {
+          "danger": 0.493,
+          "sentiment": -0.333
+        },
+        "irna_1313": {
+          "danger": 0.582,
+          "sentiment": -0.467
+        },
+        "sepah_pasdaran": {
+          "danger": 0.38,
+          "sentiment": -0.033
+        },
+        "almanarnews": {
+          "danger": 0.415,
+          "sentiment": 0.033
+        },
+        "C_Military1": {
+          "danger": 0.888,
+          "sentiment": -0.133
+        },
+        "almayadeen": {
+          "danger": 0.878,
+          "sentiment": -0.533
+        },
+        "QudsN": {
+          "danger": 0.874,
+          "sentiment": -0.3
+        }
+      }
     }
   ],
   "channel_data": {
     "idfonline": {
       "name": "IDF",
       "num_messages": 15,
-      "raw_sentiment": -0.3,
+      "raw_sentiment": -0.3333333333333333,
       "knn_danger_metric": 0.4495848927539366
     },
     "israeldefenseforces": {
@@ -2279,8 +2279,8 @@
     "abualiexpress": {
       "name": "Israel_OSINT",
       "num_messages": 15,
-      "raw_sentiment": -0.3333333333333333,
-      "knn_danger_metric": 0.5937592012226511
+      "raw_sentiment": -0.4666666666666667,
+      "knn_danger_metric": 0.6247491512728449
     },
     "OSINTdefender": {
       "name": "Global_OSINT",
@@ -2291,38 +2291,38 @@
     "irna_1313": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.3,
-      "knn_danger_metric": 0.587199281494118
+      "raw_sentiment": -0.4666666666666667,
+      "knn_danger_metric": 0.5819460704421024
     },
     "sepah_pasdaran": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.4,
-      "knn_danger_metric": 0.4240923834993518
+      "raw_sentiment": -0.03333333333333333,
+      "knn_danger_metric": 0.38011327763286634
     },
     "almanarnews": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": 0.06666666666666667,
-      "knn_danger_metric": 0.34878224806926333
+      "raw_sentiment": 0.03333333333333333,
+      "knn_danger_metric": 0.41470948544969805
     },
     "C_Military1": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": -0.16666666666666666,
-      "knn_danger_metric": 0.7152643248129901
+      "raw_sentiment": -0.13333333333333333,
+      "knn_danger_metric": 0.8878427525869578
     },
     "almayadeen": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.6333333333333333,
-      "knn_danger_metric": 0.6557155210541273
+      "raw_sentiment": -0.5333333333333333,
+      "knn_danger_metric": 0.8776353692708388
     },
     "QudsN": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.5333333333333333,
-      "knn_danger_metric": 0.7541794923738474
+      "raw_sentiment": -0.3,
+      "knn_danger_metric": 0.8744494963586403
     }
   },
   "semantic_logs": [
@@ -2334,23 +2334,16 @@
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "irna_1313",
-      "channel": "IRGC",
-      "text": "سفر هیات تجاری بانوان افغانستان به بجنورد  🔹هیات اقتصادی بانوان افغانستان با هدف معرفی ظرفیت‌های تولیدی و اقتصادی خراسان شمالی و توسعه مبادلات تجاری، از دوم تا چهارم دی‌ ۱۴۰۵ به این استان سفر کرد و در جریان این سفر، همایش اقتصادی، بازدید از نمایشگاه توانمندی‌های بانوان و نشست‌های تجاری دوجانبه میان فعالان اقتصادی دو طرف برگزار شد.  📸 عکس: وحید خادمی  https://irna.ir/xjZ3Dp @irna_bojnourd",
-      "absolute_sentiment": 0.5,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "irna_1313",
-      "channel": "IRGC",
-      "text": "مسابقات پاراگلایدر قهرمانی کشور در بافق یزد آغاز شد    مسابقات پاراگلایدر قهرمانی کشور در ماده فرود دقت، روز پنجشنبه در سایت پروازی ارم بافق یزد آغاز شد.    ادامه خبر  irna_yazd",
-      "absolute_sentiment": 1,
+      "channelId": "abualiexpress",
+      "channel": "Israel_OSINT",
+      "text": "נשיא אזרביג&#39;אן, אילהאם אילייב בן ה - 65 באימון מתח.  תגובה אחת",
+      "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "sepah_pasdaran",
       "channel": "IRGC",
-      "text": "☑️ منابع عراقی از حمله به ۲ خودرو در منطقۀ جرف‌النصر عراق خبر می‌دهند &lrm;✅ @sepah_pasdaran",
+      "text": "☑️ اظهارات غارتگرایانه ترامپ: با فروش نفت ونزوئلا کلی سود به دست می‌آوریم&#33; &lrm;✅ @sepah_pasdaran",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
@@ -2364,71 +2357,78 @@
     {
       "channelId": "C_Military1",
       "channel": "Hezbollah",
-      "text": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 146 غارة جوية استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج والجوف وذمار والحديدة وعمران وذلك من خلال طائرات &quot;F-15&quot; و &quot;تايفون&quot; أقلعت من قاعدتي خميس مشيط والطائف وخلفت شهداء وجرحى من المدنيين بينهم أطفال ونساء. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 9162 غارة جوية وصاروخا.  http://t.me/army21ye",
+      "text": "#الجمهورية_الإسلامية   حرس الثورة الإسلامية: أعلنتم بأصواتكم أن على السياسيين الأميركيين إعلان براءتهم من الصهاينة  وجّهت أصواتكم رسالة احتجاج واضحة إلى السياسيين في كلا الحزبين، وأظهرتم سخطكم على الصهاينة الذين يقتلون النساء والأطفال من دون أي اعتبار، والذين…",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "C_Military1",
+      "channel": "Hezbollah",
+      "text": "#الجمهورية_الإسلامية   حرس الثورة: حركتكم لن تذهب سدى  من غير جهاز الموساد، كان بإمكانه خلال عام واحد فقط تحويل جزيرة شبه مهجورة إلى وجهة جذابة للترفيه عن قادة دول وسياسيين أميركيين وأجانب منغمسين في الشهوات، وهي الجزيرة التي باتت تُعرف اليوم باسم «جزيرة إبستين»…",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "C_Military1",
+      "channel": "Hezbollah",
+      "text": "#الجمهورية_الإسلامية   حرس الثورة: عصر حاملات الطائرات العملاقة قد انتهى  إن التطورات الكبيرة التي تحققت خلال السنوات الأخيرة في تكنولوجيا الصواريخ والطائرات المسيّرة تعني أن عصر حاملات الطائرات العملاقة قد انتهى.   وفي حال إصابة هذه السفن، التي تُعدّ مخازن…",
+      "absolute_sentiment": 1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "C_Military1",
+      "channel": "Hezbollah",
+      "text": "#الجمهورية_الإسلامية  حرس الثورة: استئناف الهجمات الجوية على إيران سيؤدي إلى توقف إنتاج 25 مليون برميل نفط وملياري متر مكعب من الغاز الطبيعي يومياً في المنطقة  في رسالة إلى الشعب الأميركي:  إضافة إلى ذلك، سيتعطّل إنتاج النفط والغاز في منطقة الشرق الأوسط بأكملها…",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "C_Military1",
+      "channel": "Hezbollah",
+      "text": "#الجمهورية_الإسلامية   حرس الثورة مخاطباً الشعب الأميركي: لماذا يرفض القادة السياسيون الأميركيون قبول الشروط المشروعة التي اقترحتها إيران وإنهاء هذه الحرب؟   لأن السياسيين الأميركيين قرروا مجدداً الوثوق بالتقارير الوهمية والمبالغ فيها التي يزوّدهم بها الكيان…",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "C_Military1",
+      "channel": "Hezbollah",
+      "text": "#الجمهورية_الإسلامية   حرس الثورة مخاطباً الشعب الأميركي: ملايين الإيرانيين، رغم الصعوبات الاقتصادية، يخرجون إلى الشوارع منذ أشهر للمطالبة بالثأر لدم قائدهم الشهيد  منذ 28 شباط وحتى اليوم، يتجمع ملايين الإيرانيين كل ليلة في مئات المدن وآلاف القرى، ويبقون في…",
+      "absolute_sentiment": 1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "إيران: حرس الثورة: نتمنى للشعب الأميركي وشعوب العالم كافة عيد ميلاد مجيد وليكن ذكرى ميلاد السيد المسيح حاملا بشارة العدل والسلام",
+      "absolute_sentiment": 1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "إيران: حرس الثورة: ندعو الله أن يكون العالم خالياً من الحروب وسفك الدماء، وألا يموت فيه أحد نتيجة العقوبات اللاإنسانية",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "غزة: مراسل الميادين: غارة جوية إسرائيلية تعتدي على منطقة الصفطاوي شمالي مدينة غزة",
-      "absolute_sentiment": 0,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "كوبا: ميغيل دياز كانيل: كوبا حققت منذ بداية العام مستويات عالية من الجاهزية القتالية في إطار عقيدة &quot;حرب الشعب بأسره&quot;",
-      "absolute_sentiment": 0,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "غزة: مراسل الميادين: &quot;جيش&quot; الاحتلال ينفذ عملية نسف شرقي مدينة غزة",
+      "text": "إيران: حرس الثورة: بينما تنشغل أمهاتكم بإعداد عشاء ليلة عيد الميلاد تبكي الأمهات الفلسطينيات لعجزهن عن إطعام أطفالهن بسبب الحصار",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "لبنان: مراسل الميادين في الجنوب: &quot;جيش&quot; الاحتلال الإسرائيلي ينفذ تفجيراً عنيفاً في وادي زبقين",
+      "text": "إيران: حرس الثورة:بينما نحتفل بالعام الجديد يكافح مئات الآلاف من سكان جنوب لبنان حيث دمرت 65 قرية بالكامل وتعرضت قرى أخرى لدمار جزئي",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "QudsN",
+      "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "قوات الاحتلال تنكل بعدد من الشبان خلال اقتحام بلدة كفر الديك، غرب سلفيت.",
+      "text": "إيران: حرس الثورة: هل من العدل اعتبار الشعب الأميركي مسؤولاً عن الظروف المروعة التي يعانيها سكان لبنان وفلسطين؟",
       "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "QudsN",
-      "channel": "Arab_Axis",
-      "text": "لحظة قصف طيران الاحتلال بناية سكنية بمنطقة &quot;عسقولة&quot; في حي الزيتون بمدينة غزة.",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "QudsN",
-      "channel": "Arab_Axis",
-      "text": "مصادر محلية: قوات الاحتلال تقتحم بلدة اليامون، غرب جنين.",
-      "absolute_sentiment": 0,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "QudsN",
-      "channel": "Arab_Axis",
-      "text": "مصادر محلية: قوات الاحتلال تقتحم بلدة فقوعة شرق مدينة جنين.",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "QudsN",
-      "channel": "Arab_Axis",
-      "text": "جانب من اقتحام قوات الاحتلال بلدة السيلة الحارثية غرب جنين، ومداهمة منازل أسرى محررين.",
-      "absolute_sentiment": 0.5,
       "semantic_danger_knn": 1
     }
   ]
