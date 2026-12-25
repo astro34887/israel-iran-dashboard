@@ -1,58 +1,11 @@
 {
-  "last_updated": "2026-12-25T17:00:26.566Z",
+  "last_updated": "2026-12-25T21:54:43.998Z",
   "tension": {
     "level": "ESCALATING",
-    "global_knn_danger": "0.55",
-    "global_norm_sentiment": "-0.21"
+    "global_knn_danger": "0.56",
+    "global_norm_sentiment": "-0.31"
   },
   "timeline": [
-    {
-      "time": "2026-12-10T12:45:01.028Z",
-      "danger": 0.518,
-      "sentiment": -0.22,
-      "channels": {
-        "idfonline": {
-          "danger": 0.45,
-          "sentiment": -0.333
-        },
-        "israeldefenseforces": {
-          "danger": 0.5,
-          "sentiment": 0.167
-        },
-        "abualiexpress": {
-          "danger": 0.686,
-          "sentiment": -0.367
-        },
-        "OSINTdefender": {
-          "danger": 0.537,
-          "sentiment": -0.1
-        },
-        "irna_1313": {
-          "danger": 0.529,
-          "sentiment": 0.071
-        },
-        "sepah_pasdaran": {
-          "danger": 0.309,
-          "sentiment": -0.2
-        },
-        "almanarnews": {
-          "danger": 0.323,
-          "sentiment": -0.467
-        },
-        "C_Military1": {
-          "danger": 0.791,
-          "sentiment": -0.067
-        },
-        "almayadeen": {
-          "danger": 0.286,
-          "sentiment": -0.4
-        },
-        "QudsN": {
-          "danger": 0.771,
-          "sentiment": -0.5
-        }
-      }
-    },
     {
       "time": "2026-12-11T06:21:33.877Z",
       "danger": 0.566,
@@ -2261,6 +2214,53 @@
           "sentiment": -0.7
         }
       }
+    },
+    {
+      "time": "2026-12-25T21:54:43.998Z",
+      "danger": 0.559,
+      "sentiment": -0.307,
+      "channels": {
+        "idfonline": {
+          "danger": 0.45,
+          "sentiment": -0.3
+        },
+        "israeldefenseforces": {
+          "danger": 0.5,
+          "sentiment": 0.167
+        },
+        "abualiexpress": {
+          "danger": 0.508,
+          "sentiment": -0.269
+        },
+        "OSINTdefender": {
+          "danger": 0.457,
+          "sentiment": -0.2
+        },
+        "irna_1313": {
+          "danger": 0.566,
+          "sentiment": -0.667
+        },
+        "sepah_pasdaran": {
+          "danger": 0.482,
+          "sentiment": -0.133
+        },
+        "almanarnews": {
+          "danger": 0.46,
+          "sentiment": -0.133
+        },
+        "C_Military1": {
+          "danger": 0.772,
+          "sentiment": -0.633
+        },
+        "almayadeen": {
+          "danger": 0.733,
+          "sentiment": -0.333
+        },
+        "QudsN": {
+          "danger": 0.665,
+          "sentiment": -0.567
+        }
+      }
     }
   ],
   "channel_data": {
@@ -2278,9 +2278,9 @@
     },
     "abualiexpress": {
       "name": "Israel_OSINT",
-      "num_messages": 12,
-      "raw_sentiment": -0.5416666666666666,
-      "knn_danger_metric": 0.5759457280674297
+      "num_messages": 13,
+      "raw_sentiment": -0.2692307692307692,
+      "knn_danger_metric": 0.5077865864632203
     },
     "OSINTdefender": {
       "name": "Global_OSINT",
@@ -2291,38 +2291,38 @@
     "irna_1313": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.3333333333333333,
-      "knn_danger_metric": 0.44139914784464357
+      "raw_sentiment": -0.6666666666666666,
+      "knn_danger_metric": 0.5664667661886565
     },
     "sepah_pasdaran": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.3333333333333333,
-      "knn_danger_metric": 0.354852905682744
+      "raw_sentiment": -0.13333333333333333,
+      "knn_danger_metric": 0.482222682228845
     },
     "almanarnews": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": -0.3333333333333333,
-      "knn_danger_metric": 0.4481632537521
+      "raw_sentiment": -0.13333333333333333,
+      "knn_danger_metric": 0.46029151640524746
     },
     "C_Military1": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": 0.2,
-      "knn_danger_metric": 0.7787210266329335
+      "raw_sentiment": -0.6333333333333333,
+      "knn_danger_metric": 0.7718498345301135
     },
     "almayadeen": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": 0.26666666666666666,
-      "knn_danger_metric": 0.8334961279804658
+      "raw_sentiment": -0.3333333333333333,
+      "knn_danger_metric": 0.7331252661302372
     },
     "QudsN": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.7,
-      "knn_danger_metric": 0.6208163262906987
+      "raw_sentiment": -0.5666666666666667,
+      "knn_danger_metric": 0.6648494681087305
     }
   },
   "semantic_logs": [
@@ -2341,17 +2341,38 @@
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "C_Military1",
-      "channel": "Hezbollah",
-      "text": "#الجمهورية_الإسلامية   حرس الثورة مخاطباً الشعب الأميركي: لماذا يرفض القادة السياسيون الأميركيون قبول الشروط المشروعة التي اقترحتها إيران وإنهاء هذه الحرب؟   لأن السياسيين الأميركيين قرروا مجدداً الوثوق بالتقارير الوهمية والمبالغ فيها التي يزوّدهم بها الكيان…",
+      "channelId": "irna_1313",
+      "channel": "IRGC",
+      "text": "فوت چهار عضو یک خانواده در قم بر اثرمسمومیت با گاز مونوکسیدکربن    نشت گاز مونوکسیدکربن در قم جان چهار عضو یک خانواده در یکی از روستاهای این استان را گرفت‌.    ادامه خبر  irna_qom",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "C_Military1",
-      "channel": "Hezbollah",
-      "text": "#الجمهورية_الإسلامية   حرس الثورة مخاطباً الشعب الأميركي: ملايين الإيرانيين، رغم الصعوبات الاقتصادية، يخرجون إلى الشوارع منذ أشهر للمطالبة بالثأر لدم قائدهم الشهيد  منذ 28 شباط وحتى اليوم، يتجمع ملايين الإيرانيين كل ليلة في مئات المدن وآلاف القرى، ويبقون في…",
+      "channelId": "sepah_pasdaran",
+      "channel": "IRGC",
+      "text": "☑️ گزارش هایی از انفجارهای همزمان در بنادر کویت و امارات &lrm;✅ @sepah_pasdaran",
       "absolute_sentiment": 1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "sepah_pasdaran",
+      "channel": "IRGC",
+      "text": "☑️ تصاویر منتشر شده از انفجار در یک کشتی در بندر الفجیره امارات &lrm;✅ @sepah_pasdaran",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "sepah_pasdaran",
+      "channel": "IRGC",
+      "text": "☑️ افتتاح مقام جدید تل زینبیه در کربلای معلی همزمان با سالروز شهادت حضرت زینب(س) &lrm;✅ @sepah_pasdaran",
+      "absolute_sentiment": 1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almanarnews",
+      "channel": "Hezbollah",
+      "text": "مصرع 19 شخصًا وإصابة 12 في تدافع خلال توزيع مساعدات غذائية في نيجيريا https://almanar.com.lb/article/1489892/?s=tg",
+      "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
@@ -2362,72 +2383,51 @@
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "إيران: الجنرال وحيدي: قواتنا ستحتوي أي تهديد بالاعتماد على علمها وخبرتها ويقظتها والاستفادة من مكتسبات المواجهة",
-      "absolute_sentiment": 0.5,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "إيران: الجنرال وحيدي: نعلن أن القوات المسلحة الإيرانية ولا سيما حرس الثورة تتمتع بأعلى مستويات القدرة الدفاعية والاستعداد العملياتي",
-      "absolute_sentiment": 0.5,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "إيران: اللواء وحيدي: نحذّر الأعداء الجبناء والمهزومين من أننا نراقب أقوالهم وأفعالهم بدقة ويقظة تامّتَين",
-      "absolute_sentiment": 1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "إيران: اللواء وحيدي: ستكون كلفة أي خطأ في حسابات الأعداء الجبناء أكبر مما يتصورون ويطيقون تحمّله وأكثر مما اختبروه حتى الآن",
-      "absolute_sentiment": 1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "إيران: اللواء وحيدي: الأعداء يدركون أن الليلة الثلاثمئة تتجاوز كونها نهاية لعدٍ متواصل لتكون بداية لترسيخ معادلة جديدة",
-      "absolute_sentiment": 0.5,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "إيران: اللواء وحيدي: استمرار حضور الشعب الواعي يمهّد الطريق لتحقيق النصر النهائي في هذه المواجهة المعقدة والمركبة",
-      "absolute_sentiment": 1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "إيران: اللواء وحيدي: المعركة لا تجري عند الحدود فحسب إنما في الاقتصاد والثقافة والإعلام والعلم والتكنولوجيا والحالة النفسية للمجتمع",
-      "absolute_sentiment": 0,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "هيئة عمليات التجارة البحرية البريطانية: تلقينا بلاغاً عن وقوع حادث على بعد 66 ميلاً بحرياً شمال شرق الجبيل في السعودية",
+      "channelId": "C_Military1",
+      "channel": "Hezbollah",
+      "text": "#لبنان   مسؤول العلاقات العربية والدولية في حزب الله السيد عمار الموسوي:   - لرئيس الجمهورية: نحن شركاء في هذا الوطن ولا يمكنك اتخاذ قرارات مصيرية وكبرى من دون العودة إلينا.  - يهددوننا بـ&quot;إسرائيل &quot; لأنهم أحبطوا أمام مشهد الحشود الشعبية التي ملأت الساحات يوم الأحد الماضي.  - طالما أن هناك حاجة إلى بقائنا في الشارع فإننا سنبقى.  - السلطة باتت طرفا ولم تعد تمثل جميع اللبنانيين.  - القرار الدولي 2844 صدر بالتواطؤ مع السلطة اللبنانية.  #الاعلام_الحربي",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "إيران: القوات المسلحة تعلن اندلاع حرائق في 3 ناقلات نفط اليوم في مضيق هرمز بعد اصطدامها بألغام بحرية",
+      "text": "لبنان: مسؤول العلاقات العربية والدولية في حزب الله عمار الموسوي لرئيس الجمهورية: نحن شركاء في الوطن ولا يمكنك اتخاذ قرارات مصيرية من دون العودة إلينا",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "اليمن: القوات المسلحة: 135 غارة سعودية على الأعيان المدنية في محافظات يمنية عدة خلال الساعات الـ 24 الماضية",
+      "text": "لبنان: عمار الموسوي: يهددوننا بـ&quot;إسرائيل &quot; لأنهم أحبطوا أمام مشهد الحشود الشعبية التي ملأت الساحات يوم الأحد الماضي",
+      "absolute_sentiment": 1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "لبنان: عمار الموسوي: القرار الدولي 2844 صدر بالتواطؤ مع السلطة اللبنانية",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "إيران: بحرية الجيش الايراني: اصطدام ناقلتي نفط مخالفتين بألغام بحرية أثناء عبورهما بشكل غير قانوني في مضيق هرمز",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "إيران: بحرية الجيش الإيراني: على مالكي ناقلات النفط الحفاظ على سلامة الملاحة في مضيق هرمز والالتزام باللوائح والتعليمات",
+      "absolute_sentiment": 0.5,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "إيران: بحرية حرس الثورة: انفجار ناقلتي نفط مخالفتين إثر اصطدامهما بألغام بحرية في مضيق هرمز",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     }
