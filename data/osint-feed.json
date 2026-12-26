@@ -1,58 +1,11 @@
 {
-  "last_updated": "2026-12-25T21:54:43.998Z",
+  "last_updated": "2026-12-26T02:00:11.738Z",
   "tension": {
     "level": "ESCALATING",
-    "global_knn_danger": "0.56",
-    "global_norm_sentiment": "-0.31"
+    "global_knn_danger": "0.57",
+    "global_norm_sentiment": "-0.32"
   },
   "timeline": [
-    {
-      "time": "2026-12-11T06:21:33.877Z",
-      "danger": 0.566,
-      "sentiment": -0.195,
-      "channels": {
-        "idfonline": {
-          "danger": 0.45,
-          "sentiment": -0.333
-        },
-        "israeldefenseforces": {
-          "danger": 0.5,
-          "sentiment": 0.167
-        },
-        "abualiexpress": {
-          "danger": 0.537,
-          "sentiment": -0.633
-        },
-        "OSINTdefender": {
-          "danger": 0.578,
-          "sentiment": -0.033
-        },
-        "irna_1313": {
-          "danger": 0.522,
-          "sentiment": -0.233
-        },
-        "sepah_pasdaran": {
-          "danger": 0.331,
-          "sentiment": -0.2
-        },
-        "almanarnews": {
-          "danger": 0.465,
-          "sentiment": -0.067
-        },
-        "C_Military1": {
-          "danger": 0.785,
-          "sentiment": -0.067
-        },
-        "almayadeen": {
-          "danger": 0.76,
-          "sentiment": -0.367
-        },
-        "QudsN": {
-          "danger": 0.735,
-          "sentiment": -0.182
-        }
-      }
-    },
     {
       "time": "2026-12-12T00:06:48.073Z",
       "danger": 0.587,
@@ -2261,13 +2214,60 @@
           "sentiment": -0.567
         }
       }
+    },
+    {
+      "time": "2026-12-26T02:00:11.738Z",
+      "danger": 0.571,
+      "sentiment": -0.32,
+      "channels": {
+        "idfonline": {
+          "danger": 0.45,
+          "sentiment": -0.333
+        },
+        "israeldefenseforces": {
+          "danger": 0.5,
+          "sentiment": 0.167
+        },
+        "abualiexpress": {
+          "danger": 0.508,
+          "sentiment": -0.231
+        },
+        "OSINTdefender": {
+          "danger": 0.457,
+          "sentiment": -0.2
+        },
+        "irna_1313": {
+          "danger": 0.462,
+          "sentiment": -0.533
+        },
+        "sepah_pasdaran": {
+          "danger": 0.525,
+          "sentiment": -0.267
+        },
+        "almanarnews": {
+          "danger": 0.526,
+          "sentiment": -0.333
+        },
+        "C_Military1": {
+          "danger": 0.772,
+          "sentiment": -0.633
+        },
+        "almayadeen": {
+          "danger": 0.792,
+          "sentiment": -0.667
+        },
+        "QudsN": {
+          "danger": 0.723,
+          "sentiment": -0.167
+        }
+      }
     }
   ],
   "channel_data": {
     "idfonline": {
       "name": "IDF",
       "num_messages": 15,
-      "raw_sentiment": -0.3,
+      "raw_sentiment": -0.3333333333333333,
       "knn_danger_metric": 0.4495848927539366
     },
     "israeldefenseforces": {
@@ -2279,7 +2279,7 @@
     "abualiexpress": {
       "name": "Israel_OSINT",
       "num_messages": 13,
-      "raw_sentiment": -0.2692307692307692,
+      "raw_sentiment": -0.23076923076923078,
       "knn_danger_metric": 0.5077865864632203
     },
     "OSINTdefender": {
@@ -2291,20 +2291,20 @@
     "irna_1313": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.6666666666666666,
-      "knn_danger_metric": 0.5664667661886565
+      "raw_sentiment": -0.5333333333333333,
+      "knn_danger_metric": 0.4616626863992451
     },
     "sepah_pasdaran": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.13333333333333333,
-      "knn_danger_metric": 0.482222682228845
+      "raw_sentiment": -0.26666666666666666,
+      "knn_danger_metric": 0.5246016325109272
     },
     "almanarnews": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": -0.13333333333333333,
-      "knn_danger_metric": 0.46029151640524746
+      "raw_sentiment": -0.3333333333333333,
+      "knn_danger_metric": 0.5259914080804656
     },
     "C_Military1": {
       "name": "Hezbollah",
@@ -2315,14 +2315,14 @@
     "almayadeen": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.3333333333333333,
-      "knn_danger_metric": 0.7331252661302372
+      "raw_sentiment": -0.6666666666666666,
+      "knn_danger_metric": 0.7923795173640459
     },
     "QudsN": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.5666666666666667,
-      "knn_danger_metric": 0.6648494681087305
+      "raw_sentiment": -0.16666666666666666,
+      "knn_danger_metric": 0.7228126332464885
     }
   },
   "semantic_logs": [
@@ -2350,28 +2350,35 @@
     {
       "channelId": "sepah_pasdaran",
       "channel": "IRGC",
-      "text": "☑️ گزارش هایی از انفجارهای همزمان در بنادر کویت و امارات &lrm;✅ @sepah_pasdaran",
+      "text": "☑️ افتتاح مقام جدید تل زینبیه در کربلای معلی همزمان با سالروز شهادت حضرت زینب(س) &lrm;✅ @sepah_pasdaran",
       "absolute_sentiment": 1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "sepah_pasdaran",
       "channel": "IRGC",
-      "text": "☑️ تصاویر منتشر شده از انفجار در یک کشتی در بندر الفجیره امارات &lrm;✅ @sepah_pasdaran",
+      "text": "☑️ منابع عربی از بسته شدن موقت فرودگاه بغداد خبر می‌دهند. &lrm;✅ @sepah_pasdaran",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "sepah_pasdaran",
       "channel": "IRGC",
-      "text": "☑️ افتتاح مقام جدید تل زینبیه در کربلای معلی همزمان با سالروز شهادت حضرت زینب(س) &lrm;✅ @sepah_pasdaran",
-      "absolute_sentiment": 1,
+      "text": "☑️ اصابت سنگین موشک انصار الله به مواضع مزدوران سعودی &lrm;✅ @sepah_pasdaran",
+      "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almanarnews",
       "channel": "Hezbollah",
-      "text": "مصرع 19 شخصًا وإصابة 12 في تدافع خلال توزيع مساعدات غذائية في نيجيريا https://almanar.com.lb/article/1489892/?s=tg",
+      "text": "بالفيديو | من محيط السراي الحكومي في العاصمة اللبنانية بيروت",
+      "absolute_sentiment": 0.5,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almanarnews",
+      "channel": "Hezbollah",
+      "text": "🔵 اوكرانيا | كييف تتعرض لهجوم بالصواريخ الباليستية https://almanar.com.lb/article/1490452/?s=tg",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
@@ -2387,20 +2394,6 @@
       "channel": "Hezbollah",
       "text": "#لبنان   مسؤول العلاقات العربية والدولية في حزب الله السيد عمار الموسوي:   - لرئيس الجمهورية: نحن شركاء في هذا الوطن ولا يمكنك اتخاذ قرارات مصيرية وكبرى من دون العودة إلينا.  - يهددوننا بـ&quot;إسرائيل &quot; لأنهم أحبطوا أمام مشهد الحشود الشعبية التي ملأت الساحات يوم الأحد الماضي.  - طالما أن هناك حاجة إلى بقائنا في الشارع فإننا سنبقى.  - السلطة باتت طرفا ولم تعد تمثل جميع اللبنانيين.  - القرار الدولي 2844 صدر بالتواطؤ مع السلطة اللبنانية.  #الاعلام_الحربي",
       "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "لبنان: مسؤول العلاقات العربية والدولية في حزب الله عمار الموسوي لرئيس الجمهورية: نحن شركاء في الوطن ولا يمكنك اتخاذ قرارات مصيرية من دون العودة إلينا",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "لبنان: عمار الموسوي: يهددوننا بـ&quot;إسرائيل &quot; لأنهم أحبطوا أمام مشهد الحشود الشعبية التي ملأت الساحات يوم الأحد الماضي",
-      "absolute_sentiment": 1,
       "semantic_danger_knn": 1
     },
     {
@@ -2429,6 +2422,13 @@
       "channel": "Arab_Axis",
       "text": "إيران: بحرية حرس الثورة: انفجار ناقلتي نفط مخالفتين إثر اصطدامهما بألغام بحرية في مضيق هرمز",
       "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "إيران: بحرية حرس الثورة: الناقلتان كانتا تحاولان تهريب شحنات نفط عبر مضيق هرمز تحت غطاء وحماية مقاتلات الجيش الأميركي",
+      "absolute_sentiment": 0.5,
       "semantic_danger_knn": 1
     }
   ]
