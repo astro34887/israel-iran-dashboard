@@ -1,58 +1,11 @@
 {
-  "last_updated": "2026-12-26T19:54:10.398Z",
+  "last_updated": "2026-12-26T23:21:24.076Z",
   "tension": {
     "level": "ESCALATING",
-    "global_knn_danger": "0.51",
-    "global_norm_sentiment": "-0.31"
+    "global_knn_danger": "0.64",
+    "global_norm_sentiment": "-0.40"
   },
   "timeline": [
-    {
-      "time": "2026-12-13T22:31:28.986Z",
-      "danger": 0.578,
-      "sentiment": -0.223,
-      "channels": {
-        "idfonline": {
-          "danger": 0.45,
-          "sentiment": -0.333
-        },
-        "israeldefenseforces": {
-          "danger": 0.5,
-          "sentiment": 0.167
-        },
-        "abualiexpress": {
-          "danger": 0.56,
-          "sentiment": -0.233
-        },
-        "OSINTdefender": {
-          "danger": 0.611,
-          "sentiment": 0.1
-        },
-        "irna_1313": {
-          "danger": 0.546,
-          "sentiment": -0.7
-        },
-        "sepah_pasdaran": {
-          "danger": 0.452,
-          "sentiment": -0.567
-        },
-        "almanarnews": {
-          "danger": 0.435,
-          "sentiment": 0.3
-        },
-        "C_Military1": {
-          "danger": 0.767,
-          "sentiment": -0.267
-        },
-        "almayadeen": {
-          "danger": 0.803,
-          "sentiment": -0.433
-        },
-        "QudsN": {
-          "danger": 0.656,
-          "sentiment": -0.267
-        }
-      }
-    },
     {
       "time": "2026-12-14T10:25:38.073Z",
       "danger": 0.557,
@@ -2261,6 +2214,53 @@
           "sentiment": -0.5
         }
       }
+    },
+    {
+      "time": "2026-12-26T23:21:24.076Z",
+      "danger": 0.64,
+      "sentiment": -0.403,
+      "channels": {
+        "idfonline": {
+          "danger": 0.45,
+          "sentiment": -0.333
+        },
+        "israeldefenseforces": {
+          "danger": 0.5,
+          "sentiment": 0.167
+        },
+        "abualiexpress": {
+          "danger": 0.688,
+          "sentiment": -0.833
+        },
+        "OSINTdefender": {
+          "danger": 0.517,
+          "sentiment": -0.2
+        },
+        "irna_1313": {
+          "danger": 0.685,
+          "sentiment": -0.7
+        },
+        "sepah_pasdaran": {
+          "danger": 0.636,
+          "sentiment": -0.733
+        },
+        "almanarnews": {
+          "danger": 0.553,
+          "sentiment": -0.067
+        },
+        "C_Military1": {
+          "danger": 0.711,
+          "sentiment": -0.767
+        },
+        "almayadeen": {
+          "danger": 0.669,
+          "sentiment": -0.233
+        },
+        "QudsN": {
+          "danger": 0.992,
+          "sentiment": -0.333
+        }
+      }
     }
   ],
   "channel_data": {
@@ -2279,8 +2279,8 @@
     "abualiexpress": {
       "name": "Israel_OSINT",
       "num_messages": 15,
-      "raw_sentiment": -0.4666666666666667,
-      "knn_danger_metric": 0.5956284511178076
+      "raw_sentiment": -0.8333333333333334,
+      "knn_danger_metric": 0.6876086202619901
     },
     "OSINTdefender": {
       "name": "Global_OSINT",
@@ -2290,39 +2290,39 @@
     },
     "irna_1313": {
       "name": "IRGC",
-      "num_messages": 15,
-      "raw_sentiment": -0.43333333333333335,
-      "knn_danger_metric": 0.2816304129770535
+      "num_messages": 10,
+      "raw_sentiment": -0.7,
+      "knn_danger_metric": 0.6853169723806857
     },
     "sepah_pasdaran": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.03333333333333333,
-      "knn_danger_metric": 0.37325702353239243
+      "raw_sentiment": -0.7333333333333333,
+      "knn_danger_metric": 0.6362704759730504
     },
     "almanarnews": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": 0.03333333333333333,
-      "knn_danger_metric": 0.5529169795180255
+      "raw_sentiment": -0.06666666666666667,
+      "knn_danger_metric": 0.5531645880970408
     },
     "C_Military1": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": -0.9,
-      "knn_danger_metric": 0.7141761456742529
+      "raw_sentiment": -0.7666666666666667,
+      "knn_danger_metric": 0.7108244363313467
     },
     "almayadeen": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.4666666666666667,
-      "knn_danger_metric": 0.4936871896388657
+      "raw_sentiment": -0.23333333333333334,
+      "knn_danger_metric": 0.6690917662863145
     },
     "QudsN": {
       "name": "Arab_Axis",
-      "num_messages": 13,
-      "raw_sentiment": -0.5,
-      "knn_danger_metric": 0.6172549057011665
+      "num_messages": 15,
+      "raw_sentiment": -0.3333333333333333,
+      "knn_danger_metric": 0.9919209045518541
     }
   },
   "semantic_logs": [
@@ -2348,16 +2348,44 @@
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "sepah_pasdaran",
-      "channel": "IRGC",
-      "text": "☑️ تصویری از حمله رژیم صهیونیستی به جنوب بیروت &lrm;✅ @sepah_pasdaran",
-      "absolute_sentiment": 0.5,
+      "channelId": "abualiexpress",
+      "channel": "Israel_OSINT",
+      "text": "מקורות לבנוניים לא רשמיים המזוהים עם חזבאללה: לפחות 3 הרוגים בתקיפה מדרום לביירות.  תגובה אחת",
+      "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "almanarnews",
-      "channel": "Hezbollah",
-      "text": "🔵 وزارة الصحة عن المعلومات المتداولة حول انتشار متحوّر جديد من كورونا: لا تستند إلى اي معطيات وبائية علمية https://almanar.com.lb/article/1492402/?s=tg",
+      "channelId": "abualiexpress",
+      "channel": "Israel_OSINT",
+      "text": "זירת התקיפה בדוחת אלחצ מדרום לביירות.  תגובה אחת",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "abualiexpress",
+      "channel": "Israel_OSINT",
+      "text": "רשת BBC הבריטית מפרסמת הערב  מפי מקורות פלסטינים:  בשבועות האחרונים לכהונתו של בנימין נתניהו כראש ממשלה הציבה טורקיה אבטחה כבדה לח&#39;ליל אלחיה, יו&quot;ר הלשכה המדינית של חמאס, וכן הגבילה את אמצעי התקשורת שלו - מחשש שיחוסל בידי ישראל.  תגובה אחת",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "sepah_pasdaran",
+      "channel": "IRGC",
+      "text": "☑️ حمله وحشیانه صهیونیست‌های حامی نتانیاهو به یک راننده اتوبوس به جرم عرب بودن&#33; &lrm;✅ @sepah_pasdaran",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "sepah_pasdaran",
+      "channel": "IRGC",
+      "text": "☑️ تصاویر جدیدی از محل اصابت موشک‌های رژیم صهیونیستی به ساختمان مسکونی در دوحه‌الحص جنوب بیروت &lrm;✅ @sepah_pasdaran",
+      "absolute_sentiment": 1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "sepah_pasdaran",
+      "channel": "IRGC",
+      "text": "☑️ مجروح شدن ۶۷ صهیونیست در اعتراضات ضد دولتی در تل‌آویو  &rlm;🔹 رسانه‌های رژیم صهیونیستی از زخمی شدن ۶۷ صهیونیست از جمله ۱۶ پلیس، در اعتراضات و آشوب‌های ضد دولتی در سرزمین‌های اشغالی خبر دادند. &lrm;✅ @sepah_pasdaran",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
@@ -2366,6 +2394,20 @@
       "channel": "Hezbollah",
       "text": "الوفد العراقي برئاسة هادي العامري يلتقي امين المجلس الأعلى للامن القومي الإيراني محسن رضائي للبحث في سبل ايجاد حلول للازمة العراقية https://almanar.com.lb/article/1492542/?s=tg",
       "absolute_sentiment": 0.5,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almanarnews",
+      "channel": "Hezbollah",
+      "text": "🔵 بالفيديو | مشاهد لمكان الغارة الصهيونية التي استهدفت منطقة دوحة الحص جنوب بيروت https://almanar.com.lb/article/1492677/?s=tg",
+      "absolute_sentiment": 0.5,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almanarnews",
+      "channel": "Hezbollah",
+      "text": "🔵 جدل في &quot;إسرائيل&quot; حول طريقة التعامل مع التهديد الإيراني وحدود السيادة في اتخاذ القرارات الأمنية https://almanar.com.lb/article/1492892/?s=tg",
+      "absolute_sentiment": 0,
       "semantic_danger_knn": 1
     },
     {
@@ -2378,58 +2420,16 @@
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "اليمن: المصدر العسكري اليمني الرفيع للميادين: السعودية شنت مئات الغارات الجوية لإيقاف تقدم القوات المسلحة اليمنية لكنها فشلت",
+      "text": "اليمن: مراسل الميادين: قصف سعودي متجدد يستهدف العاصمة صنعاء",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "فلسطين المحتلة: مراسل الميادين: &quot;جيش&quot; الاحتلال ينفذ عملية نسف شرقي جباليا شمالي قطاع غزة",
-      "absolute_sentiment": -1,
+      "text": "لبنان: شركة طيران الشرق الأوسط - الخطوط الجوية اللبنانية: إلغاء الرحلات المقررة غداً الأحد من الساعة 6:00 صباحاً حتى الساعة 12:00 ظهراً",
+      "absolute_sentiment": 0.5,
       "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "لبنان: مراسل الميادين: سماع دوي انفجار في منطقة دوحة الحص جنوب بيروت",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "لبنان: مراسل الميادين: طيران الاحتلال يعتدي على منطقة دوحة الحص جنوب بيروت",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "لبنان: مراسل الميادين: اعتداء من طيران الاحتلال على أحد المباني السكنية في منطقة دوحة الحص جنوب بيروت",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "QudsN",
-      "channel": "Arab_Axis",
-      "text": "من هو القيادي الشهيد &quot;شكيب العويوي&quot; الذي اغتاله الاحتلال في غزة، مساء اليوم؟",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "irna_1313",
-      "channel": "IRGC",
-      "text": "شهید و زخمی شدن ۵۱ یمنی در حملات ۴۸ ساعت گذشته عربستان  🔹وزارت بهداشت و محیط زیست یمن در بیانیه‌ای از شهید و زخمی شدن ۵۱ غیرنظامی در حملات ۴۸ ساعت گذشته عربستان به این کشور خبر داد. #ایرنا_جهان   https://irna.ir/xjZ4kB @IRNA_1313",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 0.9949856863108548
-    },
-    {
-      "channelId": "QudsN",
-      "channel": "Arab_Axis",
-      "text": "عاجل | قوات الاحتلال تداهم منزلاً في بلدة سنيريا، جنوب قلقيلية.",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 0.9596045227592704
     }
   ]
 }
