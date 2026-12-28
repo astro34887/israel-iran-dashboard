@@ -1,58 +1,11 @@
 {
-  "last_updated": "2026-12-27T21:50:46.869Z",
+  "last_updated": "2026-12-28T01:55:32.875Z",
   "tension": {
     "level": "ESCALATING",
-    "global_knn_danger": "0.53",
-    "global_norm_sentiment": "-0.25"
+    "global_knn_danger": "0.63",
+    "global_norm_sentiment": "-0.36"
   },
   "timeline": [
-    {
-      "time": "2026-12-16T22:52:10.404Z",
-      "danger": 0.583,
-      "sentiment": -0.329,
-      "channels": {
-        "idfonline": {
-          "danger": 0.45,
-          "sentiment": -0.3
-        },
-        "israeldefenseforces": {
-          "danger": 0.5,
-          "sentiment": 0.167
-        },
-        "abualiexpress": {
-          "danger": 0.628,
-          "sentiment": -0.533
-        },
-        "OSINTdefender": {
-          "danger": 0.538,
-          "sentiment": -0.067
-        },
-        "irna_1313": {
-          "danger": 0.537,
-          "sentiment": -0.7
-        },
-        "sepah_pasdaran": {
-          "danger": 0.473,
-          "sentiment": -0.567
-        },
-        "almanarnews": {
-          "danger": 0.57,
-          "sentiment": 0.133
-        },
-        "C_Military1": {
-          "danger": 0.815,
-          "sentiment": -0.6
-        },
-        "almayadeen": {
-          "danger": 0.613,
-          "sentiment": -0.633
-        },
-        "QudsN": {
-          "danger": 0.71,
-          "sentiment": -0.192
-        }
-      }
-    },
     {
       "time": "2026-12-17T02:59:12.726Z",
       "danger": 0.617,
@@ -2261,13 +2214,60 @@
           "sentiment": -0.2
         }
       }
+    },
+    {
+      "time": "2026-12-28T01:55:32.875Z",
+      "danger": 0.632,
+      "sentiment": -0.36,
+      "channels": {
+        "idfonline": {
+          "danger": 0.45,
+          "sentiment": -0.333
+        },
+        "israeldefenseforces": {
+          "danger": 0.5,
+          "sentiment": 0.167
+        },
+        "abualiexpress": {
+          "danger": 0.548,
+          "sentiment": -0.367
+        },
+        "OSINTdefender": {
+          "danger": 0.514,
+          "sentiment": -0.133
+        },
+        "irna_1313": {
+          "danger": 0.615,
+          "sentiment": -0.767
+        },
+        "sepah_pasdaran": {
+          "danger": 0.493,
+          "sentiment": -0.667
+        },
+        "almanarnews": {
+          "danger": 0.617,
+          "sentiment": -0.5
+        },
+        "C_Military1": {
+          "danger": 0.777,
+          "sentiment": -0.133
+        },
+        "almayadeen": {
+          "danger": 0.807,
+          "sentiment": -0.6
+        },
+        "QudsN": {
+          "danger": 0.995,
+          "sentiment": -0.267
+        }
+      }
     }
   ],
   "channel_data": {
     "idfonline": {
       "name": "IDF",
       "num_messages": 15,
-      "raw_sentiment": -0.3,
+      "raw_sentiment": -0.3333333333333333,
       "knn_danger_metric": 0.4495848927539366
     },
     "israeldefenseforces": {
@@ -2279,7 +2279,7 @@
     "abualiexpress": {
       "name": "Israel_OSINT",
       "num_messages": 15,
-      "raw_sentiment": -0.3333333333333333,
+      "raw_sentiment": -0.36666666666666664,
       "knn_danger_metric": 0.5481083711817821
     },
     "OSINTdefender": {
@@ -2291,38 +2291,38 @@
     "irna_1313": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -1,
-      "knn_danger_metric": 0.3882837615684036
+      "raw_sentiment": -0.7666666666666667,
+      "knn_danger_metric": 0.614790827943023
     },
     "sepah_pasdaran": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.4,
-      "knn_danger_metric": 0.49019678704644193
+      "raw_sentiment": -0.6666666666666666,
+      "knn_danger_metric": 0.49323196446163087
     },
     "almanarnews": {
       "name": "Hezbollah",
-      "num_messages": 11,
-      "raw_sentiment": -0.18181818181818182,
-      "knn_danger_metric": 0.4666467356211458
+      "num_messages": 15,
+      "raw_sentiment": -0.5,
+      "knn_danger_metric": 0.6168315137172268
     },
     "C_Military1": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": 0.23333333333333334,
-      "knn_danger_metric": 0.5739540429269768
+      "raw_sentiment": -0.13333333333333333,
+      "knn_danger_metric": 0.7773412984475064
     },
     "almayadeen": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.36666666666666664,
-      "knn_danger_metric": 0.6211132643291756
+      "raw_sentiment": -0.6,
+      "knn_danger_metric": 0.8070022982186831
     },
     "QudsN": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.2,
-      "knn_danger_metric": 0.7035397278903903
+      "raw_sentiment": -0.26666666666666666,
+      "knn_danger_metric": 0.9945533440853451
     }
   },
   "semantic_logs": [
@@ -2350,22 +2350,43 @@
     {
       "channelId": "sepah_pasdaran",
       "channel": "IRGC",
-      "text": "☑️ ریاض، جده و جازان؛ آتش‌بازی یمن در عربستان ادامه دارد  &rlm;🔹 سخنگوی نیروهای مسلح یمن: در روزهای گذشته ۴ عملیات موفق در خاک سعودی انجام شد:  &rlm;🔹 حملۀ مجدد به نیروگاه برق هشتم ریاض &rlm;🔹 انهدام ۴ هدف مهم در بندر جدّه: نیروگاه برق، انبار ذخیره، مخزن نفت و یک هدف در اسکله کانتینرها &rlm;🔹 حمله به مقر لشکر هجدهم در جازان &rlm;🔹 نابودی یک هدف حساس در پایتخت دشمن سعودی &lrm;✅ @sepah_pasdaran",
+      "text": "☑️ تصاویری از حمله رژیم صهیونیستی به ضاحیه جنوبی بیروت &lrm;✅ @sepah_pasdaran",
       "absolute_sentiment": 0.5,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "sepah_pasdaran",
       "channel": "IRGC",
-      "text": "☑️ اعتصاب زباله‌روبان در اسپانیا؛ خیابان‌ها غرق زباله و آتش  &rlm;🔹 پس از چهار روز اعتصاب کارگران جمع‌آوری زباله در شهر بادالونا اسپانیا، خیابان‌ها مملو از زباله شد و سطل‌های زباله به آتش کشیده شدند. &lrm;✅ @sepah_pasdaran",
+      "text": "☑️ تصاویر دیگری از جنوب بیروت پس از حمله رژیم صهیونسیتی &lrm;✅ @sepah_pasdaran",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "sepah_pasdaran",
-      "channel": "IRGC",
-      "text": "☑️ یک فروند پهپاد پیشرفته MQM-۱۷۰ با اقدام سامانه‌های بومی جنگ الکترونیک نیروی پدافند هوایی ارتش، در جنوب جزیره قشم ساقط شد. &lrm;✅ @sepah_pasdaran",
-      "absolute_sentiment": 1,
+      "channelId": "almanarnews",
+      "channel": "Hezbollah",
+      "text": "🔵 الهند | مقتل 7 أشخاص جراء تساقط الثلوج وانهيار جليدي في كشمير الهندية https://almanar.com.lb/article/1496157/?s=tg",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almanarnews",
+      "channel": "Hezbollah",
+      "text": "🔵 وزارة الصحة اللبنانية: الحصيلة الإجمالية للعدوان الاسرائيلي بلغ 8964 شهيدا و30686 جريحا https://almanar.com.lb/article/1496172/?s=tg",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almanarnews",
+      "channel": "Hezbollah",
+      "text": "بالفيديو | مشاهد إضافية توثق الانفجارات التي وقعت في الضاحية الجنوبية لبيروت",
+      "absolute_sentiment": 0.5,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almanarnews",
+      "channel": "Hezbollah",
+      "text": "إفساح المجال للإسعاف: كل ثانية تفرق في إنقاذ الأرواح؛ أخلوا الطرق فوراً في مناطق الانفجارات المشبوهة لمرور فرق الإسعاف",
+      "absolute_sentiment": 0.5,
       "semantic_danger_knn": 1
     },
     {
@@ -2399,36 +2420,15 @@
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "غزة: مراسل الميادين: إطلاق نار من آليات الاحتلال جنوبي مدينة خان يونس جنوبي القطاع",
-      "absolute_sentiment": -1,
+      "text": "اليمن: وزارة الصحة في صنعاء: استشهاد طفل وإصابة 4 آخرين في حصيلة أولية للغارات السعودية على مثلث مديرية حوث بمحافظة عمران شمال صنعاء",
+      "absolute_sentiment": 0.5,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "اليمن: وكالة &quot;سبأ&quot; بصنعاء: غارتان سعوديتان على مديرية جبلة بمحافطة إب وسط اليمن",
+      "text": "اليمن: مراسل الميادين في صنعاء: 4 غارات سعودية على منطقة الفاخر بمديرية قعطبة شمالي محافظة الضالع جنوب اليمن وسط أنباء عن ضحايا",
       "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "اليمن: &quot;أنصار الله&quot;: الجريمة تمثل انتهاكا صارخا للسيادة اللبنانية واعتداء على الشعب اللبناني وخرقا متواصلا للاتفاق",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "QudsN",
-      "channel": "Arab_Axis",
-      "text": "مصادر محلية: قوات الاحتلال تغلق كافة مداخل قرية دير جرير شرق رام الله.",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "QudsN",
-      "channel": "Arab_Axis",
-      "text": "شجرة ميلاد احترقت فاستنفرت الدولة اللبنانية، والاحتلال قصف واغتال فاستنفرت القنوات الدبلوماسية&#33; وين بروح كل هالحزم لمّا يكون المعتدي  شاهد القصة ومشهد جديد",
-      "absolute_sentiment": 1,
       "semantic_danger_knn": 1
     }
   ]
