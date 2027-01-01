@@ -1,58 +1,11 @@
 {
-  "last_updated": "2027-01-01T01:09:30.484Z",
+  "last_updated": "2027-01-01T09:14:00.132Z",
   "tension": {
     "level": "ESCALATING",
     "global_knn_danger": "0.57",
-    "global_norm_sentiment": "-0.34"
+    "global_norm_sentiment": "-0.27"
   },
   "timeline": [
-    {
-      "time": "2026-12-19T21:51:09.160Z",
-      "danger": 0.536,
-      "sentiment": -0.327,
-      "channels": {
-        "idfonline": {
-          "danger": 0.45,
-          "sentiment": -0.3
-        },
-        "israeldefenseforces": {
-          "danger": 0.5,
-          "sentiment": 0.167
-        },
-        "abualiexpress": {
-          "danger": 0.52,
-          "sentiment": -0.7
-        },
-        "OSINTdefender": {
-          "danger": 0.546,
-          "sentiment": -0.333
-        },
-        "irna_1313": {
-          "danger": 0.541,
-          "sentiment": -0.667
-        },
-        "sepah_pasdaran": {
-          "danger": 0.291,
-          "sentiment": -0.5
-        },
-        "almanarnews": {
-          "danger": 0.448,
-          "sentiment": 0.2
-        },
-        "C_Military1": {
-          "danger": 0.699,
-          "sentiment": -0.133
-        },
-        "almayadeen": {
-          "danger": 0.661,
-          "sentiment": -0.533
-        },
-        "QudsN": {
-          "danger": 0.708,
-          "sentiment": -0.467
-        }
-      }
-    },
     {
       "time": "2026-12-20T00:24:22.522Z",
       "danger": 0.592,
@@ -2261,13 +2214,60 @@
           "sentiment": -0.5
         }
       }
+    },
+    {
+      "time": "2027-01-01T09:14:00.132Z",
+      "danger": 0.569,
+      "sentiment": -0.273,
+      "channels": {
+        "idfonline": {
+          "danger": 0.45,
+          "sentiment": -0.333
+        },
+        "israeldefenseforces": {
+          "danger": 0.5,
+          "sentiment": 0.167
+        },
+        "abualiexpress": {
+          "danger": 0.598,
+          "sentiment": -0.767
+        },
+        "OSINTdefender": {
+          "danger": 0.573,
+          "sentiment": -0.333
+        },
+        "irna_1313": {
+          "danger": 0.522,
+          "sentiment": -0.633
+        },
+        "sepah_pasdaran": {
+          "danger": 0.307,
+          "sentiment": 0.2
+        },
+        "almanarnews": {
+          "danger": 0.537,
+          "sentiment": -0.167
+        },
+        "C_Military1": {
+          "danger": 0.722,
+          "sentiment": -0.533
+        },
+        "almayadeen": {
+          "danger": 0.806,
+          "sentiment": -0.1
+        },
+        "QudsN": {
+          "danger": 0.676,
+          "sentiment": -0.233
+        }
+      }
     }
   ],
   "channel_data": {
     "idfonline": {
       "name": "IDF",
       "num_messages": 15,
-      "raw_sentiment": -0.3,
+      "raw_sentiment": -0.3333333333333333,
       "knn_danger_metric": 0.4495848927539366
     },
     "israeldefenseforces": {
@@ -2278,9 +2278,9 @@
     },
     "abualiexpress": {
       "name": "Israel_OSINT",
-      "num_messages": 14,
-      "raw_sentiment": -0.5,
-      "knn_danger_metric": 0.47643956844456975
+      "num_messages": 15,
+      "raw_sentiment": -0.7666666666666667,
+      "knn_danger_metric": 0.5980831526704323
     },
     "OSINTdefender": {
       "name": "Global_OSINT",
@@ -2291,38 +2291,38 @@
     "irna_1313": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.6666666666666666,
-      "knn_danger_metric": 0.5046211381244834
+      "raw_sentiment": -0.6333333333333333,
+      "knn_danger_metric": 0.5217739316709742
     },
     "sepah_pasdaran": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.36666666666666664,
-      "knn_danger_metric": 0.3766370621837268
+      "raw_sentiment": 0.2,
+      "knn_danger_metric": 0.3071424972358732
     },
     "almanarnews": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": 0.03333333333333333,
-      "knn_danger_metric": 0.4870868269954281
+      "raw_sentiment": -0.16666666666666666,
+      "knn_danger_metric": 0.5365361835429359
     },
     "C_Military1": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": -0.6,
-      "knn_danger_metric": 0.8281902816274351
+      "raw_sentiment": -0.5333333333333333,
+      "knn_danger_metric": 0.721585884637067
     },
     "almayadeen": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.3,
-      "knn_danger_metric": 0.5900576469645016
+      "raw_sentiment": -0.1,
+      "knn_danger_metric": 0.8056621208781096
     },
     "QudsN": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.5,
-      "knn_danger_metric": 0.8648203309249598
+      "raw_sentiment": -0.23333333333333334,
+      "knn_danger_metric": 0.6755429918080165
     }
   },
   "semantic_logs": [
@@ -2334,16 +2334,30 @@
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "sepah_pasdaran",
-      "channel": "IRGC",
-      "text": "☑️ حمله موشکی نیروهای مسلح یمن به ریاض   &rlm;🔹 منابع خبری از حمله موشکی نیروهای مسلح یمن به ریاض خبر دادند. &lrm;✅ @sepah_pasdaran",
+      "channelId": "abualiexpress",
+      "channel": "Israel_OSINT",
+      "text": "פתיחת השנה האזרחית החדשה ברצועת עזה: 13 הרוגים מאש צה&quot;ל מאז חצות  1. מוקדם יותר הלילה נהרגו ע&quot;פ מקורות עזתיים 7 מבני משפחת אלח&#39;לילי בשכונת תפאח במזרח העיר עזה כתוצאה מפגיעה פגזי ארטילריה של צה&quot;ל.  2. לאחר מכן דווח על שני הרוגים בתקיפת כטב&quot;מ ישראלי לפנות בוקר באזור המכללה הטכנולוגית של דיר אלבלח במרכז רצועת עזה.  3. עזתי נוסף(מחמוד א-נג&#39;אר) נהרג הלילה כתוצאה מירי צלפים במזרח דיר אלבלח במרכז הרצועה.  4. ע&quot;פ מידע ראשוני 3 עזתיים נהרגו לפני זמן קצר בתקיפת כטב&quot;מ ישראלי על רכב עירייה במערב נציראת במרכז רצועת עזה (אזור א-סואחרה).  תגובה אחת",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "abualiexpress",
+      "channel": "Israel_OSINT",
+      "text": "פתיחת השנה האזרחית החדשה ברצועת עזה: 13 הרוגים מאש צה&quot;ל מאז חצות  1. מוקדם יותר הלילה נהרגו ע&quot;פ מקורות עזתיים 7 מבני משפחת אלח&#39;לילי בשכונת תפאח במזרח העיר עזה כתוצאה מפגיעה פגזי ארטילריה של צה&quot;ל.  2. לאחר מכן דווח על שני הרוגים בתקיפת כטב&quot;מ ישראלי לפנות בוקר…",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "abualiexpress",
+      "channel": "Israel_OSINT",
+      "text": "פתיחת השנה האזרחית החדשה ברצועת עזה: 13 הרוגים מאש צה&quot;ל מאז חצות  1. מוקדם יותר הלילה נהרגו ע&quot;פ מקורות עזתיים 7 מבני משפחת אלח&#39;לילי בשכונת תפאח במזרח העיר עזה כתוצאה מפגיעה פגזי ארטילריה של צה&quot;ל.  2. לאחר מכן דווח על שני הרוגים בתקיפת כטב&quot;מ ישראלי לפנות בוקר…",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almanarnews",
       "channel": "Hezbollah",
-      "text": "🔵 تركيا | حادث حافلة سياحية مروع يودي بحياة 23 شخصًا وإصابة 25 آخرين https://almanar.com.lb/article/1509282/?s=tg",
+      "text": "🔵 اليمن | استشهاد وإصابة 25 مواطنًا باستهداف سعودي لسكن عمال مصنع إسمنت عمران https://almanar.com.lb/article/1509842/?s=tg",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
@@ -2357,78 +2371,64 @@
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "لبنان: قماطي: سيبقى لبنان العربي السيد المستقل ولن يكون إسرائيلياً",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "لبنان: الهيئة المنظمة للتحركات الشعبية: السلطة تتحمل مسؤولية ما يحصل في الشارع وخصوصا زج القوى الأمنية في صدام مع الناس",
+      "text": "فلسطين المحتلة: مراسل الميادين: 10 شهداء جراء العدوان الإسرائيلي على قطاع غزة منذ فجر اليوم",
       "absolute_sentiment": 0.5,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "لبنان: الهيئة المنظمة للتحركات الشعبية: السلطة تتحمل المسؤولية الكاملة عن كل نقطة دم في الشارع",
-      "absolute_sentiment": 1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "almayadeen",
-      "channel": "Arab_Axis",
-      "text": "لبنان: الهيئة المنظمة للتحركات الشعبية في لبنان: نعاهد شعبنا بعدم إخلاء ساحة الاحتجاج مهما كانت التحديات وكل تصعيد من السلطة سيواجه بتوسيع التحركات وتنويعها",
+      "text": "لبنان: مراسل الميادين في الجنوب: قصف مدفعي متواصل يستهدف أطراف بلدة زوطر الشرقية",
       "absolute_sentiment": 0.5,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "فلسطين المحتلة: مراسل الميادين في غزة: جيش الاحتلال الإسرائيلي يُنفذ عملية نسف شرقي جباليا شمالي القطاع",
+      "text": "فلسطين المحتلة: مراسل الميادين: 3 شهداء بغارة إسرائيلية على بلدة السوارحة غرب مخيم النصيرات وسط قطاع غزة",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "اليمن: وزارة الصحة اليمنية: 4 شهداء و11 جريحاً في حصيلة أولية لاستهداف الطائرات السعودية ميناء الصليف بمحافظة الحُدَيْدَة",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "QudsN",
-      "channel": "Arab_Axis",
-      "text": "قوات الاحتلال تقتحم بلدة بيت فوريك، شرق نابلس.",
+      "text": "فلسطين المحتلة: مراسل الميادين: 13 شهيداً جراء العدوان الإسرائيلي على قطاع غزة منذ فجر اليوم",
       "absolute_sentiment": 0.5,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "QudsN",
+      "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "مصادر محلية: قوات الاحتلال تقتحم قرية عورتا، جنوب نابلس.",
-      "absolute_sentiment": 0,
+      "text": "كوبا: الزعيم راوول كاسترو في أول تصريح بعد العدوان الأميركي: كوبا قادرة على تجاوز كل العقبات",
+      "absolute_sentiment": 0.5,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "QudsN",
+      "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "قوات الاحتلال تعتقل الفتى &quot;رضا عدنان القط&quot; خلال اقتحام قرية مادما جنوب نابلس.",
+      "text": "فلسطين المحتلة: مراسل الميادين: غارة من مسيّرة إسرائيلية على منطقة البركة جنوبي دير البلح وسط قطاع غزة",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "QudsN",
+      "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "مصادر محلية: قوات الاحتلال تداهم منزلاً خلال اقتحام قرية &quot;رمانة&quot; غرب جنين.",
+      "text": "فلسطين المحتلة: مراسل الميادين: شهيد من جراء قصف إسرائيلي استهدف مجموعة من المواطنين في محيط ساحة أنور عزيز في جباليا شمالي قطاع غزة",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "QudsN",
+      "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "مصادر محلية: قوات الاحتلال تقتحم قرية كوبر شمال رام الله",
-      "absolute_sentiment": 0,
+      "text": "فلسطين المحتلة: مراسل الميادين: مصابون من جراء غارة جوية إسرائيلية في شارع أبو عريف بمدينة دير البلح وسط قطاع غزة",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "فلسطين المحتلة: مراسل الميادين: 15 شهيداً من جراء العدوان الإسرائيلي على قطاع غزة منذ فجر اليوم",
+      "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     }
   ]
