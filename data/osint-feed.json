@@ -1,58 +1,11 @@
 {
-  "last_updated": "2027-01-02T11:56:15.394Z",
+  "last_updated": "2027-01-02T17:54:23.855Z",
   "tension": {
     "level": "ESCALATING",
-    "global_knn_danger": "0.52",
-    "global_norm_sentiment": "-0.14"
+    "global_knn_danger": "0.50",
+    "global_norm_sentiment": "-0.29"
   },
   "timeline": [
-    {
-      "time": "2026-12-20T20:24:50.296Z",
-      "danger": 0.543,
-      "sentiment": -0.33,
-      "channels": {
-        "idfonline": {
-          "danger": 0.45,
-          "sentiment": -0.3
-        },
-        "israeldefenseforces": {
-          "danger": 0.5,
-          "sentiment": 0.167
-        },
-        "abualiexpress": {
-          "danger": 0.544,
-          "sentiment": -0.467
-        },
-        "OSINTdefender": {
-          "danger": 0.546,
-          "sentiment": -0.333
-        },
-        "irna_1313": {
-          "danger": 0.457,
-          "sentiment": -0.467
-        },
-        "sepah_pasdaran": {
-          "danger": 0.316,
-          "sentiment": -0.767
-        },
-        "almanarnews": {
-          "danger": 0.541,
-          "sentiment": -0.4
-        },
-        "C_Military1": {
-          "danger": 0.739,
-          "sentiment": -0.133
-        },
-        "almayadeen": {
-          "danger": 0.673,
-          "sentiment": -0.033
-        },
-        "QudsN": {
-          "danger": 0.662,
-          "sentiment": -0.567
-        }
-      }
-    },
     {
       "time": "2026-12-21T00:07:58.852Z",
       "danger": 0.568,
@@ -2261,13 +2214,60 @@
           "sentiment": -0.133
         }
       }
+    },
+    {
+      "time": "2027-01-02T17:54:23.855Z",
+      "danger": 0.504,
+      "sentiment": -0.287,
+      "channels": {
+        "idfonline": {
+          "danger": 0.45,
+          "sentiment": -0.333
+        },
+        "israeldefenseforces": {
+          "danger": 0.5,
+          "sentiment": 0.167
+        },
+        "abualiexpress": {
+          "danger": 0.585,
+          "sentiment": -0.233
+        },
+        "OSINTdefender": {
+          "danger": 0.548,
+          "sentiment": -0.867
+        },
+        "irna_1313": {
+          "danger": 0.505,
+          "sentiment": -0.633
+        },
+        "sepah_pasdaran": {
+          "danger": 0.501,
+          "sentiment": -0.133
+        },
+        "almanarnews": {
+          "danger": 0.467,
+          "sentiment": 0.2
+        },
+        "C_Military1": {
+          "danger": 0.682,
+          "sentiment": 0
+        },
+        "almayadeen": {
+          "danger": 0.411,
+          "sentiment": -0.533
+        },
+        "QudsN": {
+          "danger": 0.395,
+          "sentiment": -0.5
+        }
+      }
     }
   ],
   "channel_data": {
     "idfonline": {
       "name": "IDF",
       "num_messages": 15,
-      "raw_sentiment": -0.3,
+      "raw_sentiment": -0.3333333333333333,
       "knn_danger_metric": 0.4495848927539366
     },
     "israeldefenseforces": {
@@ -2279,8 +2279,8 @@
     "abualiexpress": {
       "name": "Israel_OSINT",
       "num_messages": 15,
-      "raw_sentiment": -0.43333333333333335,
-      "knn_danger_metric": 0.5329486214452207
+      "raw_sentiment": -0.23333333333333334,
+      "knn_danger_metric": 0.5849738907707306
     },
     "OSINTdefender": {
       "name": "Global_OSINT",
@@ -2291,38 +2291,38 @@
     "irna_1313": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": -0.26666666666666666,
-      "knn_danger_metric": 0.5302246433028477
+      "raw_sentiment": -0.6333333333333333,
+      "knn_danger_metric": 0.5051723189261336
     },
     "sepah_pasdaran": {
       "name": "IRGC",
       "num_messages": 15,
-      "raw_sentiment": 0.13333333333333333,
-      "knn_danger_metric": 0.4676525843000402
+      "raw_sentiment": -0.13333333333333333,
+      "knn_danger_metric": 0.5014648446484524
     },
     "almanarnews": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": 0,
-      "knn_danger_metric": 0.39043771334789473
+      "raw_sentiment": 0.2,
+      "knn_danger_metric": 0.46691890315291046
     },
     "C_Military1": {
       "name": "Hezbollah",
       "num_messages": 15,
-      "raw_sentiment": 0.3,
-      "knn_danger_metric": 0.8038738328736688
+      "raw_sentiment": 0,
+      "knn_danger_metric": 0.6815467165723226
     },
     "almayadeen": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": 0.03333333333333333,
-      "knn_danger_metric": 0.47084980112536096
+      "raw_sentiment": -0.5333333333333333,
+      "knn_danger_metric": 0.4109099405968466
     },
     "QudsN": {
       "name": "Arab_Axis",
       "num_messages": 15,
-      "raw_sentiment": -0.13333333333333333,
-      "knn_danger_metric": 0.48945638883591974
+      "raw_sentiment": -0.5,
+      "knn_danger_metric": 0.39466733958790295
     }
   },
   "semantic_logs": [
@@ -2336,100 +2336,100 @@
     {
       "channelId": "abualiexpress",
       "channel": "Israel_OSINT",
-      "text": "שאזאר הסורי, אורח ותיק בערוץ, חוגג את האפשרות שמג&#39;תבא ח&#39;אמינאי חוסל.  תגובה אחת",
+      "text": "תקיפה ברצועת עזה:   עיתונאים עזתיים מדווחים על 2 הרוגים בתקיפת רכב באזור צומת א-צנאעה במערב העיר עזה לפני זמן קצר.  אדם נוסף נפצע.  תגובה אחת",
       "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "abualiexpress",
-      "channel": "Israel_OSINT",
-      "text": "עיראק: תקיפת מבנה סמוך למקדש השיעי החשוב של אלכאט&#39;מיה בצפון מערב בגדד - שם קבורים שניים מ 12 האימאמים הקדושים לשיעים.  תגובה אחת",
-      "absolute_sentiment": 0,
+      "channelId": "sepah_pasdaran",
+      "channel": "IRGC",
+      "text": "☑️ شهادت کودک خردسال «شهد احمد» در پی حمله رژیم صهیونیستی و آمریکا به شهر سماوه در جنوب عراق &lrm;✅ @sepah_pasdaran",
+      "absolute_sentiment": 0.5,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "sepah_pasdaran",
+      "channel": "IRGC",
+      "text": "☑️ بانک اهداف رژیم صهیونیستی در تهران &lrm;✅ @sepah_pasdaran",
+      "absolute_sentiment": 1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almanarnews",
+      "channel": "Hezbollah",
+      "text": "انطلاق مسيرة سيارات من ميدان الشهداء في الضاحية باتجاه السفارة الايرانية في بئر حسن https://almanar.com.lb/article/1518702/?s=tg",
+      "absolute_sentiment": 0.5,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "C_Military1",
+      "channel": "Hezbollah",
+      "text": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 160 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج وصعدة وإب والحديدة والبيضاء وذلك من خلال طائرات &quot;F-15&quot; و &quot;تايفون&quot; أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وخلفت عشرات الشهداء والجرحى بينهم نساء وأطفال. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 10845 غارة جوية وصاروخا.  http://t.me/army21ye",
+      "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "إيران: اللواء عبداللهي: الأميركيون والصهاينة بدافع اليأس كشفوا مرة أخرى عن طبيعتهم البربرية للعالم",
+      "text": "إيران: وكالة تسنيم الإيرانية: استهداف مقر السفارة الأميركية في العاصمة العمانية مسقط",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 1
+    },
+    {
+      "channelId": "almayadeen",
+      "channel": "Arab_Axis",
+      "text": "إيران: مقر خاتم الأنبياء: سنجعل توجيهات السيد مجتبى نصب أعيننا في تحركاتنا والهجمات المؤلمة سنكبد الأعداء خسائر ونجعلهم يندمون",
       "absolute_sentiment": 1,
       "semantic_danger_knn": 1
     },
     {
-      "channelId": "QudsN",
+      "channelId": "almayadeen",
       "channel": "Arab_Axis",
-      "text": "عاجل| صافرات الإنذار تواصل دويها في عشرات المواقع للاحتلال تزامنا مع وصول صواريخ الحرس الثوري الإيراني",
-      "absolute_sentiment": 0.5,
-      "semantic_danger_knn": 1
-    },
-    {
-      "channelId": "QudsN",
-      "channel": "Arab_Axis",
-      "text": "تابعوا الأخبار أولاً بأول، عبر قناة واتساب من خلال الرابط التالي:  https://whatsapp.com/channel/0029VbCpgXo8fewqkgDTLM2z",
-      "absolute_sentiment": 1,
+      "text": "إيران: الجيش الإيراني: اصطياد طائرة مسيّرة أميركية من طراز &quot;وينغ لونغ&quot; باستخدام الحرب الإلكترونية شرقي مضيق هرمز",
+      "absolute_sentiment": -1,
       "semantic_danger_knn": 1
     },
     {
       "channelId": "C_Military1",
       "channel": "Hezbollah",
       "text": "#إعلام_العدو   الجبهة الداخلية الإسرائيلية: رصد إطلاق صواريخ من إيران اتجاه &quot;إسرائيل&quot;. على المستوطنين الدخول فوراً إلى الملاجئ.  #الإعلام_الحربي",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 0.9996885048679001
-    },
-    {
-      "channelId": "C_Military1",
-      "channel": "Hezbollah",
-      "text": "#إعلام_العدو   الجبهة الداخلية الإسرائيلية: رصد إطلاق صواريخ من إيران اتجاه &quot;إسرائيل&quot;. على المستوطنين الدخول فوراً إلى الملاجئ.  #الإعلام_الحربي",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 0.9996885048679001
-    },
-    {
-      "channelId": "C_Military1",
-      "channel": "Hezbollah",
-      "text": "#فلسطين_المحتلة  الناطق العسكري بإسم كتائب القسام أبو عبيدة:  نشُدّ على أيدي إخواننا في الجمهورية الإسلامية، ونعلن كامل التضامن مع الشعب الإيراني الشقيق الذي يتعرض لعدوان صهيوأمريكي نازيّ، يأتي امتداداً للعدوان المتواصل على غزة ولبنان وسوريا وشعوب أمتنا، وإنّ جميع مكونات الأمة مطالبةٌ اليوم بالوقوف مع المظلومين، فهذا العدوان لن يتوقف عند حدود إيران  نحن على ثقةٍ بأنّ هذا الإجرام لن يزيد الجمهورية إلا قوةً وصلابةً وتلاحماً بين الشعب وقيادته، وبأن القوات الإيرانية وحرس الثورة سيُلقّنان المعتدين دروساً قاسية، ونحن إذ نبارك ردهم السريع الذي استهدف الكيان في إطار حقهم المشروع في الدفاع عن النفس؛ فإننا ندعوهم لتكثيف ضرباتهم، والانتقام لدماء شهداء إيران وغزة وكل ضحايا جرائم الحرب ضد شعوب المنطقة   لقد أراد المعتدون أن يفتتحوا العام الجديد بإخضاع إيران، واستكمال مخططاتهم للقضاء على قوى أمتنا الحية، وقد أخطؤوا الحسابات فلعلّ إجرامهم هذا يُسهم في توحيد جهود أبناء الأمة، وجَعلِ هذا العام مسرحاً لتحولاتٍ كبرى؛ تُكبّد المستكبرين خسائر استراتيجيةً، وتُؤسس لتحرير المسجد الأقصى وفلسطين، واستعادة أمة الإسلام لمكانتها وسؤددها  #الإعلام_الحربي",
-      "absolute_sentiment": 1,
-      "semantic_danger_knn": 0.9989333088994602
-    },
-    {
-      "channelId": "irna_1313",
-      "channel": "IRGC",
-      "text": "حمله به ساختمان جهاد کشاورزی هرمزگان به شهادت ۴ عضو یک خانواده منجر شد  🔹سازمان جهاد کشاورزی هرمزگان در پی حمله دشمن آمریکایی ـ صهیونیستی به ساختمان اداری جهاد کشاورزی شهرستان بندرعباس و مناطق غیرنظامی اطراف آن که به شهادت چهار عضو خانواده یکی از کارکنان این سازمان انجامید، با صدور بیانیه‌ای این اقدام را جنایتی آشکار و نقض قوانین و عرف‌های بین‌المللی دانست و آن را به‌شدت محکوم کرد.  https://irna.ir/xjZ6YJ @IRNA_1313",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 0.9979808549976118
-    },
-    {
-      "channelId": "irna_1313",
-      "channel": "IRGC",
-      "text": "روسیه خواستار ارزیابی حقوقی آژانس اتمی درباره تجاوز مجدد علیه ایران شد  🔹️میخائیل اولیانوف سفیر و نماینده دائم روسیه نزد سازمان‌های بین‌المللی مستقر در وین، در واکنش به اطلاعیه آژانس بین‌المللی انرژی اتمی درباره حمله به تأسیسات هسته‌ای فردو، خواستار موضع‌گیری صریح این نهاد درباره تجاوز مجدد علیه ایران از منظر حقوق بین‌الملل شد. #ایرنا_جهان    @IRNA_1313",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 0.9966669206650797
-    },
-    {
-      "channelId": "C_Military1",
-      "channel": "Hezbollah",
-      "text": "#الجمهورية_الإسلامية   صادر عن حرس الثورة الإسلامية:   فتحت الولايات المتحدة باب الهجوم على البنية التحتية لتكرير النفط والبتروكيماويات، من خلال مهاجمة عدد من مصانع البتروكيماويات ومصافي النفط. والردّ قادم.  #الإعلام_الحربي",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 0.9960104776536741
-    },
-    {
-      "channelId": "irna_1313",
-      "channel": "IRGC",
-      "text": "شنیده شدن صدای چند انفجار در ریاض  🔹️منابع محلی در عربستان از وقوع انفجارهای جدید در ریاض و مشاهده ستون‌های دود در محله دیپلماتیک پایتخت این کشور خبر دادند. #ایرنا_جهان   https://irna.ir/xjZ6Zs @IRNA_1313",
-      "absolute_sentiment": -1,
-      "semantic_danger_knn": 0.9904567943036928
-    },
-    {
-      "channelId": "irna_1313",
-      "channel": "IRGC",
-      "text": "شهادت استاد صنعتی شریف به همراه دو دختر خردسالش در حمله آمریکایی - صهیونی  🔹دانشگاه صنعتی شریف از شهادت دکتر عبدالله آراسته، فارغ‌التحصیل مهندسی برق و استاد مدعو این دانشگاه، به همراه دو دختر خردسالش، انسیه و حسنا، در جریان حمله آمریکا و اسرائیل خبر داد.  https://irna.ir/xjZ6ZB  @IRNA_1313",
       "absolute_sentiment": 0.5,
-      "semantic_danger_knn": 0.9607084299700926
+      "semantic_danger_knn": 0.9996885048679001
     },
     {
       "channelId": "C_Military1",
       "channel": "Hezbollah",
-      "text": "#إعلام_العدو  صفارات الإنذار تدوي في تل أبيب ومحيطها.  #الإعلام_الحربي",
+      "text": "#الجمهورية_الإسلامية    وزير الخارجية الإيراني عباس عراقجي:  للمرة الثالثة، وفي الوقت الذي كانت فيه المنطقة تسعى إلى فتح فصل جديد من الحوار والتعاون، تعرّضت إيران لعدوان أميركي وإسرائيلي غير مبرر ولا يمكن تبريره.  ستمارس إيران حقها الأصيل في الدفاع المشروع، استناداً إلى المادة 51 من ميثاق الأمم المتحدة، وستلجأ إلى كل إجراء لازم حتى انتهاء العدوان.  #الإعلام_الحربي",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 0.9991561286981862
+    },
+    {
+      "channelId": "C_Military1",
+      "channel": "Hezbollah",
+      "text": "#الجمهورية_الإسلامية  العلاقات العامة في القوة البحرية لحرس الثورة الإسلامية:   عقب الأعمال العدائية والاعتداءات الأميركية الصهيونية، ومع انتهاء المهلة التي حددتها القوة البحرية لحرس الثورة، والتي دعت فيها ناقلات النفط المتعاونة مع المعتدين إلى الابتعاد عن الأرصفة النفطية، استُهدفت خلال الساعة الماضية 8 سفن مخالفة تجاهلت التحذيرات الصادرة.  من بين السفن الثماني، 6 ناقلات نفط وسفينتان لنقل الغاز المسال.  أصيبت 3 ناقلات نفط في بحر عُمان، فيما استُهدفت السفن الخمس الأخرى في محيط الأرصفة النفطية بالخليج الفارسي.  #الإعلام_الحربي",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 0.9958018373673666
+    },
+    {
+      "channelId": "C_Military1",
+      "channel": "Hezbollah",
+      "text": "#إعلام_العدو   صفارات الإنذار تدوي في تل أبيب ومحيطها.  #الإعلام_الحربي",
       "absolute_sentiment": 1,
       "semantic_danger_knn": 0.956418427463877
+    },
+    {
+      "channelId": "almanarnews",
+      "channel": "Hezbollah",
+      "text": "حرس الثورة: القوة البحرية استهدفت المدمّرة الأميركية «بول هاميلتون» على بُعد 290 كيلومتراً جنوب تشابهار https://almanar.com.lb/article/1518797/?s=tg",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 0.942086037081971
+    },
+    {
+      "channelId": "irna_1313",
+      "channel": "IRGC",
+      "text": "رئیس جمهوری کوبا در پیامی دور جدید حملات تجاوزکارانه آمریکا و رژیم صهیونیستی علیه ایران را محکوم کرد #ایرنا_جهان  https://irna.ir/xjZ7dj @IRNA_1313",
+      "absolute_sentiment": -1,
+      "semantic_danger_knn": 0.8922978893057832
     }
   ]
 }
